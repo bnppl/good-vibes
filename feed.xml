@@ -11,7 +11,15 @@ sitemap: false
     <description>Significant research findings, corrections and practical additions to the Good Vibes AI engineering knowledge base.</description>
     <language>en-GB</language>
     <atom:link href="https://bnppl.github.io/good-vibes/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 27 Nov 2026 08:31:12 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:21:23 +0000</lastBuildDate>
+    <item>
+      <title>Preserve partial output without declaring a run complete</title>
+      <link>https://bnppl.github.io/good-vibes/agent-patterns/production.html#november-2026-partial-output-is-not-completion</link>
+      <guid isPermaLink="false">good-vibes:2026-11-29:stream-completion</guid>
+      <pubDate>Sun, 29 Nov 2026 08:21:23 +0000</pubDate>
+      <description>Added a scoped interrupted-stream case and updated card 08 and handoff guidance. Check response state and tool effects before retrying. Source: https://github.com/pydantic/pydantic-ai/pull/14086 .</description>
+      <category>Agent reliability</category>
+    </item>
     <item>
       <title>A parity verifier still needs implementation review</title>
       <link>https://bnppl.github.io/good-vibes/verification/characterization-and-handoff.html#november-2026-matching-outputs-still-needs-review</link>

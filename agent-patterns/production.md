@@ -2,7 +2,7 @@
 title: "Production Patterns"
 parent: "Agent Architecture Patterns"
 nav_order: 4
-last_updated: 2026-11-25
+last_updated: 2026-11-29
 last_read: null
 status: unread
 ---
@@ -167,3 +167,9 @@ PostHog's [28 October DevEx account](https://posthog.com/blog/self-driving-ci) r
 Anthropic's [Claude Ship announcement](https://claude.com/resources/articles/introducing-claude-ship) (23 November) separates review findings, PR Steward's corrective commits and Claude Approvals' policy decisions. The [documentation](https://code.claude.com/docs/en/claude-ship), inspected 25 November, says Steward is designed not to approve or merge. An approval policy blocks merging only when GitHub requires its check; observe mode normally reports without enforcing. Auto-merge or a merge queue can merge without a person if the configured policy permits that.
 
 **Suggested rollout check:** Trace who may push, approve and merge separately. Before changing automation, inspect actual branch rules, required checks, policy mode and spend limits. Keep a disposable failing-check example that must remain unmergeable. This is documented product behaviour, not an independently tested deployment or evidence about every Anthropic/customer team. No service was enabled here.
+
+## November 2026: Partial Output Is Not Completion
+
+[Pydantic AI v2.77.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.77.0), released 27 November, fixes a misleading stream state. For Anthropic, Google and OpenAI Responses, a stream ending before its provider terminal event now leaves the final response `incomplete`. The [merged patch](https://github.com/pydantic/pydantic-ai/pull/14086) reports state only: it does not automatically raise or retry. Chat Completions and other adapters are outside this fix's scope.
+
+**Suggested recovery check:** In a disposable fixture, cut a response after visible text but before its terminal event. Preserve the partial output, record completion state separately, and inspect any tool effects before deciding whether to retry. Also test normal completion and a provider refusal: receiving a complete response does not mean the task succeeded. This is a local adaptation of inspected code/release evidence, not a reproduced integration or a guarantee about every SDK. [Source scope](sources.md#stream-completion-2026).

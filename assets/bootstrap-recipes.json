@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed": "2026-11-27",
+  "reviewed": "2026-11-29",
   "items": {
     "define-1": {
       "mode": "process",
@@ -201,7 +201,7 @@
     "context-8": {
       "mode": "process",
       "instructions": [
-        "Version a concise plan, decisions and handoff record containing changed files, exact checks and unresolved issues. Never claim that chat/task persistence proves application data durability. If compacting session history, preserve retrievable pointers to originals and test recovery of an omitted fact. Compare candidate timing against the current harness with the same task, model and budget before changing the default; token reduction alone is not a success criterion. Include pending remote task IDs, owning server/identity and observed status. Reconnect and inspect before reissuing work; confirm terminal state and external effects, since cancellation acknowledgement is not rollback."
+        "Version a concise plan, decisions and handoff record containing changed files, exact checks and unresolved issues. Never claim that chat/task persistence proves application data durability. If compacting session history, preserve retrievable pointers to originals and test recovery of an omitted fact. Compare candidate timing against the current harness with the same task, model and budget before changing the default; token reduction alone is not a success criterion. Include pending remote task IDs, owning server/identity and observed status. Preserve partial streamed output with an explicit completion state; a closed stream is not proof of completion. Reconnect and inspect before reissuing work; confirm terminal state and external effects, since cancellation acknowledgement is not rollback."
       ]
     },
     "context-9": {

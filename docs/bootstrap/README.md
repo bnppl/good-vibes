@@ -85,3 +85,7 @@ The existing `context-8` handoff recipe records pending remote task IDs/server i
 The existing `context-8` handoff recipe now retains pointers to original evidence and requests a fixed-task/model/budget comparison before changing compaction timing. This is our adaptation of the [NOOA study](../../context-engineering/sources.md#model-managed-context-2026), not a new assertion about the profiles attributed to that recipe. No NOOA installation, model selection, pinned skill revision or catalogue ID changes.
 
 The `verify-9` recipe adds assertion/dependency review, following the [migration case](../../verification/characterization-and-handoff.md#november-2026-matching-outputs-still-needs-review); source-profile attributions are unchanged.
+
+## 29 November: retain partial results without declaring success
+
+The existing `context-8` handoff recipe adds [stream completion state](../../agent-patterns/production.md#november-2026-partial-output-is-not-completion). This local adaptation changes no source-profile attribution or installation choice.

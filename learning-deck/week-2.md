@@ -2,7 +2,7 @@
 title: "02 · Give the agent what it needs"
 parent: Learning Deck
 nav_order: 2
-last_updated: 2026-11-27
+last_updated: 2026-11-29
 ---
 
 # 02 · Give the agent what it needs
@@ -69,13 +69,13 @@ Four quick ideas · around 30 seconds each · optional deeper reading.
 
 > **A fresh chat forgets more than your code.**
 >
-> The files survive. The reasons, unchecked assumptions, and failed approaches may not. A short handoff should record the goal, revision, verified state, open questions, and next action. Include remote task IDs and pending operations.
+> The files survive. The reasons, unchecked assumptions, and failed approaches may not. A short handoff should record the goal, revision, verified state, open questions, and next action. Include remote task IDs, pending operations and explicit completion state.
 
-**In the wild:** A remote sync task is still running when chat restarts. Its saved ID lets the next session inspect it before starting a duplicate. A cancellation acknowledgement does not prove it stopped.
+**In the wild:** A sync response stops mid-sentence. Save its partial text and task ID, then inspect the remote state before retrying.
 
 **Takeaway:** Attach a source or check to important conclusions; label untested guesses.
 
-[Optional practice: session 8](../learning-plan.md#session-8-state-across-context-windows) · Go deeper: [Memory layer](../context-engineering/memory-layer.md) · [Orchestration layer](../context-engineering/orchestration-layer.md) · [Remote task state](../context-engineering/tool-layer.md#november-2026-a-remote-task-handle-is-not-a-result)
+[Optional practice: session 8](../learning-plan.md#session-8-state-across-context-windows) · Go deeper: [Memory layer](../context-engineering/memory-layer.md) · [Orchestration layer](../context-engineering/orchestration-layer.md) · [Remote task state](../context-engineering/tool-layer.md#november-2026-a-remote-task-handle-is-not-a-result) · [Stream completion](../agent-patterns/production.md#november-2026-partial-output-is-not-completion)
 
 ---
 

@@ -2,7 +2,7 @@
 title: "Sources"
 parent: "Agent Architecture Patterns"
 nav_order: 5
-last_updated: 2026-11-25
+last_updated: 2026-11-29
 last_read: null
 status: unread
 ---
@@ -120,3 +120,9 @@ Most useful for: infrastructure engineers supporting agent systems.
 ## November 25, 2026: Separate PR Powers
 
 - [Introducing Claude Ship](https://claude.com/resources/articles/introducing-claude-ship), Anthropic, published 23 November 2026; inspected 25 November. Announcement and [official documentation](https://code.claude.com/docs/en/claude-ship) inspected; living documentation revision not established. Supports the distinction between review, repair, approval and GitHub merge enforcement. Vendor capability documentation, not independent testing or a company-wide adoption study. No productivity figures or customer testimonials promoted into outcomes. *(covered in TL;DR Dev/AI, November 2026)*
+
+<a id="stream-completion-2026"></a>
+
+## November 29, 2026: Stream State and Recovery
+
+[Pydantic AI v2.77.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.77.0), published 27 November (release commit shown as `435f94c`); inspected 29 November. [PR #14086](https://github.com/pydantic/pydantic-ai/pull/14086), merged 27 November: read contract, migration warning, adapter/continuation diff and visible Anthropic regression test. Its main three-provider test file did not fully render; mocked-transport coverage is described by the maintainer, not independently executed here. No installation, production reliability estimate or company-wide practice is inferred.
