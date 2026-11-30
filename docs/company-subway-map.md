@@ -31,10 +31,14 @@ Shared stations are broad activity categories. Exact meanings, actors and test t
 
 ## Not mapped
 
-Six entries remain excluded, with reasons visible in the map: CircleCI and JPMorgan Chase lack a sufficiently detailed case in the cache; Microsoft supplies adoption/instruction evidence without a clear ordered internal case; GitLab supplies a declared playbook rather than reported execution; Uber’s selected overview combines workflows without one reconstructable case sequence; Zalando’s snapshot supplies separate adoption, preview and approval mechanisms without a specific agent-execution sequence. These are source/selection boundaries, not claims that those companies do not use AI.
+Five entries remain excluded, with reasons visible in the map: JPMorgan Chase lacks a sufficiently detailed case in the cache; Microsoft supplies adoption/instruction evidence without a clear ordered internal case; GitLab supplies a declared playbook rather than reported execution; Uber’s selected overview combines workflows without one reconstructable case sequence; Zalando’s snapshot supplies separate adoption, preview and approval mechanisms without a specific agent-execution sequence. These are source/selection boundaries, not claims that those companies do not use AI.
 
 ## Interaction and validation
 
 All cases appear together; a native selector, company roster or SVG track isolates a line. Source-order numbers and clickable steps reveal evidence, actor, feedback limits and tooling relationships. Station selection highlights only matching documented cases. Unused stations are disabled in selected routes. Keyboard focus survives inspector rerendering. On small screens the whole network fits initially; Expand enables a horizontally scrollable readable version. Dark mode and reduced motion are supported.
 
 Validated at 320, 390, 768 and 1440 pixels with every route selected, source-specific assertions for Duolingo/Mozilla/Datadog/Cloudflare, keyboard station use, exclusions and expand/fit. Full Jekyll build remains the Pages workflow’s deployment check.
+
+## 30 November addition
+
+CircleCI's 19 November Chunk factory team account adds approved plan → isolated unit → validation → PR/CI → human merge. Corrective feedback loops remain explicit; no production deployment stop is inferred. Existing mobile renderer code is unchanged. This addition received structural/built-data checks, not a repeat of the earlier interactive viewport audit.

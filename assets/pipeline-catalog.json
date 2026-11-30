@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "title": "Agentic engineering pipeline atlas",
-  "reviewed": "2026-11-19",
-  "cacheDate": "2026-11-24",
+  "reviewed": "2026-11-30",
+  "cacheDate": "2026-11-30",
   "since": "2025-10-01",
   "stages": [
     {
@@ -239,9 +239,9 @@
       "name": "CircleCI",
       "kind": "company",
       "path": "companies/circleci",
-      "summary": "Product integrations are documented. CircleCI’s own current internal AI coding toolchain is not established.",
+      "summary": "Reported Chunk factory, CLI, worktrees, microVM sidecars and role-specific Claude agents; public factory access is waitlisted, not installed here.",
       "id": "companies/circleci",
-      "observations": 0
+      "observations": 1
     },
     {
       "name": "Cloudflare",
@@ -6218,6 +6218,28 @@
           "detail": "/companies/datadog/research.html#security-hunts-2026",
           "register": "/companies/datadog/sources.html#s07",
           "format": "Authored security-engineering article"
+        }
+      ]
+    },
+    {
+      "id": "platform-circleci-chunk",
+      "stage": "platform",
+      "type": "harness",
+      "name": "Chunk factory",
+      "usage": "Coordinate approved plans, isolated units and corrective feedback; retain human merge authority.",
+      "observations": [
+        {
+          "entity": "companies/circleci",
+          "claim": "A conductor assigns narrow planner, scout, builder and QA responsibilities; mechanical Git tasks use ordinary workers.",
+          "kind": "Reported team use",
+          "published": "2026-11-19",
+          "practice": "Before 19 November 2026; charts span June–November, exact sessions unknown",
+          "checked": "2026-11-30",
+          "qualification": "Chunk factory team retrospective, not all CircleCI engineering or independently observed execution.",
+          "source": "https://circleci.com/blog/chunk-factory/",
+          "detail": "/companies/circleci/research.html#c07",
+          "register": "/companies/circleci/sources.html#s06",
+          "format": "Authored engineering retrospective"
         }
       ]
     }

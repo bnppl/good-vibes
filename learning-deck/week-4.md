@@ -2,7 +2,7 @@
 title: "04 · Choose your workflow"
 parent: Learning Deck
 nav_order: 4
-last_updated: 2026-11-23
+last_updated: 2026-11-30
 ---
 
 # 04 · Choose your workflow
@@ -71,11 +71,11 @@ Four quick ideas · around 30 seconds each · optional deeper reading.
 >
 > Faster generation can shift waiting time into review, CI, and integration. Count useful delivery and rework, rather than treating more code or more PRs as the result.
 
-**In the wild:** A team doubles its patches. Review queues double too. Users see no improvement yet.
+**In the wild:** CircleCI’s factory team found coding agents still left engineers coordinating feedback and retries. Its conductor handles those handoffs; a human still decides to merge.
 
 **Takeaway:** Find the slowest part of the whole system.
 
-[Optional practice: session 16](../learning-plan.md#session-16-evidence-and-team-recommendation) · Go deeper: [Agent evaluation](../verification/agent-evaluation.md) · [Verification sources](../verification/sources.md)
+[Optional practice: session 16](../learning-plan.md#session-16-evidence-and-team-recommendation) · Go deeper: [Agent evaluation](../verification/agent-evaluation.md) · [Verification sources](../verification/sources.md) · [CircleCI’s reported case](../companies/circleci/research.md)
 
 ---
 

@@ -2,7 +2,7 @@
 title: "Production Patterns"
 parent: "Agent Architecture Patterns"
 nav_order: 4
-last_updated: 2026-11-29
+last_updated: 2026-11-30
 last_read: null
 status: unread
 ---
@@ -99,7 +99,7 @@ When Anthropic's Claude Code internals were accidentally exposed in April 2026 (
 
 These failures appear across organizations, regardless of which agent framework they use:
 
-**1. Context drift in long sessions.** After 35+ minutes (Anthropic's data), agents lose track of earlier decisions. Symptoms: repeated work, contradictory changes, ignoring established constraints. Fix: compaction breaks, fresh agents per task, structured note-taking.
+**1. Context drift in long sessions.** Watch for repeated work, contradictory changes and missed requirements; choose checkpoints from observed drift, context pressure and coherent task boundaries. Anthropic’s [long-running agent account](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents) describes incremental work and durable handoffs, not a universal 35-minute failure threshold. Preserve verified state before compacting or starting a fresh session. See [context-drift guidance](../context-engineering/agentic-dev.md).
 
 **2. Cascading errors in multi-agent systems.** One agent makes a wrong decision, and downstream agents build on it. Without verification gates between phases, the error compounds. Fix: quality gates, human checkpoints at phase boundaries, automated tests between steps.
 

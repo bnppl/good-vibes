@@ -2,7 +2,7 @@
 title: Comparing company approaches
 parent: Companies
 nav_order: 30
-last_updated: '2026-11-24'
+last_updated: '2026-11-30'
 last_read: null
 status: unread
 ---
@@ -55,7 +55,8 @@ The “transfer condition” column is an inference about prerequisites, not a q
 | [Datadog systems work](datadog/research.md) | A public research prototype has explicitly limited production and consistency guarantees. | Read the verification contract before interpreting a passing checker as general correctness. |
 | [Grafana Tern](grafana-labs/research.md) | Running a migration exposed omissions in its generated guides. | Feed observed failures into the instructions, then test the next execution again. |
 | [GitLab playbook](gitlab/research.md) | A dated declared development policy is inspectable. | Policy is useful evidence, but does not demonstrate that every session complies. |
-| [CircleCI and JPMorgan](review.md) | Detailed recent operational evidence remains limited. | Preserve gaps instead of constructing an internal workflow from reports or leadership advice. |
+| [CircleCI](circleci/index.md) | November Chunk factory team account: approved plan, isolated units and corrective feedback. | Preserve the human merge boundary and separate before/after metrics from causal productivity. |
+| [JPMorgan](jpmorgan-chase/index.md) | Detailed recent operational evidence remains limited. | Preserve gaps rather than inferring a workflow from strategy statements. |
 
 These are cached findings with source-level details in each research chapter. They are not independently repeated experiments. The optional workflows in the knowledge bases are adaptations for learning, not company practices or comparable benchmark runs.
 

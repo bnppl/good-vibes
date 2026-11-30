@@ -89,3 +89,7 @@ The `verify-9` recipe adds assertion/dependency review, following the [migration
 ## 29 November: retain partial results without declaring success
 
 The existing `context-8` handoff recipe adds [stream completion state](../../agent-patterns/production.md#november-2026-partial-output-is-not-completion). This local adaptation changes no source-profile attribution or installation choice.
+
+## 30 November: CircleCI factory pattern
+
+`platform-circleci-chunk` adds the [reported factory case](../../companies/circleci/research.md) as a local process adaptation. Access remains waitlisted/unverified; no installation command is generated. Existing selections, IDs and pinned skills remain unchanged.

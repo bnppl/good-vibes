@@ -2,9 +2,9 @@
 title: CircleCI — sources
 parent: CircleCI
 nav_order: 3
-last_updated: '2026-10-26'
-research_checked: '2026-10-26'
-research_cutoff: '2026-10-26'
+last_updated: '2026-11-30'
+research_checked: '2026-11-30'
+research_cutoff: '2026-11-30'
 evidence_since: '2025-10-01'
 last_read: null
 status: unread
@@ -14,7 +14,7 @@ status: unread
 
 [Profile](index.md) · [Research](research.md)
 
-All records checked **26 October 2026**. Original publications and explicitly described artifact scopes were inspected; no private environment or runtime was executed. Dates of publication, reported practice and inspection remain distinct.
+S01–S05 checked **26 October 2026**; S06 checked **30 November 2026**. Original publications and explicitly described artifact scopes were inspected; no private environment or runtime was executed. Dates of publication, reported practice and inspection remain distinct.
 
 <a id="s01"></a>
 
@@ -96,6 +96,21 @@ All records checked **26 October 2026**. Original publications and explicitly de
 
 **Limits:** Pre-cutoff, general engineering background; never current AI evidence.
 
-## Bounded negative search
+## 26 October bounded negative search — superseded for the factory case
 
 Targeted searches of CircleCI’s blog for internal engineering, staff use, coding agents and Claude Code surfaced reports, tutorials, changelogs and a staff discussion. None established a recent, concrete internal feature/maintenance workflow with task, agent actions, verification and human release boundaries. The absence applies to this search and these sources, not all possible company publications. A detailed company-authored case or checked practitioner session would change the result.
+
+<a id="s06"></a>
+
+## S06 · How we built a software factory that builds itself
+
+- **Author:** Michael Webster, Principal Engineer, CircleCI
+- **Original:** [Chunk factory account](https://circleci.com/blog/chunk-factory/)
+- **Published:** 2026-11-19
+- **Practice period:** Before publication; charts span June–November 2026; exact sessions unknown
+- **Checked:** 2026-11-30
+- **Kind / format:** Reported team use; authored engineering retrospective
+- **Supports:** C01–C04, C06–C12; not a general C05 refactoring method
+- **Inspected:** Plan approvals, units, conductor/worker boundaries, sidecar and CI validation, review logic, human merge, failures, metrics and availability.
+
+**Limits:** Self-report, not independent execution. Factory-repository metrics and wider review activity have different populations. No causal productivity estimate, universal release policy, exact model snapshot or generally available factory installation is established. Future CI-result reuse and multiplayer planning remain plans, not shipped practice. Prior negative-search conclusions above apply to the October evidence set, not this later case.

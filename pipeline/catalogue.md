@@ -1,14 +1,14 @@
 ---
 title: Pipeline evidence catalogue
 nav_exclude: true
-last_updated: 2026-11-24
+last_updated: 2026-11-30
 ---
 
 # Pipeline evidence catalogue
 
 [Open the interactive atlas](index.html)
 
-Reviewed all 20 engineer and 20 company caches. This is a stage index, not a claim that any person or team follows the combined pipeline. Source inspection dates vary by attribution, including targeted additions on 18–19 and 24 November 2026; this catalogue does not revalidate current installations. Prioritises publications from 1 October 2025. Undated public artifacts remain explicitly labelled. AI-product evaluation and our hypothetical practice exercises are excluded. A retrospective publication may describe older work.
+Reviewed all 20 engineer and 20 company caches. This is a stage index, not a claim that any person or team follows the combined pipeline. Source inspection dates vary by attribution, including targeted additions on 18–19, 24 and 30 November 2026; this catalogue does not revalidate current installations. Prioritises publications from 1 October 2025. Undated public artifacts remain explicitly labelled. AI-product evaluation and our hypothetical practice exercises are excluded. A retrospective publication may describe older work.
 
 Tool names are attributed only within the named case. “Published artifact” means published by or associated with the subject, not proof of use. Declared policy and advice are not treated as observed practice. Internal harnesses are not necessarily available to install.
 
@@ -1227,6 +1227,12 @@ Skill. Prepare an interactive shell walkthrough for setup steps a human must per
 
 - **Matt Pocock · Published artifact** — The published skill describes this capability: Prepare an interactive shell walkthrough for setup steps a human must perform. [Primary evidence](https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/wizard/SKILL.md) · [Cached claim](../engineers/matt-pocock/skill-inventory.md#skill-matt-wizard). Publication/revision: Repository revision 2026-10-19; individual publication date not established. Practice: Instruction artifact, not an observed personal session. Limit: Inspected, not installed or executed. Publication does not establish daily use or runtime compatibility. Configure tracker and domain-document conventions before using engineering workflows. Avoid simultaneous plugin and editable-copy installation of the same skill. Install the walkthrough capability only; do not launch credential capture, provision infrastructure or execute cutover steps during bootstrap.
 
+### Chunk factory
+
+Harness. Coordinate approved plans, isolated units and corrective feedback; retain human merge authority.
+
+- **CircleCI · Reported team use** — A conductor assigns narrow planner, scout, builder and QA responsibilities; mechanical Git tasks use ordinary workers. [Primary evidence](https://circleci.com/blog/chunk-factory/) · [Cached claim](../companies/circleci/research.md#c07). Publication/revision: 2026-11-19. Practice: Before 19 November 2026; charts span June–November, exact sessions unknown. Limit: Chunk factory team retrospective, not all CircleCI engineering or independently observed execution.
+
 ## Coverage and gaps
 
 All 40 profiles were reviewed. Missing observations indicate a gap in this curated, coding-focused index, not that the subject does not use AI.
@@ -1253,7 +1259,7 @@ All 40 profiles were reviewed. Missing observations indicate a gap in this curat
 - [Steve Yegge](../engineers/steve-yegge/index.md): 3 indexed evidence associations. Beads and Gas Town are public ecosystem tools; April Gas City endorsement and later private Wheelhouse account have distinct provenance.
 - [37signals](../companies/37signals/index.md): 3 indexed evidence associations. Lexxy reports Claude and Playwright; DHH separately reports OpenCode. Hot Cell’s production sandbox is not a coding-agent sandbox.
 - [Block](../companies/block/index.md): 8 indexed evidence associations. Dated accounts include goose, a TypeScript diagnostics/migration runtime, targeted Jest execution, CI repair agents and a versioned skills marketplace. Runtime evolution must not be flattened into a single October stack.
-- [CircleCI](../companies/circleci/index.md): 0 indexed evidence associations. Product integrations are documented. CircleCI’s own current internal AI coding toolchain is not established.
+- [CircleCI](../companies/circleci/index.md): 1 indexed evidence associations. Reported Chunk factory, CLI, worktrees, microVM sidecars and role-specific Claude agents; public factory access is waitlisted, not installed here.
 - [Cloudflare](../companies/cloudflare/index.md): 6 indexed evidence associations. OpenCode-based review orchestration, GitLab CI, Cloudflare Access/AI Gateway, Backstage and AGENTS.md context, governed Engineering Codex. The Codex is internal standards, not OpenAI Codex.
 - [Coinbase](../companies/coinbase/index.md): 7 indexed evidence associations. June internal tooling: screenshot inputs, reference implementations, versioned rules/templates and local checks. May Mux: worktree/branch/terminal isolation within a broader portfolio including Cursor, Copilot, OpenCode and Claude Code.
 - [Datadog](../companies/datadog/index.md): 8 indexed evidence associations. Named cases use Claude Code/Cursor/Codex and verification tools. Pinned redis-rust is research, not a production replacement.

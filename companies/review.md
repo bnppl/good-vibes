@@ -2,7 +2,7 @@
 title: Company research review
 parent: Companies
 nav_order: 32
-last_updated: '2026-10-26'
+last_updated: '2026-11-30'
 last_read: null
 status: unread
 ---
@@ -46,7 +46,7 @@ Counts describe this cache, not engineering excellence. Research depth follows a
 
 - **Stripe, Monzo, Block and Coinbase:** added technical mechanics, observed human boundaries and chronology. Coinbase now has an inspected full authored Figma-to-code account rather than only an archive summary. Monzo’s designer-contribution case separates review and engineering deployment. Block’s migration retrospective spans older work as well as 2026; it is not an overnight rewrite.
 - **Shopify, Spotify, Cloudflare and Mozilla:** incorporated independent verification and failure cases. Stale CI cannot approve a newer Shopify change. Some Spotify migrations lacked automated build-time verification and depended on owning-team review, while other work was deferred. Mozilla’s hardening account is a specific development activity, not a universal feature-delivery policy.
-- **GitHub, Microsoft, GitLab and CircleCI:** preserved team and ownership boundaries. GitLab’s dated playbook is declared policy rather than observed organisation-wide compliance. Microsoft’s rollout paper measures proxies and associations, not customer value directly. CircleCI’s internal-use evidence remains insufficient for a full current workflow.
+- **GitHub, Microsoft, GitLab and CircleCI:** preserved team and ownership boundaries. GitLab’s dated playbook is declared policy rather than observed organisation-wide compliance. Microsoft’s rollout paper measures proxies and associations, not customer value directly. At the 26 October cutoff, CircleCI’s internal-use evidence was insufficient; the 30 November update below supersedes that gap for its factory team.
 - **Duolingo, 37signals, PostHog and JPMorgan Chase:** added concrete testing, editor and DevEx cases where available. DHH’s personal account no longer stands in for the entire 37signals study. JPMorgan’s primary strategy material provides recommendations without establishing an internal implementation-to-release sequence.
 - **Uber, Zalando, Datadog and Grafana Labs:** expanded intent review, risk, economics and migration cases. Datadog’s research prototype retains its non-production and consistency limitations. Grafana’s migration account includes real execution and rollout failures. Zalando documents uneven effects, including larger PRs and complexity concerns.
 
@@ -67,3 +67,7 @@ Checks covered required chapters, exact dimension identities/titles, frontmatter
 Actual Chromium checks used the real Liquid comparison/deck layouts rendered from the cached pages under the site’s `/good-vibes` base path. Passed: 20-company discovery, the three-company limit, name/alias search, industry and dimension filters, reported-use filtering, query-state reload, cached-detail paths, cross-industry scope notices, all 89 cards, saved-card persistence, mobile overflow and three-card horizontal scrolling. The existing 20-engineer comparison also passed a regression check. No browser JavaScript errors were observed. Desktop/mobile screenshots were inspected for layout.
 
 This validates the rendered views and their behaviour, not the companies’ reported productivity outcomes. A complete Ruby/Jekyll build was not run because that runtime is unavailable; the Liquid/Markdown fixture does not execute Jekyll theme/plugin integration. No example implementation, company harness or private system was executed.
+
+## 30 November targeted refresh — CircleCI
+
+The table and counts above are the retained **26 October snapshot**. [S06](circleci/sources.md#s06), published 19 November, supersedes CircleCI's internal-case gap for its factory team. The current cache has six sources, five cards and one unsupported dimension (general refactoring method). C01–C12 meanings and card IDs remain stable; Card 01 now dates the former gap. This is a source-inspected retrospective, not an executed factory or company-wide productivity result. Comparison fields, route data and pipeline/bootstrap derivatives use the same claims.

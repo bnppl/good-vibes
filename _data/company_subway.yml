@@ -1,4 +1,4 @@
-checked: '2026-10-27'
+checked: '2026-11-30'
 window: Publications from 1 October 2025; cases retain their own dates.
 cases:
 - id: stripe
@@ -504,10 +504,55 @@ cases:
   boundary: Two evaluated workloads; codec proofs and sampled output equality are different evidence. No proof of arbitrary
     application correctness is claimed.
   loop: ''
-excluded:
 - id: circleci
   name: CircleCI
-  reason: The cache does not establish a detailed recent internal AI-assisted development sequence.
+  case: Chunk factory · approved plan to human merge
+  published: '2026-11-19'
+  source: https://circleci.com/blog/chunk-factory/
+  sourceSection: How a change moves; validation; integration
+  kind: Reported team use
+  group: delivery
+  steps:
+  - station: plan
+    label: Approve design and units
+    actor: Human
+    detail: An architect proposes outcome, design and work units; an engineer approves before implementation.
+  - station: context
+    label: Prepare worktree and sidecar
+    actor: Harness
+    detail: A plan gets a branch/worktree and an isolated development environment.
+  - station: change
+    label: Implement one unit
+    actor: Agent
+    detail: Builder, scout and QA roles have distinct responsibilities; blockers remain explicit.
+  - station: checks
+    label: Validate and review
+    actor: Mixed
+    detail: Configured gates and prompt reviews return feedback before opening a PR.
+  - station: pr
+    label: Open the pull request
+    actor: Harness
+    detail: The proposed change links back to the plan.
+  - station: ci
+    label: Check integration
+    actor: Mixed
+    detail: Normal CI and automated review run; failures and conflicts return as corrective tasks.
+  - station: human
+    label: Decide whether to merge
+    actor: Human
+    detail: Passing CI and bot approval produce readiness, not the final human decision.
+  - station: merge
+    label: Merge and close plan
+    actor: Human / Harness
+    detail: An engineer merges; the factory observes the merge and closes the plan.
+  tools:
+  - name: Chunk factory
+    relationship: Reported internal team use; waitlisted access
+  - name: Chunk sidecars
+    relationship: Per-plan Linux microVM environment
+  boundary: An engineer merges; production deployment authority is not established. No independent execution.
+  loop: CI failures, review feedback and conflicts return as corrective tasks.
+excluded:
 - id: jpmorgan-chase
   name: JPMorgan Chase
   reason: Adoption and strategy material do not establish a reconstructable delivery sequence.

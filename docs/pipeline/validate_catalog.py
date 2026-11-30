@@ -18,5 +18,9 @@ for item in d['items']:
    if anchor: assert re.search(r'id=[\"\x27]'+re.escape(anchor)+r'[\"\x27]',path.read_text()),o[key]
 counts=collections.Counter(o['entity'] for i in d['items'] for o in i['observations'])
 for e in entities.values():assert counts[e['id']]==e['observations']
-assert not counts['companies/circleci'] and not counts['engineers/chip-huyen'] and not counts['engineers/andrej-karpathy']
+assert not counts['engineers/chip-huyen'] and not counts['engineers/andrej-karpathy']
+# November's authored factory case replaces CircleCI's earlier evidence gap.
+chunk=next(i for i in d['items'] if i['id']=='platform-circleci-chunk')
+assert chunk['type']=='harness' and chunk['stage']=='platform'
+assert any(o['entity']=='companies/circleci' and o['kind']=='Reported team use' and o['register'].endswith('#s06') for o in chunk['observations'])
 print(f"PASS: {len(entities)} profiles, {len(ids)} entries, {sum(counts.values())} evidence associations; all local claim/source anchors exist")

@@ -2,7 +2,7 @@
 title: "Sources"
 parent: "Agent Architecture Patterns"
 nav_order: 5
-last_updated: 2026-11-29
+last_updated: 2026-11-30
 last_read: null
 status: unread
 ---
@@ -126,3 +126,7 @@ Most useful for: infrastructure engineers supporting agent systems.
 ## November 29, 2026: Stream State and Recovery
 
 [Pydantic AI v2.77.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.77.0), published 27 November (release commit shown as `435f94c`); inspected 29 November. [PR #14086](https://github.com/pydantic/pydantic-ai/pull/14086), merged 27 November: read contract, migration warning, adapter/continuation diff and visible Anthropic regression test. Its main three-provider test file did not fully render; mocked-transport coverage is described by the maintainer, not independently executed here. No installation, production reliability estimate or company-wide practice is inferred.
+
+## November 30, 2026: Remove the stale timer
+
+Re-read Anthropic's [context engineering](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents) (29 September 2025) and [long-running harness](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents) (26 November 2025) accounts on 30 November. Neither inspected article establishes the production page's attributed universal 35-minute threshold. Removed that unsupported number and aligned it with existing task/behaviour-based checkpoint advice. These are historical sources, not new 2026 experiments.

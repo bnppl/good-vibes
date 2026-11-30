@@ -3,7 +3,7 @@ title: CircleCI — shortlist background
 parent: CircleCI
 nav_order: 7
 nav_exclude: true
-last_updated: '2026-10-26'
+last_updated: '2026-11-30'
 last_read: null
 status: unread
 ---
@@ -49,3 +49,7 @@ Practice dates are those described in the source, not the date of this review. E
 - What changed in defect rate, lead time, operational outcomes and cost per completed task?
 
 A product AI feature, a tool capability demo or an adoption percentage alone cannot answer those questions.
+
+## 30 November 2026: the October gap is superseded
+
+The October current-window profile marked every internal-practice dimension unknown. The later [S06 factory account](sources.md#s06) now supports C01–C04 and C06–C12. Original claim meanings remain stable; the old evidence gap was dated, not a claim that the company lacked these practices. Card 01 now explains that chronology; Cards 02 and 03 retain their historical commentary scope.

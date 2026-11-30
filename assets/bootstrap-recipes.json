@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed": "2026-11-29",
+  "reviewed": "2026-11-30",
   "items": {
     "define-1": {
       "mode": "process",
@@ -1456,6 +1456,12 @@
       "mode": "process",
       "instructions": [
         "Treat Datadog’s hunt pipeline as an internal-system pattern. For a disposable local fixture, agree security requirements, separate hidden reference cases from agent inputs, repeat bounded checks and keep unresolved reproduction explicitly unverified. Do not scan third-party or production systems as a bootstrap smoke test."
+      ]
+    },
+    "platform-circleci-chunk": {
+      "mode": "internal",
+      "instructions": [
+        "Treat Chunk factory as reported team infrastructure with waitlisted access, not a verified public install. Adapt an approved plan, isolated unit, existing checks, durable task state and human merge checkpoint locally; document omissions. Do not guess a factory package or enable credentials merely from this source."
       ]
     }
   }

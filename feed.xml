@@ -11,7 +11,23 @@ sitemap: false
     <description>Significant research findings, corrections and practical additions to the Good Vibes AI engineering knowledge base.</description>
     <language>en-GB</language>
     <atom:link href="https://bnppl.github.io/good-vibes/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 29 Nov 2026 08:21:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:33:03 +0000</lastBuildDate>
+    <item>
+      <title>CircleCI’s factory case fills an internal-workflow evidence gap</title>
+      <link>https://bnppl.github.io/good-vibes/companies/circleci/</link>
+      <guid isPermaLink="false">good-vibes:2026-11-30:circleci-chunk-factory</guid>
+      <pubDate>Mon, 30 Nov 2026 08:33:03 +0000</pubDate>
+      <description>Added qualified team evidence for approved plans, durable coordination, layered checks and human merge. Updated comparisons, slides, routes, pipeline and bootstrap guidance. Before/after activity is not causal productivity. Source: https://circleci.com/blog/chunk-factory/ .</description>
+      <category>Engineering practice</category>
+    </item>
+    <item>
+      <title>Removed an unsupported 35-minute context-drift threshold</title>
+      <link>https://bnppl.github.io/good-vibes/agent-patterns/production.html#common-production-failure-modes</link>
+      <guid isPermaLink="false">good-vibes:2026-11-30:drift-timer-correction</guid>
+      <pubDate>Mon, 30 Nov 2026 08:33:03 +0000</pubDate>
+      <description>Aligned the production chapter with task- and behaviour-based checkpoints. The inspected Anthropic accounts do not establish a universal failure timer. Source: https://www.anthropic.com/research/effective-harnesses-for-long-running-agents .</description>
+      <category>Engineering practice</category>
+    </item>
     <item>
       <title>Preserve partial output without declaring a run complete</title>
       <link>https://bnppl.github.io/good-vibes/agent-patterns/production.html#november-2026-partial-output-is-not-completion</link>
