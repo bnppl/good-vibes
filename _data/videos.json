@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T08:15:01Z",
+  "updated_at": "2026-12-02T08:13:28Z",
   "entries": [
     {
       "id": "6_BcCthVvb8",
@@ -719,6 +719,29 @@
         {
           "path": "context-engineering/agentic-dev.md",
           "note": "A critical perspective on one-shot versus iterative AI-assisted development; advice and commentary, not a controlled comparison of SDD frameworks."
+        }
+      ]
+    },
+    {
+      "id": "pUHA_jNwuYE",
+      "title": "Spec-driven development: the AI engineering workflow at Notion | Ryan Nystrom",
+      "channel": "How I AI",
+      "published_on": "2026-05-11",
+      "kind": "Practitioner interview",
+      "summary": "Ryan Nystrom discusses committing specs to the repository, background coding agents and fast CI in a Notion engineering workflow.",
+      "qualification": "Older coverage addition. Verified from the indexed original publisher description; direct YouTube retrieval was blocked. No transcript review or independent workflow reproduction. Description-level claims do not establish company-wide practice.",
+      "source_url": "https://www.youtube.com/watch?v=pUHA_jNwuYE",
+      "checked_on": "2026-12-02",
+      "added_at": "2026-12-02T08:13:28Z",
+      "duration": null,
+      "topics": [
+        {
+          "path": "context-engineering/agentic-dev.md",
+          "note": "A named practitioner account connecting versioned specifications, background implementation and CI feedback."
+        },
+        {
+          "path": "frameworks/index.md",
+          "note": "Background on a spec-first workflow; not a demonstration or comparison of the named frameworks."
         }
       ]
     }

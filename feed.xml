@@ -11,7 +11,23 @@ sitemap: false
     <description>Significant research findings, corrections and practical additions to the Good Vibes AI engineering knowledge base.</description>
     <language>en-GB</language>
     <atom:link href="https://bnppl.github.io/good-vibes/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 30 Nov 2026 08:33:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:15:56 +0000</lastBuildDate>
+    <item>
+      <title>Verify sandbox activation before trusting a successful flow</title>
+      <link>https://bnppl.github.io/good-vibes/verification/agent-security.html#december-2026-verify-the-sandbox-started</link>
+      <guid isPermaLink="false">good-vibes:2026-12-02:sandbox-activation</guid>
+      <pubDate>Wed, 02 Dec 2026 08:15:56 +0000</pubDate>
+      <description>Added a qualified sandbox example and refreshed Card 11 and bootstrap checks. Separate setup and runtime access, and test activation plus harmless denied effects. Source: https://about.gitlab.com/blog/verify-duo-agent-platform-sandbox-rules/</description>
+      <category>Verification</category>
+    </item>
+    <item>
+      <title>Review agreement can discard a correct finding</title>
+      <link>https://bnppl.github.io/good-vibes/agent-patterns/multi-agent.html#december-2026-agreement-can-hide-a-miss</link>
+      <guid isPermaLink="false">good-vibes:2026-12-02:review-aggregation</guid>
+      <pubDate>Wed, 02 Dec 2026 08:15:56 +0000</pubDate>
+      <description>Added qualified review-aggregation and metric guidance; refreshed Card 14. Evaluate the combined review and its reference set, cost and missed minority findings. Source: https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</description>
+      <category>Verification</category>
+    </item>
     <item>
       <title>CircleCI’s factory case fills an internal-workflow evidence gap</title>
       <link>https://bnppl.github.io/good-vibes/companies/circleci/</link>

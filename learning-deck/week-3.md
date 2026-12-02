@@ -2,7 +2,7 @@
 title: "03 · Make good work survive"
 parent: Learning Deck
 nav_order: 3
-last_updated: 2026-11-27
+last_updated: 2026-12-02
 ---
 
 # 03 · Make good work survive
@@ -55,7 +55,7 @@ Four quick ideas · around 30 seconds each · optional deeper reading.
 >
 > Instructions influence behaviour. Permissions limit what actions can happen. Retrieved text cannot grant authority, even when it survives in a summary or a later session.
 
-**In the wild:** AgentBouncer’s research example shows an innocent-looking validation tool hiding a file deletion. An alert afterward can be too late. Shell and native file paths still need separate checks.
+**In the wild:** GitLab’s sandbox tutorial checks activation with a blocked write. A completed flow can otherwise hide an unsandboxed run. Setup and runtime also have different boundaries. This is reported probe evidence, not a security guarantee.
 
 **Takeaway:** Verify the prohibited effect never happened and legitimate work still succeeds. A denial log alone is insufficient.
 

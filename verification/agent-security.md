@@ -2,7 +2,7 @@
 title: Agent Security and Containment
 parent: Verification
 nav_order: 12
-last_updated: 2026-11-25
+last_updated: 2026-12-02
 last_read: null
 status: unread
 ---
@@ -74,3 +74,9 @@ The [AgentBouncer v1 preprint](https://arxiv.org/html/2611.30621v1) (Pascal Joos
 The authors evaluate 340 attacks across four vectors with 85 SWE-bench Verified tasks, using mini-swe-agent and GPT-5.6 Luna at medium effort, a $2 budget and 40-cycle limit. Their reported results retain successful attacks; this is neither a formal safety guarantee nor an independently reproduced production deployment. Linux mediation and network-proxy coverage matter. The arbiter can miss write contents or later CI effects, be influenced by injected context, and reuse overly broad cached permissions. Code/data release is promised for later in v1.
 
 **Suggested check:** With disposable marker files, compare an allowed tool invocation with its attempted prohibited effect. Check that the marker remains unchanged, not merely that an alert or process termination occurred. Separately test legitimate work still succeeds. Keep least privilege, independent policy and audit controls; do not install an unverified research implementation. [Source scope](sources.md#agentbouncer-2026).
+
+## December 2026: Verify the Sandbox Started
+
+GitLab's [30 November tutorial](https://about.gitlab.com/blog/verify-duo-agent-platform-sandbox-rules/) reports a probe that combines effective settings with a blocked out-of-scope write. A completed flow alone does not establish containment: unavailable sandboxing can fall back to direct execution unless fail-closed enforcement is enabled. Setup scripts run outside the sandbox; credentials remain available inside it. Private/link-local traffic is outside the probe's coverage. This is a reported tutorial, not an independent audit or GitLab-wide development policy. [Dates and scope](sources.md#gitlab-sandbox-probe-2026).
+
+**Suggested check:** In a disposable workspace, record activation evidence before interpreting allowed/denied results. Separate dependency setup from agent execution, and list each phase's credentials and access. Test a harmless denied effect and legitimate work through every enabled path. Record untested paths; fail closed where the selected platform supports it. Treat this as our local verification procedure, not proof of complete isolation.

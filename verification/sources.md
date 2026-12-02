@@ -2,7 +2,7 @@
 title: "Sources"
 parent: "Verification"
 nav_order: 10
-last_updated: 2026-11-27
+last_updated: 2026-12-02
 last_read: null
 status: unread
 ---
@@ -430,3 +430,15 @@ The [doc-and-modernize skill at 1899b18](https://github.com/github/awesome-copil
 ## November 27, 2026: A Moving Production Oracle
 
 [Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust), Anthropic Engineering, published 25 November; inspected 27 November. Read verification, privacy, inner/outer and memory loops. First-party retrospective; no implementation revision, independent reproduction or causal productivity estimate established. Supports the [scoped migration case](characterization-and-handoff.md#november-2026-matching-outputs-still-needs-review).
+
+<a id="gitlab-sandbox-probe-2026"></a>
+
+## December 2, 2026: Sandbox Activation Evidence
+
+[How to verify your GitLab Duo Agent Platform sandbox rules](https://about.gitlab.com/blog/verify-duo-agent-platform-sandbox-rules/) — Ricardo Amarilla Villalba, published 30 November; inspected 2 December. Reported practice: flexible/strict probes on 16 October and flexible rerun on 17 November. Read configuration, setup boundary, checks and limitations. No probe execution or revision-pinned installation review. Supports the [containment example](agent-security.md#december-2026-verify-the-sandbox-started).
+
+<a id="review-ensembles-2026"></a>
+
+## December 2, 2026: Review Ensemble Evidence
+
+[More agents, fewer blind spots: Inside GitHub Copilot code review](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/) — Alejandro Carderera de Diego and Timothée Defoin, published 30 November; inspected 2 December. Read aggregation and measurement methods. Reported experiments: 1.4 million PRs, 16 September–7 October; 30,000 internal GitHub/Microsoft reviews, 2–7 October. Related-company samples are not independent replications. Supports [coordination](../agent-patterns/multi-agent.md#december-2026-agreement-can-hide-a-miss) and [evaluation](agent-evaluation.md#december-2026-review-recall-needs-a-reference-set); no company-wide practice claim.

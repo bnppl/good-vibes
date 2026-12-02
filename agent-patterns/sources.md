@@ -2,7 +2,7 @@
 title: "Sources"
 parent: "Agent Architecture Patterns"
 nav_order: 5
-last_updated: 2026-11-30
+last_updated: 2026-12-02
 last_read: null
 status: unread
 ---
@@ -130,3 +130,7 @@ Most useful for: infrastructure engineers supporting agent systems.
 ## November 30, 2026: Remove the stale timer
 
 Re-read Anthropic's [context engineering](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents) (29 September 2025) and [long-running harness](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents) (26 November 2025) accounts on 30 November. Neither inspected article establishes the production page's attributed universal 35-minute threshold. Removed that unsupported number and aligned it with existing task/behaviour-based checkpoint advice. These are historical sources, not new 2026 experiments.
+
+## December 2, 2026: Review Aggregation
+
+The [dated review-ensemble register](../verification/sources.md#review-ensembles-2026) records the source, populations and limits behind the [coordination example](multi-agent.md#december-2026-agreement-can-hide-a-miss). Keep product evaluation separate from a company's general engineering workflow.

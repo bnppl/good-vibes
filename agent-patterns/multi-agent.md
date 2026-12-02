@@ -2,7 +2,7 @@
 title: "Multi-Agent Patterns"
 parent: "Agent Architecture Patterns"
 nav_order: 2
-last_updated: 2026-11-23
+last_updated: 2026-12-02
 last_read: null
 status: unread
 ---
@@ -191,3 +191,9 @@ Anthropic's [October 22 guidance](https://claude.com/resources/articles/building
 Replit's [19 November benchmark](https://frontier.replit.com/throwing-headcount-at-the-problem/) compares six models at 1/8/16/32 agents over two-hour optimisation runs. On NumPy, Opus 5.5 improved workload runtime 3.7× solo versus 18.9× with 32 agents; GPT-6.2 Astra's larger teams regressed below its solo score on three reported codebases. These are vendor-reported runtime gains, not developer-productivity or equal-compute gains. Four libraries are analysed; team size increases resources. Replication and uncertainty are not established here. *(covered in TL;DR AI, November 2026)*
 
 **Suggested experiment:** Keep model, task and acceptance checks fixed; compare a small team against one agent under explicit time and cost budgets. Record ownership collisions, coordinator backlog, merge failures and review effort. Repeat before choosing a topology. See [evaluation](../verification/agent-evaluation.md) and [protected performance checks](../verification/test-the-tests.md#november-2026-protect-performance-measurement).
+
+## December 2026: Agreement Can Hide a Miss
+
+GitHub's [30 November review-agent account](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/) combines complementary reviewers through voting or agentic aggregation. Voting can suppress a valid minority finding; aggregation adds cost and latency. Its 60/84/94-percent illustration assumes independent detection and is not measured production recall. This is vendor-reported product evaluation, not a general rule that more agents win. [Evidence scope](../verification/sources.md#review-ensembles-2026).
+
+**Suggested comparison:** Keep tasks, acceptance criteria and budget visible. Compare one reviewer with a small ensemble, then score the final combined review, including lost minority findings, duplicate reports, false positives and human triage time. Inspect correlated misses rather than equating agreement with correctness. [Evaluation boundary](../verification/agent-evaluation.md#december-2026-review-recall-needs-a-reference-set).

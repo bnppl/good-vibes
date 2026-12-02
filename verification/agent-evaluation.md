@@ -2,7 +2,7 @@
 title: Agent Evaluation
 parent: Verification
 nav_order: 11
-last_updated: '2026-11-24'
+last_updated: 2026-12-02
 last_read: null
 status: unread
 ---
@@ -84,3 +84,9 @@ Datadog's [18 November hunt account](https://www.datadoghq.com/blog/datadogs-age
 Uber's [skill evaluation account](https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/) separates the path taken from the outcome and compares real prompts with and without a skill. Its concurrent-session temporary-file failure illustrates why a clean single-user run can miss operational defects. This is a reported internal case, not proof that every skill improves delivery.
 
 **Suggested adaptation:** Repeat matched runs from isolated states, record skill/model/host revisions, and blind outcome review where practical. Treat a prescribed tool sequence as a diagnostic unless it is itself a requirement; valid alternative paths must remain possible. Keep cost, outcome and trajectory scores separate. Turn a confirmed failure into a regression, then retest after upgrades. [Evidence limits](../companies/uber/sources.md#s04).
+
+## December 2026: Review Recall Needs a Reference Set
+
+In [GitHub's review evaluation](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/), recall is estimated against issues found by other agents or humans. Separate agents label severity and addressed/ignored outcomes. These observations do not establish a complete defect inventory or downstream correctness. [Source and populations](sources.md#review-ensembles-2026).
+
+**Suggested check:** State how reference defects were obtained, calibrate graders against human-reviewed examples, and keep explicit invalidity feedback separate from ignored comments. Test whether aggregation discards a true finding. Report the final review's quality, cost, latency and triage burden together.
