@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T08:13:28Z",
+  "updated_at": "2026-12-03T08:43:22Z",
   "entries": [
     {
       "id": "6_BcCthVvb8",
@@ -742,6 +742,33 @@
         {
           "path": "frameworks/index.md",
           "note": "Background on a spec-first workflow; not a demonstration or comparison of the named frameworks."
+        }
+      ]
+    },
+    {
+      "id": "Zo4hSRXD1Ww",
+      "title": "Closing the Agentic Loop - Kent C. Dodds",
+      "channel": "AI Engineer",
+      "published_on": "2026-12-02",
+      "kind": "Practitioner conference talk",
+      "summary": "Kent C. Dodds describes Kody’s reusable primitives, decision records, PR contracts, verification checks and production feedback loop.",
+      "qualification": "Verified from the indexed original conference-channel description and speaker outline; direct YouTube retrieval was blocked. No transcript review or independent reproduction. A personal workflow account does not establish general effectiveness or safe automatic merging.",
+      "source_url": "https://www.youtube.com/watch?v=Zo4hSRXD1Ww",
+      "checked_on": "2026-12-03",
+      "added_at": "2026-12-03T08:43:22Z",
+      "duration": null,
+      "topics": [
+        {
+          "path": "context-engineering/agentic-dev.md",
+          "note": "A named practitioner workflow connecting implementation, PR verification and production feedback."
+        },
+        {
+          "path": "context-engineering/harness-engineering.md",
+          "note": "Connects reusable primitives, deterministic shipping checks and recovery controls in a personal system."
+        },
+        {
+          "path": "context-engineering/instruction-layer.md",
+          "note": "Description-level example of a short AGENTS.md routing to primitives and decision records."
         }
       ]
     }

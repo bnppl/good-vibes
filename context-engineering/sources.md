@@ -2,7 +2,7 @@
 title: "Sources"
 parent: "Context Engineering"
 nav_order: 11
-last_updated: 2026-11-27
+last_updated: 2026-12-03
 last_read: null
 status: unread
 ---
@@ -685,3 +685,9 @@ See the [research run record](../study-briefings/2026-10-26.md) for scope, appli
 OfficeQA Pro v2 contains 90 questions; MLE-bench Lite contains 22 competitions. Four evaluated models: GPT-6.1 Sol, Kimi K3, DeepSeek V4 Pro and Claude Opus 5.5; context budgets 8K–512K. The baseline compacts at 80%, retaining initial instructions and ten recent events; the model-driven condition adds the context API, usage indicator, warning and an 85% timing instruction. Figure 3 includes errors and reports replicate means/ranges; it does not supply a general software-delivery effect size.
 
 Limitations: small task sets, simulated context pressure and oldest-event fallback, uncertain training histories, unequal API uptake and prompt-sensitive timing. The separate suffix-cache prototype uses Qwen3.6-27B in one serving engine and measures prefill compute, not end-to-end latency or bill savings. Exact harness commit and model snapshot identifiers were not established from this reading. No training cause, default compaction threshold, model ranking or deployment benefit is inferred. No model, harness or serving engine was installed or run here.
+
+<a id="freehand-2026"></a>
+
+## December 3, 2026: Model–Harness Fit
+
+[Freehand: The Bitter Lesson Comes to Agent Harnesses, v1](https://arxiv.org/html/2612.02442v1) — Zezi Zeng and coauthors; submitted 1 December, inspected 3 December. Read architecture, setup, main results, ablations, lower-tier reversal and accounting. Five benchmark domains; GPT-6-astra, Claude Opus 5.5 and Gemini 4 Carbon, high reasoning; 2–5 rounds per benchmark. Evaluated releases and runners are pinned in Appendix C; costs use list prices and runtimes use normalization. Evaluation dates are not established here; per-setting uncertainty varies. This is a preprint, not independent replication, an internal Microsoft development case or a safety guarantee. Supports the [qualified harness experiment](harness-engineering.md#december-2026-test-the-presets-keep-the-boundary). No installation or runtime reproduction was performed.

@@ -2,7 +2,7 @@
 title: Agent Evaluation
 parent: Verification
 nav_order: 11
-last_updated: 2026-12-02
+last_updated: 2026-12-03
 last_read: null
 status: unread
 ---
@@ -39,6 +39,8 @@ Reset the environment between attempts. Keep a copy of the task/rubric outside t
 ## Keep comparisons fair
 
 Change one variable at a time: instructions, retrieval, tool interface, feedback, or orchestration. Keep other configuration and starting state fixed. Repeat selected tasks under each configuration and alternate run order when practical. Account for cache effects and document model or service changes you cannot control.
+
+When choosing across model tiers, run both candidate harnesses on each model under the same task and budget protocol. A harness result on one model need not transfer to another. This is a proposed local comparison, informed by the [model–harness fit evidence](../context-engineering/sources.md#freehand-2026).
 
 Report counts and variation alongside averages. Five learning tasks cannot justify a population-wide productivity claim. Distinguish improvement on tasks used for tuning from results on unseen tasks. If the same held-out tasks repeatedly guide revisions, they have become tuning data; reserve new ones before making broader claims.
 

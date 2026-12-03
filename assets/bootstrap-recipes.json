@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed": "2026-12-02",
+  "reviewed": "2026-12-03",
   "items": {
     "define-1": {
       "mode": "process",
@@ -74,7 +74,7 @@
     "plan-1": {
       "mode": "process",
       "instructions": [
-        "Split the first useful feature into a small reviewable change. Record the plan, allowed files and stop condition; finish one verified slice before adding parallelism. If a team is justified, compare a small team with the same model and task under explicit time/cost budgets; record ownership conflicts and coordinator backlog. A solo model ranking does not establish team fit. This is our local evaluation adaptation."
+        "Split the first useful feature into a small reviewable change. Record the plan, allowed files and stop condition; finish one verified slice before adding parallelism. If a team is justified, compare a small team with the same model and task under explicit time/cost budgets; record ownership conflicts and coordinator backlog. A solo model ranking does not establish team fit. Before adding procedural scaffolding, compare the current harness with one simplification at fixed permissions and budget. Repeat per selected model tier; retain acceptance checks and an audit record outside editable working memory. See context-engineering/harness-engineering.md#december-2026-test-the-presets-keep-the-boundary. This is our local evaluation adaptation."
       ]
     },
     "plan-2": {

@@ -2,7 +2,7 @@
 title: "Orchestration Layer"
 parent: "Context Engineering"
 nav_order: 6
-last_updated: 2026-11-27
+last_updated: 2026-12-03
 last_read: null
 status: unread
 ---
@@ -282,3 +282,9 @@ The [NOOA context-management preprint](https://arxiv.org/html/2611.34147v1) (Dev
 The comparison uses a specific baseline: summarize at 80%, retaining initial instructions and ten recent events. The model-driven setup includes live usage, pressure warnings and an instruction to consider compaction at 85%. Across four models, budgets of 8K–512K and 22 MLE-bench Lite competitions, benefits vary; the ML-engineering effect is much smaller. Removing the timing cue makes some models compact too early. Neither threshold is a universal recommendation.
 
 **Suggested experiment:** Compare the current harness with one candidate policy at fixed task/model/budget. Record API use, trigger timing, recoverable original evidence, final correctness and cumulative token use. Test retrieving a fact omitted from a summary. Small simulated-pressure benchmarks do not establish long-horizon reliability; model-training explanations remain conjecture. Keep the working default until local evidence supports changing it. [Source scope](sources.md#model-managed-context-2026).
+
+## December 2026: Working Memory Is Not the Audit Record
+
+The [Freehand harness example](harness-engineering.md#december-2026-test-the-presets-keep-the-boundary) adds evidence for evaluating context policy together with model capability. It does not replace the earlier NOOA result with another universal compaction default.
+
+**Suggested check:** If a candidate may edit its active transcript, retain original tool outputs and authoritative task/check results separately. Test retrieval of a fact removed from working context, and compare final outcomes at the same resource limits. A compact working state and an independently inspectable run record serve different purposes.

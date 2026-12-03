@@ -2,7 +2,7 @@
 title: "Harness Engineering"
 parent: "Context Engineering"
 nav_order: 10
-last_updated: 2026-10-26
+last_updated: 2026-12-03
 last_read: null
 status: unread
 ---
@@ -12,7 +12,7 @@ status: unread
 {: .hook }
 > **Agent = Model + Harness.**
 >
-> The third phase of AI engineering maturity — and the one that makes agents production-ready.
+> The runtime around the model: tools, feedback, state and enforced boundaries. Evaluate which procedures help on your tasks.
 
 {: .in-short }
 - **Prompt engineering** (2024) optimizes wording. **Context engineering** (2025) optimizes information. **Harness engineering** (2026) optimizes the environment.
@@ -93,3 +93,9 @@ Progressive disclosure, compression, and instruction files (all context engineer
 ## Evaluate the boundary and the feedback
 
 Use [agent evaluation](../verification/agent-evaluation.md) to measure whether a harness change improves real tasks. Use [security and containment](../verification/agent-security.md) to distinguish model refusals, hook checks, and environment-enforced access boundaries. Preserve a simple baseline and include review effort and cost.
+
+## December 2026: Test the Presets, Keep the Boundary
+
+The [Freehand v1 preprint](https://arxiv.org/html/2612.02442v1) reports that a shell, editable working transcript and resource feedback outperformed heavier harnesses on its tested frontier-model settings; lower-tier Terminal-Bench 4 comparisons reversed the result. This is author-reported benchmark evidence, not a production-security evaluation or a universal recommendation to remove scaffolding. [Protocol and scope](sources.md#freehand-2026).
+
+**Suggested experiment:** In disposable fixtures, compare the current harness with one procedural simplification at fixed model, task, permissions and budget. Preserve acceptance checks, external audit evidence and consequential-action boundaries. The candidate's editable working memory must not become the authoritative record of whether it passed. Measure final correctness, regressions, review effort and cost before retaining the change. Keep a rollback path; fewer instructions alone do not establish a better system.

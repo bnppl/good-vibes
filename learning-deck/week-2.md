@@ -2,7 +2,7 @@
 title: "02 · Give the agent what it needs"
 parent: Learning Deck
 nav_order: 2
-last_updated: 2026-11-29
+last_updated: 2026-12-03
 ---
 
 # 02 · Give the agent what it needs
@@ -39,11 +39,11 @@ Four quick ideas · around 30 seconds each · optional deeper reading.
 >
 > A harness connects the model to tools, checks, state, and permissions. Feedback only helps the next decision when it reaches the agent in a form it can act on.
 
-**In the wild:** “Expected 10 XP, received 20” points at a real mismatch. A buried CI failure leaves the agent guessing.
+**In the wild:** Freehand’s preprint keeps resource feedback while relaxing procedural presets. Reported results depend on model capability; this is not evidence of production safety.
 
-**Takeaway:** Close the loop between a failed check and the next action.
+**Takeaway:** Keep useful feedback. Test whether each procedure earns its cost.
 
-[Optional practice: session 6](../learning-plan.md#session-6-harness-engineering) · Go deeper: [Harness engineering](../context-engineering/harness-engineering.md)
+[Optional practice: session 6](../learning-plan.md#session-6-harness-engineering) · Go deeper: [Harness engineering](../context-engineering/harness-engineering.md#december-2026-test-the-presets-keep-the-boundary)
 
 ---
 

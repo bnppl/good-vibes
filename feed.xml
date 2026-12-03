@@ -11,7 +11,15 @@ sitemap: false
     <description>Significant research findings, corrections and practical additions to the Good Vibes AI engineering knowledge base.</description>
     <language>en-GB</language>
     <atom:link href="https://bnppl.github.io/good-vibes/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 02 Dec 2026 08:15:56 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:46:01 +0000</lastBuildDate>
+    <item>
+      <title>Test harness procedures against the model you use</title>
+      <link>https://bnppl.github.io/good-vibes/context-engineering/harness-engineering.html#december-2026-test-the-presets-keep-the-boundary</link>
+      <guid isPermaLink="false">good-vibes:2026-12-03:model-harness-fit</guid>
+      <pubDate>Thu, 03 Dec 2026 08:46:01 +0000</pubDate>
+      <description>Added qualified Freehand evidence, refreshed Card 06 and bootstrap comparisons. Test procedural simplification while preserving permissions, acceptance checks and independent audit evidence. Source: https://arxiv.org/html/2612.02442v1 .</description>
+      <category>Harness evaluation</category>
+    </item>
     <item>
       <title>Verify sandbox activation before trusting a successful flow</title>
       <link>https://bnppl.github.io/good-vibes/verification/agent-security.html#december-2026-verify-the-sandbox-started</link>
