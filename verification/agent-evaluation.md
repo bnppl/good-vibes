@@ -2,7 +2,7 @@
 title: Agent Evaluation
 parent: Verification
 nav_order: 11
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 last_read: null
 status: unread
 ---
@@ -27,6 +27,7 @@ Record each attempt independently:
 |---|---|
 | Configuration | Model identifier, tool/harness version, instructions, permissions, date |
 | Task and trial | Task ID, starting commit, fixtures, repeat number |
+| Target identity | Running revision/run ID, base URL, fixture/database namespace |
 | Correctness | Acceptance checks, existing regression checks, human assessment |
 | Operational behaviour | Scope violations, failed tool calls, retries, need for intervention |
 | Effort | Elapsed time, human review minutes, rework minutes |
@@ -92,3 +93,9 @@ Uber's [skill evaluation account](https://www.uber.com/us/en/blog/optimizing-ube
 In [GitHub's review evaluation](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/), recall is estimated against issues found by other agents or humans. Separate agents label severity and addressed/ignored outcomes. These observations do not establish a complete defect inventory or downstream correctness. [Source and populations](sources.md#review-ensembles-2026).
 
 **Suggested check:** State how reference defects were obtained, calibrate graders against human-reviewed examples, and keep explicit invalidity feedback separate from ignored comments. Test whether aggregation discards a true finding. Report the final review's quality, cost, latency and triage burden together.
+
+## December 2026: A Green Check Needs the Right Target
+
+Anton Sizikov's [3 December guidance](https://blog.cloud-eng.nl/2026/12/03/harness-engineering-part-4-many-sessions-one-human/) warns that separate worktrees still share ports and external state: Playwright can pass against another session's app if the target URL is wrong. This is practitioner advice, not a measured incident study or verified GitHub-wide workflow. [Source scope](sources.md#session-target-identity-2026).
+
+**Suggested check:** Record the checkout revision, run ID, base URL and fixture/database namespace with each result. Compare the running app's benign instance marker with the expected startup record before browser checks; stop on a mismatch. Demonstrate a relevant check detects a controlled change in the intended instance, rather than trusting the URL alone. Give sessions separate state where practical, or explicitly coordinate shared resources. Retain check artifacts with the tested revision, and verify the combined result after integration. This is our proposed local procedure; a matching marker does not prove every dependency was isolated.

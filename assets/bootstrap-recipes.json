@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed": "2026-12-03",
+  "reviewed": "2026-12-04",
   "items": {
     "define-1": {
       "mode": "process",
@@ -404,7 +404,7 @@
     "verify-7": {
       "mode": "public",
       "instructions": [
-        "Add a minimal Playwright browser smoke test for one user-visible journey on the requested web UI. Configure a local development-server fixture and capture failure artifacts. Defer this item with a reason if the project has no browser surface.",
+        "Add a minimal Playwright browser smoke test for one user-visible journey on the requested web UI. Configure a local development-server fixture and capture failure artifacts. Bind the app, tests and browser to the same per-session base URL; record revision/run ID and fixture/database namespace. Check a benign instance marker against the expected startup record before trusting a green result. Isolate or coordinate shared state explicitly. This is a local verification adaptation; see verification/agent-evaluation.md#december-2026-a-green-check-needs-the-right-target. Defer this item with a reason if the project has no browser surface.",
         "Resolve the official current installation and setup documentation for Playwright. Check OS, language/runtime, account/licence and host prerequisites; pin compatible project dependencies where applicable."
       ]
     },

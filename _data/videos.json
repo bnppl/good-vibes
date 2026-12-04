@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T08:43:22Z",
+  "updated_at": "2026-12-04T08:15:45Z",
   "entries": [
     {
       "id": "6_BcCthVvb8",
@@ -769,6 +769,25 @@
         {
           "path": "context-engineering/instruction-layer.md",
           "note": "Description-level example of a short AGENTS.md routing to primitives and decision records."
+        }
+      ]
+    },
+    {
+      "id": "JOprLyZZxjA",
+      "title": "Delivering Software at Chase | Smart Decoding Ep. 10",
+      "channel": "Chase",
+      "published_on": "2026-05-19",
+      "kind": "Company practitioner discussion",
+      "summary": "Named Chase practitioners discuss TrueCD, reliability checks, automated delivery controls and measured AI adoption.",
+      "qualification": "Older coverage addition. Verified from the indexed original publisher description; direct YouTube retrieval was blocked. No transcript review. The description’s AI-assistant and future-agent segments do not establish a deployed coding-agent workflow or bank-wide outcomes.",
+      "source_url": "https://www.youtube.com/watch?v=JOprLyZZxjA",
+      "checked_on": "2026-12-04",
+      "added_at": "2026-12-04T08:15:09Z",
+      "duration": null,
+      "topics": [
+        {
+          "path": "companies/jpmorgan-chase/index.md",
+          "note": "Chase-specific delivery background and AI-adoption discussion; not evidence that the whole group deploys autonomous coding agents."
         }
       ]
     }

@@ -2,7 +2,7 @@
 title: "01 · Build confidence"
 parent: Learning Deck
 nav_order: 1
-last_updated: '2026-11-24'
+last_updated: 2026-12-04
 ---
 
 # 01 · Build confidence
@@ -55,11 +55,11 @@ Four quick ideas · around 30 seconds each · optional deeper reading.
 >
 > A green suite only tells you what its checks observed. If a test never catches the bug, its passing result says little about that bug. For understood behaviour, first watch the relevant check fail for the intended reason.
 
-**In the wild:** A retry test must detect duplicate XP. A broken import is a different failure.
+**In the wild:** Sizikov’s December guidance warns that Playwright can pass against another session’s server. A separate worktree does not establish which running app was tested.
 
-**Takeaway:** Make the bug visible before you celebrate its disappearance.
+**Takeaway:** Make the bug visible on the intended instance before celebrating its disappearance.
 
-[Optional practice: session 3](../learning-plan.md#session-3-acceptance-tests-and-human-understanding) · Go deeper: [Agentic TDD](../verification/agentic-tdd.md) · [Dave Farley walkthrough](../engineers/dave-farley/research.md) · [Comprehension debt](../verification/comprehension-debt.md)
+[Optional practice: session 3](../learning-plan.md#session-3-acceptance-tests-and-human-understanding) · Go deeper: [Agentic TDD](../verification/agentic-tdd.md) · [Target identity](../verification/agent-evaluation.md#december-2026-a-green-check-needs-the-right-target) · [Dave Farley walkthrough](../engineers/dave-farley/research.md) · [Comprehension debt](../verification/comprehension-debt.md)
 
 ---
 

@@ -2,7 +2,7 @@
 title: "Sources"
 parent: "Verification"
 nav_order: 10
-last_updated: 2026-12-02
+last_updated: 2026-12-04
 last_read: null
 status: unread
 ---
@@ -442,3 +442,9 @@ The [doc-and-modernize skill at 1899b18](https://github.com/github/awesome-copil
 ## December 2, 2026: Review Ensemble Evidence
 
 [More agents, fewer blind spots: Inside GitHub Copilot code review](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/) — Alejandro Carderera de Diego and Timothée Defoin, published 30 November; inspected 2 December. Read aggregation and measurement methods. Reported experiments: 1.4 million PRs, 16 September–7 October; 30,000 internal GitHub/Microsoft reviews, 2–7 October. Related-company samples are not independent replications. Supports [coordination](../agent-patterns/multi-agent.md#december-2026-agreement-can-hide-a-miss) and [evaluation](agent-evaluation.md#december-2026-review-recall-needs-a-reference-set); no company-wide practice claim.
+
+<a id="session-target-identity-2026"></a>
+
+## December 4, 2026: Bind Checks to the Intended Session
+
+[Harness Engineering. Part 4: Many sessions, one human](https://blog.cloud-eng.nl/2026/12/03/harness-engineering-part-4-many-sessions-one-human/) — Anton Sizikov, published 3 December; inspected 4 December through indexed original text. Read isolation, ports/shared state, integration and disclosure. Direct page retrieval failed. The author discloses GitHub employment and personal opinions. This is guidance, with no verified practice period or measured improvement established here. Supports the [target-identity check](agent-evaluation.md#december-2026-a-green-check-needs-the-right-target), not company-profile claims. No configuration commands or runtime were independently verified.
