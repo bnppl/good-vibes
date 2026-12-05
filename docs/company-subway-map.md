@@ -31,7 +31,7 @@ Shared stations are broad activity categories. Exact meanings, actors and test t
 
 ## Not mapped
 
-Five entries remain excluded, with reasons visible in the map: JPMorgan Chase lacks a sufficiently detailed case in the cache; Microsoft supplies adoption/instruction evidence without a clear ordered internal case; GitLab supplies a declared playbook rather than reported execution; Uber’s selected overview combines workflows without one reconstructable case sequence; Zalando’s snapshot supplies separate adoption, preview and approval mechanisms without a specific agent-execution sequence. These are source/selection boundaries, not claims that those companies do not use AI.
+Four entries remain excluded, with reasons visible in the map: Microsoft supplies adoption/instruction evidence without a clear ordered internal case; GitLab supplies a declared playbook rather than reported execution; Uber’s selected overview combines workflows without one reconstructable case sequence; Zalando’s snapshot supplies separate adoption, preview and approval mechanisms without a specific agent-execution sequence. These are source/selection boundaries, not claims that those companies do not use AI.
 
 ## Interaction and validation
 
@@ -42,3 +42,7 @@ Validated at 320, 390, 768 and 1440 pixels with every route selected, source-spe
 ## 30 November addition
 
 CircleCI's 19 November Chunk factory team account adds approved plan → isolated unit → validation → PR/CI → human merge. Corrective feedback loops remain explicit; no production deployment stop is inferred. Existing mobile renderer code is unchanged. This addition received structural/built-data checks, not a repeat of the earlier interactive viewport audit.
+
+## 5 December addition
+
+JPMorgan Chase now has a partial assurance route from its February participant interview. It stops at the reported review boundary and does not invent merge/release stages. Earlier route data and renderer code are unchanged; this addition receives structural/built-data checks, not a repeat viewport audit.

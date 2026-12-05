@@ -11,7 +11,15 @@ sitemap: false
     <description>Significant research findings, corrections and practical additions to the Good Vibes AI engineering knowledge base.</description>
     <language>en-GB</language>
     <atom:link href="https://bnppl.github.io/good-vibes/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 04 Dec 2026 08:17:41 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:18:36 +0000</lastBuildDate>
+    <item>
+      <title>Chase testing evidence narrows a company-profile gap</title>
+      <link>https://bnppl.github.io/good-vibes/companies/jpmorgan-chase/</link>
+      <guid isPermaLink="false">good-vibes:2026-12-05:chase-testing-case</guid>
+      <pubDate>Sat, 05 Dec 2026 08:18:36 +0000</pubDate>
+      <description>Added a qualified February participant interview to the cache, comparison, slides, route and bootstrap pattern. Preserve the separate human checkpoint and unknown release authority. This is older newly incorporated evidence. Source: https://www.itbrew.com/stories/2026/02/05/chase-is-using-ai-agents .</description>
+      <category>Engineering practice</category>
+    </item>
     <item>
       <title>A passing browser test may target the wrong session</title>
       <link>https://bnppl.github.io/good-vibes/verification/agent-evaluation.html#december-2026-a-green-check-needs-the-right-target</link>

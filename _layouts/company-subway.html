@@ -21,7 +21,7 @@
     <div id="company-map-root" class="visual-root" tabindex="-1"></div>
     <p id="company-map-error" role="alert" hidden></p>
     <noscript><p>JavaScript is needed for the map. <a href="{{ '/companies/' | relative_url }}">Read the company research</a>.</p></noscript>
-    <p class="visual-footnote">Routes represent selected, dated company-authored reports, not independently reproduced results or company-wide policy. Geometry is schematic. A shared station means a broad activity; select a route for its actual actors and checks. A missing stop is unknown, not absent in practice.</p>
+    <p class="visual-footnote">Routes represent selected, dated company and named-practitioner reports, not independently reproduced results or company-wide policy. Geometry is schematic. A shared station means a broad activity; select a route for its actual actors and checks. A missing stop is unknown, not absent in practice.</p>
   </main>
   <script type="application/json" id="company-subway-data">{{ site.data.company_subway | jsonify | replace: '<', '\u003c' }}</script>
 </body>

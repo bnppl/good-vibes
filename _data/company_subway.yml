@@ -1,4 +1,4 @@
-checked: '2026-11-30'
+checked: '2026-12-05'
 window: Publications from 1 October 2025; cases retain their own dates.
 cases:
 - id: stripe
@@ -552,10 +552,36 @@ cases:
     relationship: Per-plan Linux microVM environment
   boundary: An engineer merges; production deployment authority is not established. No independent execution.
   loop: CI failures, review feedback and conflicts return as corrective tasks.
-excluded:
 - id: jpmorgan-chase
   name: JPMorgan Chase
-  reason: Adoption and strategy material do not establish a reconstructable delivery sequence.
+  case: Chase · component-testing handoff
+  published: '2026-02-05'
+  source: https://www.itbrew.com/stories/2026/02/05/chase-is-using-ai-agents
+  sourceSection: Breakdown; Stay tuned; participant human-supervision quotation
+  kind: Reported team use
+  group: assurance
+  steps:
+  - station: checks
+    label: Component checks
+    actor: Agent
+    detail: Reported testing phase; scope and qualification are in C04.
+  - station: change
+    label: Assistant proposal
+    actor: Coding assistant
+    detail: Separate handoff, as qualified in C07.
+  - station: human
+    label: Engineer checkpoint
+    actor: Human
+    detail: Reported review boundary; see C06.
+  tools:
+  - name: Testing framework
+    relationship: Reported internal system; no public installation verified
+  - name: Coding assistant
+    relationship: Product not specified
+  boundary: Original participant interview, not an independently observed task trace. Future integrated
+    repair is not current packaging. No merge or deployment authority established.
+  loop: No automatic retry policy established.
+excluded:
 - id: microsoft
   name: Microsoft
   reason: Adoption reports and repository instructions do not establish one ordered internal workflow in the inspected material.

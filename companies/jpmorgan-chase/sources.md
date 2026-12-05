@@ -1,8 +1,8 @@
 ---
 parent: JPMorgan Chase
-last_updated: '2026-10-26'
-research_checked: '2026-10-26'
-research_cutoff: '2026-10-26'
+last_updated: '2026-12-05'
+research_checked: '2026-12-05'
+research_cutoff: '2026-12-05'
 evidence_since: '2025-10-01'
 last_read: null
 status: unread
@@ -15,7 +15,7 @@ nav_order: 3
 
 [Profile](index.md) · [Research](research.md) · [Workflow](workflow.md)
 
-Original public pages and relevant extracted text were inspected on **26 October 2026**. No complete third-party article or transcript is archived. No private setup, source installation or runtime was executed. Repository links without pinned revisions remain background.
+S01–S06 retain their **26 October 2026** inspection. S07 was inspected separately on **5 December 2026**. No complete third-party article or transcript is archived. No private setup, source installation or runtime was executed. Repository links without pinned revisions remain background.
 
 <a id="s01"></a>
 
@@ -49,7 +49,7 @@ Original public pages and relevant extracted text were inspected on **26 October
 
 **Findings:** Leadership advocates curated platforms, explicit approved context and movement from syntax toward intent.
 
-**Supports:** C01, C08.
+**Supports:** C08; historical C01 recommendation, superseded by S07 for the current bottleneck claim.
 
 **Limits:** Recommendations and strategy are not an observed internal agent implementation or company-wide compliance evidence.
 
@@ -125,6 +125,18 @@ Original public pages and relevant extracted text were inspected on **26 October
 
 **Limits:** A foundation contribution does not establish the bank’s internal AI development practices.
 
-## Search record
+## October search record (historical)
 
 Searched the official corporate technology, J.P. Morgan technology and Payments developer domains for current coding-agent and software-development case studies. The recent conference recap supplies guidance; historical technical sources and undated recruitment material do not provide a verified contemporary implementation. No unsupported private architecture or controls were inferred.
+
+<a id="s07"></a>
+
+## S07 · Component testing interview
+
+- **Original:** [How JPMorgan Chase is using AI agents](https://www.itbrew.com/stories/2026/02/05/chase-is-using-ai-agents) — Caroline Nihill, IT Brew; interview with Michele Willis, Chase core engineering solutions.
+- **Published:** 5 February 2026. **Practice:** reported in use by then; exact start unknown. **Checked:** 5 December 2026.
+- **Kind / scope:** Reported team use; original interview report with direct participant quotations, not a full transcript or independently observed run.
+- **Inspected:** Complete accessible story, including the present/future repair distinction and human-review boundary.
+- **Findings:** Reported across 80 services; deployment count is not effectiveness evidence.
+- **Supports:** C01, C04, C06, C07.
+- **Limits:** Original reporter summary plus quotations, not bank-authored documentation. No benchmark, exact stack, permission policy or production-release authority established. No private system executed.

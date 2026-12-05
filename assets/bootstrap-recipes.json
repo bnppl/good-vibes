@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed": "2026-12-04",
+  "reviewed": "2026-12-05",
   "items": {
     "define-1": {
       "mode": "process",
@@ -1462,6 +1462,12 @@
       "mode": "internal",
       "instructions": [
         "Treat Chunk factory as reported team infrastructure with waitlisted access, not a verified public install. Adapt an approved plan, isolated unit, existing checks, durable task state and human merge checkpoint locally; document omissions. Do not guess a factory package or enable credentials merely from this source."
+      ]
+    },
+    "verify-chase-component": {
+      "mode": "internal",
+      "instructions": [
+        "Treat the named bank framework as internal, not an installable package. For an isolated project fixture, agree checks independently, review generated assertions and real outputs, and keep code-change acceptance with an engineer. Name the result as a local adaptation, not a reproduction of Chase infrastructure. Do not infer merge, release or data-access authority from this case."
       ]
     }
   }

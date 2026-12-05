@@ -24,3 +24,8 @@ chunk=next(i for i in d['items'] if i['id']=='platform-circleci-chunk')
 assert chunk['type']=='harness' and chunk['stage']=='platform'
 assert any(o['entity']=='companies/circleci' and o['kind']=='Reported team use' and o['register'].endswith('#s06') for o in chunk['observations'])
 print(f"PASS: {len(entities)} profiles, {len(ids)} entries, {sum(counts.values())} evidence associations; all local claim/source anchors exist")
+
+chase=next(i for i in d['items'] if i['id']=='verify-chase-component')
+assert chase['stage']=='verify' and chase['type']=='harness'
+assert len(chase['observations'])==1 and chase['observations'][0]['entity']=='companies/jpmorgan-chase'
+assert chase['observations'][0]['kind']=='Reported team use' and chase['observations'][0]['register'].endswith('#s07')

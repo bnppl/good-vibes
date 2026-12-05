@@ -1,8 +1,8 @@
 ---
 parent: JPMorgan Chase
-last_updated: '2026-10-26'
-research_checked: '2026-10-26'
-research_cutoff: '2026-10-26'
+last_updated: '2026-12-05'
+research_checked: '2026-12-05'
+research_cutoff: '2026-12-05'
 evidence_since: '2025-10-01'
 last_read: null
 status: unread
@@ -17,18 +17,15 @@ nav_order: 2
 
 ## Observed account and its boundary
 
-There is no complete recent observed workflow to reproduce in this cache. The following is an evidence map, not a reconstructed bank delivery process.
+[Source S07](sources.md#s07) supports this bounded capability flow. It is a reported system arrangement, not a reproduced single-task trace or complete delivery pipeline.
 
-| Stage | Published observation | Evidence |
-|---|---|---|
-| Adoption statement | Internal AI use is publicly stated; task mechanics absent. | [S01](sources.md#s01) |
-| Guidance | Leadership recommends platform and context discipline. | [S02](sources.md#s02) |
-| Historical lead | Payments tooling detail predates the cutoff. | [S04](sources.md#s04) |
-| Research gap | Recent test, review and release execution remains unknown. | [S03](sources.md#s03) |
+| Phase | Cached evidence |
+|---|---|
+| Component checks | [C04](research.md#c04) |
+| Assistant handoff | [C07](research.md#c07) |
+| Engineer checkpoint | [C06](research.md#c06) |
 
-## What to preserve when adapting
-
-Preserve provenance before adopting a claimed workflow. A dated strategy deck is not a task trace; do not supply missing safeguards from assumptions about banks.
+Integrated repair is described as future packaging; current assistant proposals retain human review. Merge, release and rollback remain unknown. Preserve that distinction when adapting the case.
 
 ## Optional practice
 
@@ -47,4 +44,4 @@ Have the implementation expose `balance()`, `deliver(event_id)` and `restart_pre
 
 Before asking an agent to implement or test it, record who may edit the contract, which files it may change, the command used to execute checks, and when a human decision is needed. Preserve the actual command output and changed-file list. A passing generated test suite is not a substitute for the observations above.
 
-For this gap-first study, also score the evidence itself: does the proposed source show a task, original input, actual executed checks and named decision authority? If any is missing, label it unknown rather than filling it with a generic bank policy.
+Also score the evidence itself: does the proposed source show a task, original input, actual executed checks and named decision authority? If any is missing, label it unknown rather than filling it with a generic bank policy.

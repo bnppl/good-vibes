@@ -1,8 +1,8 @@
 ---
 parent: JPMorgan Chase
-last_updated: '2026-10-26'
-research_checked: '2026-10-26'
-research_cutoff: '2026-10-26'
+last_updated: '2026-12-05'
+research_checked: '2026-12-05'
+research_cutoff: '2026-12-05'
 evidence_since: '2025-10-01'
 last_read: null
 status: unread
@@ -17,7 +17,11 @@ nav_order: 1
 
 ## Scope and reading guide
 
-Gap-first public-source study; recommendations and recruitment statements are not observed development workflows. The question is how software is built using AI, not how an end-user AI feature is designed. Start with the concrete case; use the claims below for the shared twelve-dimension comparison.
+The October cache was gap-first. The scoped update below supersedes only its testing/review gap; unchanged claims retain their earlier check dates. The question is how software is built using AI, not how an end-user AI feature is designed. Start with the concrete case; use the claims below for the shared twelve-dimension comparison.
+
+## February case, incorporated 5 December
+
+The [original interview](sources.md#s07) now supports C01, C04, C06 and C07. This is older newly incorporated evidence. It does not reconstruct requirements, environment policy or release authority.
 
 ## What the public record establishes
 
@@ -35,9 +39,9 @@ The April 2025 Payments developer article supplies a more concrete tooling accou
 
 ## Search boundary and missing evidence
 
-This review searched the bank’s technology and Payments developer domains for coding assistants, AI development, internal engineering and 2026 cases; inspected the conference recap, trend report and adoption page; and screened historical technical leads. No detailed recent end-to-end primary workflow was established. This is a bounded result, not a claim that no internal workflow or other publication exists.
+This review searched the bank’s technology and Payments developer domains for coding assistants, AI development, internal engineering and 2026 cases; inspected the conference recap, trend report and adoption page; and screened historical technical leads. At the October review, no detailed recent end-to-end primary workflow was established. The February testing account now narrows that gap, while full delivery remains unknown. This is a bounded result, not a claim that no internal workflow or other publication exists.
 
-A stronger future record would name a team and task, describe what context an agent receives, show what it can execute, identify approval/merge/release authority, and report quality and cost alongside output. This cache deliberately leaves those fields unknown. The bank’s open-source profile and FINOS participation do not close that evidence gap. [S06](sources.md#s06)
+A stronger future record would name a team and task, describe what context an agent receives, show what it can execute, identify approval/merge/release authority, and report quality and cost alongside output. This cache leaves unsupported fields unknown; reported test/review mechanics are now distinguished below. The bank’s open-source profile and FINOS participation do not close that evidence gap. [S06](sources.md#s06)
 
 ## Comparison claims
 
@@ -45,13 +49,13 @@ A stronger future record would name a team and task, describe what context an ag
 
 ### C01 · D01 · Goal and bottleneck
 
-**Stated · Recommendation.** The conference recap recommends moving engineering attention from syntax toward intent.
+**Stated · Reported team use.** Reduce component-testing toil.
 
-Leadership recommendation; an actual end-to-end AI development case remains unestablished.
+Participant self-report via original interview; no independent execution or end-to-end release evidence.
 
-Publication / revision: **2026-03-10**. Practice: Retrospective of the conference; date of individual deployments not established. Checked: 2026-10-26. Source format: Official internal-conference recap; date from page metadata.
+Publication / revision: **2026-02-05**. Practice: Reported in use by February 2026; exact start unknown. Checked: 2026-12-05. Source format: Original reporter interview with named Chase participant.
 
-[Primary source](https://www.jpmorganchase.com/about/technology/blog/devup-hyderabad-returns-in-full-force) · [Cached findings](sources.md#s02)
+[Primary source](https://www.itbrew.com/stories/2026/02/05/chase-is-using-ai-agents) · [Cached findings](sources.md#s07)
 
 <a id="c02"></a>
 
@@ -77,11 +81,13 @@ Publication / revision: **Not established**. Practice: Not established. Checked:
 
 ### C04 · D04 · Testing and verification
 
-**Not established · Not established.** A recent, sufficiently detailed internal AI-development practice is not established for this dimension in the reviewed sources.
+**Stated · Reported team use.** Generate tests, choose data, run checks.
 
-This is a bounded evidence gap, not absence of use or disagreement. Historical practice and adjacent product safeguards do not fill it.
+Participant self-report via original interview; no independent execution or end-to-end release evidence.
 
-Publication / revision: **Not established**. Practice: Not established. Checked: 2026-10-26. Source format: Not established.
+Publication / revision: **2026-02-05**. Practice: Reported in use by February 2026; exact start unknown. Checked: 2026-12-05. Source format: Original reporter interview with named Chase participant.
+
+[Primary source](https://www.itbrew.com/stories/2026/02/05/chase-is-using-ai-agents) · [Cached findings](sources.md#s07)
 
 <a id="c05"></a>
 
@@ -97,21 +103,25 @@ Publication / revision: **Not established**. Practice: Not established. Checked:
 
 ### C06 · D06 · Human understanding and review
 
-**Not established · Not established.** A recent, sufficiently detailed internal AI-development practice is not established for this dimension in the reviewed sources.
+**Stated · Reported team use.** Engineer reviews results and proposed changes.
 
-This is a bounded evidence gap, not absence of use or disagreement. Historical practice and adjacent product safeguards do not fill it.
+Participant self-report via original interview; no independent execution or end-to-end release evidence.
 
-Publication / revision: **Not established**. Practice: Not established. Checked: 2026-10-26. Source format: Not established.
+Publication / revision: **2026-02-05**. Practice: Reported in use by February 2026; exact start unknown. Checked: 2026-12-05. Source format: Original reporter interview with named Chase participant.
+
+[Primary source](https://www.itbrew.com/stories/2026/02/05/chase-is-using-ai-agents) · [Cached findings](sources.md#s07)
 
 <a id="c07"></a>
 
 ### C07 · D07 · Agent autonomy and coordination
 
-**Not established · Not established.** A recent, sufficiently detailed internal AI-development practice is not established for this dimension in the reviewed sources.
+**Stated · Reported team use.** Testing output feeds a separate coding assistant.
 
-This is a bounded evidence gap, not absence of use or disagreement. Historical practice and adjacent product safeguards do not fill it.
+Participant self-report via original interview; no independent execution or end-to-end release evidence.
 
-Publication / revision: **Not established**. Practice: Not established. Checked: 2026-10-26. Source format: Not established.
+Publication / revision: **2026-02-05**. Practice: Reported in use by February 2026; exact start unknown. Checked: 2026-12-05. Source format: Original reporter interview with named Chase participant.
+
+[Primary source](https://www.itbrew.com/stories/2026/02/05/chase-is-using-ai-agents) · [Cached findings](sources.md#s07)
 
 <a id="c08"></a>
 

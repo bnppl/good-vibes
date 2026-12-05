@@ -2,7 +2,7 @@
 title: Company research review
 parent: Companies
 nav_order: 32
-last_updated: '2026-11-30'
+last_updated: 2026-12-05
 last_read: null
 status: unread
 ---
@@ -71,3 +71,7 @@ This validates the rendered views and their behaviour, not the companies’ repo
 ## 30 November targeted refresh — CircleCI
 
 The table and counts above are the retained **26 October snapshot**. [S06](circleci/sources.md#s06), published 19 November, supersedes CircleCI's internal-case gap for its factory team. The current cache has six sources, five cards and one unsupported dimension (general refactoring method). C01–C12 meanings and card IDs remain stable; Card 01 now dates the former gap. This is a source-inspected retrospective, not an executed factory or company-wide productivity result. Comparison fields, route data and pipeline/bootstrap derivatives use the same claims.
+
+## 5 December targeted refresh — JPMorgan Chase
+
+The retained October snapshot above is historical. [S07](jpmorgan-chase/sources.md#s07) adds older newly incorporated evidence, published 5 February 2026. Current scope: seven sources, four stable-ID cards and seven unsupported dimensions. C01/C04/C06/C07 now use a qualified original participant interview. Other fields retain their previous sources and dates. No independent execution or causal outcome comparison was performed.

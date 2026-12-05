@@ -2,7 +2,7 @@
 title: Company source map
 parent: Companies
 nav_order: 31
-last_updated: '2026-11-30'
+last_updated: 2026-12-05
 last_read: null
 status: unread
 ---
@@ -34,7 +34,7 @@ Every company has its own source register with publication/revision date, practi
 | Grafana Labs | [3 source records](grafana-labs/sources.md) | [C01–C12](grafana-labs/research.md#c01) | [Workflow](grafana-labs/workflow.md) |
 | GitLab | [4 source records](gitlab/sources.md) | [C01–C12](gitlab/research.md#c01) | [Workflow](gitlab/workflow.md) |
 | CircleCI | [6 source records](circleci/sources.md) | [C01–C12](circleci/research.md#c01) | [Workflow](circleci/workflow.md) |
-| JPMorgan Chase | [6 source records](jpmorgan-chase/sources.md) | [C01–C12](jpmorgan-chase/research.md#c01) | [Workflow](jpmorgan-chase/workflow.md) |
+| JPMorgan Chase | [7 source records](jpmorgan-chase/sources.md) | [C01–C12](jpmorgan-chase/research.md#c01) | [Workflow](jpmorgan-chase/workflow.md) |
 
 ## Scope and access
 
@@ -42,6 +42,6 @@ The collection targets publications/revisions from **1 October 2025–26 October
 
 Open-source code supplies inspectable engineering background. It does not prove that the described private harness is publicly available, or that an old public project was built using AI. GitHub/Microsoft share ownership; community projects may outlive or move beyond their company of origin. Licences and component boundaries are not interchangeable.
 
-CircleCI customer telemetry is not its internal method; the later [Chunk factory team account](circleci/sources.md#s06) now supplies a dated operational case. JPMorgan strategy statements do not establish release controls or an autonomous workflow. Detailed unknowns remain explicit in those profiles. The initial shortlist’s weaker Coinbase and 37signals examples have been expanded with project-specific evidence; GitLab’s dated public policy remains distinct from actual compliance.
+CircleCI customer telemetry is not its internal method; the later [Chunk factory team account](circleci/sources.md#s06) now supplies a dated operational case. JPMorgan strategy statements do not establish release controls; its [February testing interview](jpmorgan-chase/sources.md#s07) now adds a bounded reported case. Detailed unknowns remain explicit in those profiles. The initial shortlist’s weaker Coinbase and 37signals examples have been expanded with project-specific evidence; GitLab’s dated public policy remains distinct from actual compliance.
 
 No full copyrighted publication or inaccessible recording is archived. The registers contain concise findings and original links. These are bounded public-evidence studies, not comprehensive corporate audits.

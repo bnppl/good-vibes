@@ -1,14 +1,14 @@
 ---
 title: Pipeline evidence catalogue
 nav_exclude: true
-last_updated: 2026-11-30
+last_updated: 2026-12-05
 ---
 
 # Pipeline evidence catalogue
 
 [Open the interactive atlas](index.html)
 
-Reviewed all 20 engineer and 20 company caches. This is a stage index, not a claim that any person or team follows the combined pipeline. Source inspection dates vary by attribution, including targeted additions on 18–19, 24 and 30 November 2026; this catalogue does not revalidate current installations. Prioritises publications from 1 October 2025. Undated public artifacts remain explicitly labelled. AI-product evaluation and our hypothetical practice exercises are excluded. A retrospective publication may describe older work.
+Reviewed all 20 engineer and 20 company caches. This is a stage index, not a claim that any person or team follows the combined pipeline. Source inspection dates vary by attribution, including targeted additions on 18–19, 24 and 30 November, and 5 December 2026; this catalogue does not revalidate current installations. Prioritises publications from 1 October 2025. Undated public artifacts remain explicitly labelled. AI-product evaluation and our hypothetical practice exercises are excluded. A retrospective publication may describe older work.
 
 Tool names are attributed only within the named case. “Published artifact” means published by or associated with the subject, not proof of use. Declared policy and advice are not treated as observed practice. Internal harnesses are not necessarily available to install.
 
@@ -829,6 +829,12 @@ Process. Repeat fixed-input hunts against hidden known findings; distinguish rep
 
 - **Datadog · Reported team use** — Security-team qualification and repeatability case; separate from systems construction. [Primary evidence](https://www.datadoghq.com/blog/datadogs-agentic-vulnerability-hunting-system/) · [Cached claim](../companies/datadog/research.md#security-hunts-2026). Publication/revision: 2026-11-18. Practice: Initial benchmark August 2026; exact hunt dates unknown. Limit: Reported case, not independent execution or evidence of safe automatic remediation.
 
+### Chase component-testing pattern
+
+Harness. Adapt a bounded verification loop; no public bank harness installation is established.
+
+- **JPMorgan Chase · Reported team use** — Generate tests, choose data, run checks. [Primary evidence](https://www.itbrew.com/stories/2026/02/05/chase-is-using-ai-agents) · [Cached claim](../companies/jpmorgan-chase/research.md#c04). Publication/revision: 2026-02-05. Practice: Reported in use by February 2026; exact start unknown. Limit: Participant self-report via original interview; no independent execution or end-to-end release evidence.
+
 ## Review & understand
 
 Inspect the result, recover understanding and make acceptance decisions.
@@ -1267,7 +1273,7 @@ All 40 profiles were reviewed. Missing observations indicate a gap in this curat
 - [GitHub](../companies/github/index.md): 8 indexed evidence associations. March Copilot CLI/VS Code account; September runtime-port retrospective. Current private company-wide stack unknown.
 - [GitLab](../companies/gitlab/index.md): 3 indexed evidence associations. Pinned DevEx guidance names Duo, Claude and MCP; R&D playbook describes a tool-flexible harness. Private configurations unverified.
 - [Grafana Labs](../companies/grafana-labs/index.md): 5 indexed evidence associations. Tern is the reported migration tool. gcx has a pinned public README; the migration does not establish every team’s installed tools.
-- [JPMorgan Chase](../companies/jpmorgan-chase/index.md): 1 indexed evidence associations. Current exact coding tools, context gateway, permissions and release workflow are not established by this primary-source review.
+- [JPMorgan Chase](../companies/jpmorgan-chase/index.md): 2 indexed evidence associations. An internal testing framework is reported; exact products, setup and access controls remain unknown.
 - [Microsoft](../companies/microsoft/index.md): 4 indexed evidence associations. January–April Copilot CLI/Claude Code cohorts; October VS Code instructions. No universal current Microsoft tool stack established.
 - [Monzo](../companies/monzo/index.md): 7 indexed evidence associations. Reported Cursor use in March designer examples; August Agent Chip integrates Slack, Linear, GitHub, internal knowledge and sandboxed agent bundles. Models and private configuration remain incomplete.
 - [Mozilla](../companies/mozilla/index.md): 2 indexed evidence associations. Firefox fuzzing infrastructure plus a security harness and ephemeral VMs; Claude for one Android prototype; Claude Code in a localization internship account. These are not a complete company-wide stack.

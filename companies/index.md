@@ -2,7 +2,7 @@
 title: Companies
 nav_order: 7
 has_children: true
-last_updated: '2026-11-30'
+last_updated: 2026-12-05
 last_read: null
 status: unread
 ---
@@ -35,7 +35,7 @@ The focus is **using AI to build, verify and maintain software**, with primary p
 | Shared context, standards and cost | [Cloudflare](cloudflare/index.md), [Uber](uber/index.md), [Zalando](zalando/index.md) |
 | Team process and product decisions | [GitHub](github/index.md), [Microsoft](microsoft/index.md), [GitLab](gitlab/index.md), [PostHog](posthog/index.md) |
 | Approved plans and durable coordination | [CircleCI](circleci/index.md) |
-| Where the public evidence runs out | [JPMorgan Chase](jpmorgan-chase/index.md) |
+| Bounded testing with human review | [JPMorgan Chase](jpmorgan-chase/index.md) |
 
 These are suggested reading routes, not exclusive categories or an engineering-quality ranking. Open-source contributions and substantive engineering writing make the cohort inspectable; reputation is not proof of a particular current AI workflow. Foundation/community governance, open core and historical releases remain labelled in the research.
 
@@ -62,7 +62,7 @@ These are suggested reading routes, not exclusive categories or an engineering-q
 | [Grafana Labs](grafana-labs/index.md) | [Research](grafana-labs/research.md) · [Workflow](grafana-labs/workflow.md) · [Sources](grafana-labs/sources.md) | [Slideshow]({{ '/companies/grafana-labs/learn/' | relative_url }}) · [Notes](grafana-labs/slides.md) | 1 / 12 fields |
 | [GitLab](gitlab/index.md) | [Research](gitlab/research.md) · [Workflow](gitlab/workflow.md) · [Sources](gitlab/sources.md) | [Slideshow]({{ '/companies/gitlab/learn/' | relative_url }}) · [Notes](gitlab/slides.md) | 0 / 12 fields |
 | [CircleCI](circleci/index.md) | [Research](circleci/research.md) · [Workflow](circleci/workflow.md) · [Sources](circleci/sources.md) | [Slideshow]({{ '/companies/circleci/learn/' | relative_url }}) · [Notes](circleci/slides.md) | 1 / 12 fields |
-| [JPMorgan Chase](jpmorgan-chase/index.md) | [Research](jpmorgan-chase/research.md) · [Workflow](jpmorgan-chase/workflow.md) · [Sources](jpmorgan-chase/sources.md) | [Slideshow]({{ '/companies/jpmorgan-chase/learn/' | relative_url }}) · [Notes](jpmorgan-chase/slides.md) | 10 / 12 fields |
+| [JPMorgan Chase](jpmorgan-chase/index.md) | [Research](jpmorgan-chase/research.md) · [Workflow](jpmorgan-chase/workflow.md) · [Sources](jpmorgan-chase/sources.md) | [Slideshow]({{ '/companies/jpmorgan-chase/learn/' | relative_url }}) · [Notes](jpmorgan-chase/slides.md) | 7 / 12 fields |
 
 A gap is a bounded lack of evidence in this cache, not a judgment of capability or absence of AI use. Some sources describe declared policy rather than observed execution. Use the comparison’s evidence selector to distinguish those from reported use and inspected artifacts.
 

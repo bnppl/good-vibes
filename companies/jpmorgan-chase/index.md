@@ -6,11 +6,11 @@ company_profile: true
 company_id: jpmorgan-chase
 industry: Universal / investment banking
 organisation_context: Large enterprise bank
-research_checked: '2026-10-26'
+research_checked: '2026-12-05'
 evidence_since: '2025-10-01'
-published: '2026-03-10'
-evidence_kind: Recommendation
-last_updated: '2026-10-26'
+published: '2026-02-05'
+evidence_kind: Reported team use
+last_updated: '2026-12-05'
 last_read: null
 status: unread
 canonical_name: JPMorgan Chase
@@ -20,36 +20,33 @@ aliases:
 - JPMC
 - J.P. Morgan
 practice_focus: coding-workflows
-focus_note: Gap-first public-source study; recommendations and recruitment statements are not observed development
-  workflows.
-research_cutoff: '2026-10-26'
-tagline: Keep a strategy statement separate from a working development loop.
-summary: Recent official conference and strategy material adds useful context, but the inspected cache still lacks
-  a detailed recent internal AI-assisted delivery case. The knowledge base records that boundary rather than inventing
-  mechanics.
+focus_note: Chase component-testing account; an original interview report, not a bank-wide development policy.
+research_cutoff: '2026-12-05'
+tagline: Separate reported testing automation from release authority.
+summary: A February interview adds a bounded testing case. The remaining seven unsupported dimensions stay explicit.
 strengths:
-- Public evidence boundary
-- Platform guidance
-- Historical provenance
-tools_summary: Current exact coding tools, context gateway, permissions and release workflow are not established
-  by this primary-source review.
+- Scoped testing case
+- Human review boundary
+- Evidence qualifications
+tools_summary: An internal testing framework is reported; exact products, setup and access controls remain unknown.
 slides_url: /companies/jpmorgan-chase/learn/
 dimensions:
 - id: D01
   title: Goal and bottleneck
-  position: The conference recap recommends moving engineering attention from syntax toward intent.
+  position: Reduce component-testing toil.
   evidence: Stated
   claim: C01
   detail: research.md#c01
-  source: https://www.jpmorganchase.com/about/technology/blog/devup-hyderabad-returns-in-full-force
-  checked: '2026-10-26'
-  qualification: Leadership recommendation; an actual end-to-end AI development case remains unestablished.
-  evidence_kind: Recommendation
-  published: '2026-03-10'
-  practice_date: Retrospective of the conference; date of individual deployments not established
-  source_id: S02
+  source: https://www.itbrew.com/stories/2026/02/05/chase-is-using-ai-agents
+  checked: '2026-12-05'
+  qualification: Participant self-report via original interview; no independent execution or end-to-end release
+    evidence.
+  evidence_kind: Reported team use
+  published: '2026-02-05'
+  practice_date: Reported in use by February 2026; exact start unknown
+  source_id: S07
   ai_specific: true
-  source_format: Official internal-conference recap; date from page metadata
+  source_format: Original reporter interview with named Chase participant
 - id: D02
   title: Requirements and specification
   position: A recent, sufficiently detailed internal AI-development practice is not established for this dimension
@@ -86,21 +83,20 @@ dimensions:
   source_format: Not established
 - id: D04
   title: Testing and verification
-  position: A recent, sufficiently detailed internal AI-development practice is not established for this dimension
-    in the reviewed sources.
-  evidence: Not established
+  position: Generate tests, choose data, run checks.
+  evidence: Stated
   claim: C04
   detail: research.md#c04
-  source: ''
-  checked: '2026-10-26'
-  qualification: This is a bounded evidence gap, not absence of use or disagreement. Historical practice and adjacent
-    product safeguards do not fill it.
-  evidence_kind: Not established
-  published: Not established
-  practice_date: Not established
-  source_id: ''
-  ai_specific: false
-  source_format: Not established
+  source: https://www.itbrew.com/stories/2026/02/05/chase-is-using-ai-agents
+  checked: '2026-12-05'
+  qualification: Participant self-report via original interview; no independent execution or end-to-end release
+    evidence.
+  evidence_kind: Reported team use
+  published: '2026-02-05'
+  practice_date: Reported in use by February 2026; exact start unknown
+  source_id: S07
+  ai_specific: true
+  source_format: Original reporter interview with named Chase participant
 - id: D05
   title: Design and refactoring
   position: A recent, sufficiently detailed internal AI-development practice is not established for this dimension
@@ -120,38 +116,36 @@ dimensions:
   source_format: Not established
 - id: D06
   title: Human understanding and review
-  position: A recent, sufficiently detailed internal AI-development practice is not established for this dimension
-    in the reviewed sources.
-  evidence: Not established
+  position: Engineer reviews results and proposed changes.
+  evidence: Stated
   claim: C06
   detail: research.md#c06
-  source: ''
-  checked: '2026-10-26'
-  qualification: This is a bounded evidence gap, not absence of use or disagreement. Historical practice and adjacent
-    product safeguards do not fill it.
-  evidence_kind: Not established
-  published: Not established
-  practice_date: Not established
-  source_id: ''
-  ai_specific: false
-  source_format: Not established
+  source: https://www.itbrew.com/stories/2026/02/05/chase-is-using-ai-agents
+  checked: '2026-12-05'
+  qualification: Participant self-report via original interview; no independent execution or end-to-end release
+    evidence.
+  evidence_kind: Reported team use
+  published: '2026-02-05'
+  practice_date: Reported in use by February 2026; exact start unknown
+  source_id: S07
+  ai_specific: true
+  source_format: Original reporter interview with named Chase participant
 - id: D07
   title: Agent autonomy and coordination
-  position: A recent, sufficiently detailed internal AI-development practice is not established for this dimension
-    in the reviewed sources.
-  evidence: Not established
+  position: Testing output feeds a separate coding assistant.
+  evidence: Stated
   claim: C07
   detail: research.md#c07
-  source: ''
-  checked: '2026-10-26'
-  qualification: This is a bounded evidence gap, not absence of use or disagreement. Historical practice and adjacent
-    product safeguards do not fill it.
-  evidence_kind: Not established
-  published: Not established
-  practice_date: Not established
-  source_id: ''
-  ai_specific: false
-  source_format: Not established
+  source: https://www.itbrew.com/stories/2026/02/05/chase-is-using-ai-agents
+  checked: '2026-12-05'
+  qualification: Participant self-report via original interview; no independent execution or end-to-end release
+    evidence.
+  evidence_kind: Reported team use
+  published: '2026-02-05'
+  practice_date: Reported in use by February 2026; exact start unknown
+  source_id: S07
+  ai_specific: true
+  source_format: Original reporter interview with named Chase participant
 - id: D08
   title: Context and durable state
   position: Leaders advocate curated context and a governed source of technology guidance.
@@ -242,11 +236,11 @@ comparison_group: banking
 
 [Detailed research](research.md) · [Observed workflow and optional practice](workflow.md) · [Sources](sources.md) · [Slide notes](slides.md) · [Slideshow]({{ '/companies/jpmorgan-chase/learn/' | relative_url }}) · [Company comparison](../comparison.md)
 
-Recent official conference and strategy material adds useful context, but the inspected cache still lacks a detailed recent internal AI-assisted delivery case. The knowledge base records that boundary rather than inventing mechanics.
+A February interview adds a bounded testing case. The remaining seven unsupported dimensions stay explicit.
 
-**Scope:** Gap-first public-source study; recommendations and recruitment statements are not observed development workflows.
+**Scope:** Chase component-testing account; an original interview report, not a bank-wide development policy.
 
-The main evidence window is **1 October 2025–26 October 2026**. Publication, practice and inspection dates remain separate. These accounts were inspected, not independently executed. Open-source origin is background, not proof of a current internal coding-agent policy.
+The main evidence window is **1 October 2025–5 December 2026**. Publication, practice and inspection dates remain separate. These accounts were inspected, not independently executed. Open-source origin is background, not proof of a current internal coding-agent policy.
 
 ## Open-source and engineering background
 
@@ -258,13 +252,13 @@ The [official open-source profile](https://github.com/jpmorganchase/.github/blob
 
 ### C01 · D01 · Goal and bottleneck
 
-**Stated · Recommendation.** The conference recap recommends moving engineering attention from syntax toward intent.
+**Stated · Reported team use.** Reduce component-testing toil.
 
-Leadership recommendation; an actual end-to-end AI development case remains unestablished.
+Participant self-report via original interview; no independent execution or end-to-end release evidence.
 
-Publication / revision: **2026-03-10**. Practice: Retrospective of the conference; date of individual deployments not established. Checked: 2026-10-26. Source format: Official internal-conference recap; date from page metadata.
+Publication / revision: **2026-02-05**. Practice: Reported in use by February 2026; exact start unknown. Checked: 2026-12-05. Source format: Original reporter interview with named Chase participant.
 
-[Primary source](https://www.jpmorganchase.com/about/technology/blog/devup-hyderabad-returns-in-full-force) · [Cached findings](sources.md#s02)
+[Primary source](https://www.itbrew.com/stories/2026/02/05/chase-is-using-ai-agents) · [Cached findings](sources.md#s07)
 
 <a id="c02"></a>
 
@@ -290,11 +284,13 @@ Publication / revision: **Not established**. Practice: Not established. Checked:
 
 ### C04 · D04 · Testing and verification
 
-**Not established · Not established.** A recent, sufficiently detailed internal AI-development practice is not established for this dimension in the reviewed sources.
+**Stated · Reported team use.** Generate tests, choose data, run checks.
 
-This is a bounded evidence gap, not absence of use or disagreement. Historical practice and adjacent product safeguards do not fill it.
+Participant self-report via original interview; no independent execution or end-to-end release evidence.
 
-Publication / revision: **Not established**. Practice: Not established. Checked: 2026-10-26. Source format: Not established.
+Publication / revision: **2026-02-05**. Practice: Reported in use by February 2026; exact start unknown. Checked: 2026-12-05. Source format: Original reporter interview with named Chase participant.
+
+[Primary source](https://www.itbrew.com/stories/2026/02/05/chase-is-using-ai-agents) · [Cached findings](sources.md#s07)
 
 <a id="c05"></a>
 
@@ -310,21 +306,25 @@ Publication / revision: **Not established**. Practice: Not established. Checked:
 
 ### C06 · D06 · Human understanding and review
 
-**Not established · Not established.** A recent, sufficiently detailed internal AI-development practice is not established for this dimension in the reviewed sources.
+**Stated · Reported team use.** Engineer reviews results and proposed changes.
 
-This is a bounded evidence gap, not absence of use or disagreement. Historical practice and adjacent product safeguards do not fill it.
+Participant self-report via original interview; no independent execution or end-to-end release evidence.
 
-Publication / revision: **Not established**. Practice: Not established. Checked: 2026-10-26. Source format: Not established.
+Publication / revision: **2026-02-05**. Practice: Reported in use by February 2026; exact start unknown. Checked: 2026-12-05. Source format: Original reporter interview with named Chase participant.
+
+[Primary source](https://www.itbrew.com/stories/2026/02/05/chase-is-using-ai-agents) · [Cached findings](sources.md#s07)
 
 <a id="c07"></a>
 
 ### C07 · D07 · Agent autonomy and coordination
 
-**Not established · Not established.** A recent, sufficiently detailed internal AI-development practice is not established for this dimension in the reviewed sources.
+**Stated · Reported team use.** Testing output feeds a separate coding assistant.
 
-This is a bounded evidence gap, not absence of use or disagreement. Historical practice and adjacent product safeguards do not fill it.
+Participant self-report via original interview; no independent execution or end-to-end release evidence.
 
-Publication / revision: **Not established**. Practice: Not established. Checked: 2026-10-26. Source format: Not established.
+Publication / revision: **2026-02-05**. Practice: Reported in use by February 2026; exact start unknown. Checked: 2026-12-05. Source format: Original reporter interview with named Chase participant.
+
+[Primary source](https://www.itbrew.com/stories/2026/02/05/chase-is-using-ai-agents) · [Cached findings](sources.md#s07)
 
 <a id="c08"></a>
 

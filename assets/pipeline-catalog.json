@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "title": "Agentic engineering pipeline atlas",
-  "reviewed": "2026-11-30",
-  "cacheDate": "2026-11-30",
+  "reviewed": "2026-12-05",
+  "cacheDate": "2026-12-05",
   "since": "2025-10-01",
   "stages": [
     {
@@ -303,9 +303,9 @@
       "name": "JPMorgan Chase",
       "kind": "company",
       "path": "companies/jpmorgan-chase",
-      "summary": "Current exact coding tools, context gateway, permissions and release workflow are not established by this primary-source review.",
+      "summary": "An internal testing framework is reported; exact products, setup and access controls remain unknown.",
       "id": "companies/jpmorgan-chase",
-      "observations": 1
+      "observations": 2
     },
     {
       "name": "Microsoft",
@@ -6240,6 +6240,28 @@
           "detail": "/companies/circleci/research.html#c07",
           "register": "/companies/circleci/sources.html#s06",
           "format": "Authored engineering retrospective"
+        }
+      ]
+    },
+    {
+      "id": "verify-chase-component",
+      "stage": "verify",
+      "type": "harness",
+      "name": "Chase component-testing pattern",
+      "usage": "Adapt a bounded verification loop; no public bank harness installation is established.",
+      "observations": [
+        {
+          "entity": "companies/jpmorgan-chase",
+          "claim": "Generate tests, choose data, run checks.",
+          "kind": "Reported team use",
+          "published": "2026-02-05",
+          "practice": "Reported in use by February 2026; exact start unknown",
+          "checked": "2026-12-05",
+          "qualification": "Participant self-report via original interview; no independent execution or end-to-end release evidence.",
+          "source": "https://www.itbrew.com/stories/2026/02/05/chase-is-using-ai-agents",
+          "detail": "/companies/jpmorgan-chase/research.html#c04",
+          "register": "/companies/jpmorgan-chase/sources.html#s07",
+          "format": "Original reporter interview with named Chase participant"
         }
       ]
     }
