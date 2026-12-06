@@ -1,14 +1,14 @@
 ---
 title: Pipeline evidence catalogue
 nav_exclude: true
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
 # Pipeline evidence catalogue
 
 [Open the interactive atlas](index.html)
 
-Reviewed all 20 engineer and 20 company caches. This is a stage index, not a claim that any person or team follows the combined pipeline. Source inspection dates vary by attribution, including targeted additions on 18–19, 24 and 30 November, and 5 December 2026; this catalogue does not revalidate current installations. Prioritises publications from 1 October 2025. Undated public artifacts remain explicitly labelled. AI-product evaluation and our hypothetical practice exercises are excluded. A retrospective publication may describe older work.
+Reviewed all 20 engineer and 20 company caches. This is a stage index, not a claim that any person or team follows the combined pipeline. Source inspection dates vary by attribution, including targeted additions on 18–19, 24 and 30 November, and 5–6 December 2026; this catalogue does not revalidate current installations. Prioritises publications from 1 October 2025. Undated public artifacts remain explicitly labelled. AI-product evaluation and our hypothetical practice exercises are excluded. A retrospective publication may describe older work.
 
 Tool names are attributed only within the named case. “Published artifact” means published by or associated with the subject, not proof of use. Declared policy and advice are not treated as observed practice. Internal harnesses are not necessarily available to install.
 
@@ -453,6 +453,12 @@ Skill. Write concise, navigable instructions that another agent can follow relia
 Skill. Configure repository tracker conventions, domain documentation and skill guidance.
 
 - **Matt Pocock · Published artifact** — The published skill describes this capability: Configure repository tracker conventions, domain documentation and skill guidance. [Primary evidence](https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/setup-matt-pocock-skills/SKILL.md) · [Cached claim](../engineers/matt-pocock/skill-inventory.md#skill-matt-setup-matt-pocock-skills). Publication/revision: Repository revision 2026-10-19; individual publication date not established. Practice: Instruction artifact, not an observed personal session. Limit: Inspected, not installed or executed. Publication does not establish daily use or runtime compatibility. Configure tracker and domain-document conventions before using engineering workflows. Avoid simultaneous plugin and editable-copy installation of the same skill.
+
+### handoff · Matt Pocock
+
+Skill. Write a dated portable handoff and recheck changing repository state before continuing.
+
+- **Matt Pocock · Published artifact** — The published skill describes this capability: Write a dated portable handoff and recheck changing repository state before continuing. [Primary evidence](https://github.com/mattpocock/skills/blob/4536c43243015826ff5a107fa6379f3f2419ae6c/skills/productivity/handoff/SKILL.md) · [Cached claim](../engineers/matt-pocock/skill-inventory.md#skill-matt-handoff). Publication/revision: Repository revision 2026-12-05; individual publication date not established. Practice: Instruction artifact, not an observed personal session. Limit: Inspected, not installed or executed. Publication does not establish daily use or runtime compatibility. Save the note in the OS temporary directory, not the workspace. Record its timestamp and recheck branches, PRs and issues before acting on its claims. Reference existing artifacts and redact sensitive information. Temporary storage may disappear between sessions. If the handoff must persist, deliberately copy it to an approved durable location and verify its referenced paths. The pinned README recommends setup-matt-pocock-skills for collection setup; this standalone file names no required companion. Inspect current setup guidance, host support and the MIT licence before installing. Avoid duplicate plugin and editable-copy installations.
 
 ### Project glossary and ADRs
 
@@ -1258,7 +1264,7 @@ All 40 profiles were reviewed. Missing observations indicate a gap in this curat
 - [Jason Liu](../engineers/jason-liu/index.md): 6 indexed evidence associations. May/June 2026: Codex workstreams, explicit versioned memory, voice input and browser review; full October stack unknown.
 - [Kent Beck](../engineers/kent-beck/index.md): 1 indexed evidence associations. April 2026 sponsored Intent session on a Go radix tree. BPlusTree3 is background; its recent activity is not established here.
 - [Martin Fowler](../engineers/martin-fowler/index.md): 2 indexed evidence associations. May 2026 context-interview trial; current coding tools and release setup not established. Pi/gptel mentions are interest only.
-- [Matt Pocock](../engineers/matt-pocock/index.md): 25 indexed evidence associations. Pinned October 2026 composable skills; displayed article update dates do not establish original publication.
+- [Matt Pocock](../engineers/matt-pocock/index.md): 26 indexed evidence associations. Pinned October skills plus a separately dated December handoff artifact; inspection is not installation or personal use.
 - [Peter Steinberger](../engineers/peter-steinberger/index.md): 17 indexed evidence associations. October/December 2025 personal workflows; October 2026 Agent Scripts and Oracle artifacts are separately dated.
 - [Robert C. Martin](../engineers/robert-c-martin/index.md): 5 indexed evidence associations. September 2026 interview: Grok TUI, prior Codex/Claude, above-code supervision; SwarmForge is a separately dated artifact.
 - [Simon Willison](../engineers/simon-willison/index.md): 8 indexed evidence associations. Documented examples include Claude Code, Codex, Rodney, Showboat and Git; no complete private setup established.

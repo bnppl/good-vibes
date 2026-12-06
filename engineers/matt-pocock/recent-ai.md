@@ -2,11 +2,11 @@
 title: Matt Pocock — recent AI evidence
 parent: Matt Pocock
 nav_order: 0
-last_updated: 2026-11-19
+last_updated: 2026-12-06
 last_read: null
 status: unread
-research_cutoff: '2026-11-19'
-research_checked: '2026-11-19'
+research_cutoff: '2026-12-06'
+research_checked: '2026-12-06'
 evidence_since: '2025-10-01'
 cache_schema: 1
 ---
@@ -17,11 +17,19 @@ cache_schema: 1
 
 ## Scope and dates
 
-Publication window: **1 October 2025–19 November 2026**. Publication, revision, practice and inspection dates are separate. An update is labelled as an update and does not establish original publication or the date each passage was written. This page prioritises actual use where documented; recommendations and inspected artifacts have their own labels. A newly published retrospective may describe older work.
+Publication window: **1 October 2025–6 December 2026**. Publication, revision, practice and inspection dates are separate. An update is labelled as an update and does not establish original publication or the date each passage was written. This page prioritises actual use where documented; recommendations and inspected artifacts have their own labels. A newly published retrospective may describe older work.
 
 ## Course Video Manager case
 
 [S15](sources.md#s15) adds a dated first-person workflow account to the earlier instruction artifacts. It reports prototypes, settled specifications, ticketed implementation and retrospective feedback. This does not independently verify the video or imply all pinned skills were used unchanged.
+
+<a id="dated-handoff-2026"></a>
+
+## December 2026: a handoff has an expiry risk
+
+**Demonstrated · Published artifact.** The [5 December handoff revision](https://github.com/mattpocock/skills/blob/4536c43243015826ff5a107fa6379f3f2419ae6c/skills/productivity/handoff/SKILL.md) adds a timestamp and asks the receiving agent to recheck branches, PRs and issues. Its manual-only instruction writes to temporary storage and references existing artifacts. The accompanying explainer still warns about assumptions written as facts and files lost between sessions.
+
+Inspected **6 December 2026**; original skill publication and personal practice period are not established. No skill was installed or run. [S16](sources.md#s16) records the pin and scope; the [inventory](skill-inventory.md#skill-matt-handoff) and bootstrap recipe retain manual invocation and temporary-storage limits. This targeted artifact addition leaves C08's personal-use claim, C09's October setup evidence and every unchanged claim date intact.
 
 ## Composable skills with an explicit revision boundary
 

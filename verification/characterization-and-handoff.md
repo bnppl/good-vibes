@@ -2,7 +2,7 @@
 title: "Characterization & Handoff"
 parent: "Verification"
 nav_order: 9
-last_updated: 2026-11-27
+last_updated: 2026-12-06
 last_read: null
 status: unread
 ---
@@ -74,6 +74,12 @@ An oracle's origin matters. The article's DOOM snapshots came from the modernize
 Anthropic's [25 November Rust migration report](https://www.anthropic.com/research/migrating-api-to-rust) describes replaying one model response through both API implementations, avoiding stochastic reply differences and duplicate billing. Agents reproduced mismatch fingerprints locally; reviewed fixes then faced production shadow checks.
 
 A local match was insufficient: an engineer rejected a hard-coded service response that passed the verifier. **Suggested check:** audit ported assertions and review whether the fix preserves the intended dependency, then validate beyond synthetic fixtures. This is a self-reported production migration, not a controlled productivity study or a claim that parity proves correctness. [Evidence scope](sources.md#rust-parity-2026).
+
+## December 2026: a handoff is a dated snapshot
+
+Pocock's [5 December handoff artifact](https://github.com/mattpocock/skills/blob/4536c43243015826ff5a107fa6379f3f2419ae6c/skills/productivity/handoff/SKILL.md) now asks for a timestamp and a fresh check of changing branches, PRs and issues. This is a **published instruction**, inspected 6 December, not evidence of successful execution. Its manual-only invocation, temporary destination and source references are detailed in [S16](../engineers/matt-pocock/sources.md#s16).
+
+**Our adaptation:** put the observed revision, check result and observation time beside each important conclusion. At resume, inspect current state before retrying a pending operation. Label assumptions; a timestamp alone does not validate them. Keep durable tests and decisions in their established project locations. If a portable note lives in temporary storage, deliberately preserve it and its referenced files when crossing an environment or session boundary.
 
 ## The Handoff Problem
 

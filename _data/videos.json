@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T08:15:45Z",
+  "updated_at": "2026-12-06T09:04:14Z",
   "entries": [
     {
       "id": "6_BcCthVvb8",
@@ -788,6 +788,29 @@
         {
           "path": "companies/jpmorgan-chase/index.md",
           "note": "Chase-specific delivery background and AI-adoption discussion; not evidence that the whole group deploys autonomous coding agents."
+        }
+      ]
+    },
+    {
+      "id": "CZs8J1ZD0CE",
+      "title": "Martin Fowler & Kent Beck: Frameworks for reinventing software, again and again",
+      "channel": "The Pragmatic Engineer",
+      "published_on": "2026-04-07",
+      "kind": "Conference conversation",
+      "summary": "Fowler and Beck discuss recurring engineering changes, Agile/TDD/refactoring, the AI shift and developer versus agent experience.",
+      "qualification": "Older coverage addition. Verified from the organiser session page and indexed original YouTube description/chapter list; direct watch-page retrieval was blocked. No transcript review. Reflective discussion, not a reproduced coding workflow or controlled effectiveness result.",
+      "source_url": "https://www.youtube.com/watch?v=CZs8J1ZD0CE",
+      "checked_on": "2026-12-06",
+      "added_at": "2026-12-06T09:04:14Z",
+      "duration": null,
+      "topics": [
+        {
+          "path": "engineers/martin-fowler/index.md",
+          "note": "Fills the Fowler video gap with his own conference conversation; description-level topics, not evidence of his current private agent setup."
+        },
+        {
+          "path": "engineers/kent-beck/index.md",
+          "note": "Beck joins Fowler on recurring engineering changes and the AI shift; advice and reflection rather than an independently verified implementation."
         }
       ]
     }

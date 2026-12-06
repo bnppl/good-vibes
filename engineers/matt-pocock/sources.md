@@ -2,11 +2,11 @@
 title: Matt Pocock — source findings
 parent: Matt Pocock
 nav_order: 3
-last_updated: 2026-11-19
+last_updated: 2026-12-06
 last_read: null
 status: unread
-research_cutoff: '2026-11-19'
-research_checked: '2026-11-19'
+research_cutoff: '2026-12-06'
+research_checked: '2026-12-06'
 cache_schema: 1
 ---
 
@@ -16,7 +16,7 @@ The active source-to-claim map, publication dates, practice periods and evidence
 
 # Matt Pocock — source findings
 
-All records inspected on **26 October 2026**. Public material only; no paid bodies, private sessions or tool execution. Repository content pinned to `5beb35b040e3de97e54fa9e386d7e42d15c295c2` (commit date 19 October 2026). Article dates are displayed update dates rather than inferred original publication dates.
+Initial records inspected on **26 October 2026**; later targeted records retain their own dates. Public material only; no paid bodies, private sessions or tool execution. Initial repository content pinned to `5beb35b040e3de97e54fa9e386d7e42d15c295c2` (commit date 19 October 2026). Article dates are displayed update dates rather than inferred original publication dates.
 
 [Profile](index.md) · [Research](research.md) · [Common workflow](workflow.md)
 
@@ -299,3 +299,14 @@ All records inspected on **26 October 2026**. Public material only; no paid bodi
 - **Scope:** Public authored text inspected; accompanying video and underlying sessions not independently verified.
 - **Finding:** A glossary records domain concepts; ADRs preserve decision reasons. Supports C08 as Stated / Personal use.
 - **Limit:** One feature account, not a controlled effectiveness comparison or complete private setup. No new installation recipe is inferred.
+
+<a id="s16"></a>
+
+## S16 · Dated handoff artifact
+
+- **Author/source:** Public mattpocock/skills repository; change credited to nbost130 and OrenSegal in its changeset.
+- **Revision:** 5 December 2026, `4536c43243015826ff5a107fa6379f3f2419ae6c`. [Commit](https://github.com/mattpocock/skills/commit/4536c43243015826ff5a107fa6379f3f2419ae6c) · [Skill](https://github.com/mattpocock/skills/blob/4536c43243015826ff5a107fa6379f3f2419ae6c/skills/productivity/handoff/SKILL.md). Original skill publication and exact personal practice period are not established. **Checked:** 6 December 2026.
+- **Inspected scope:** Complete pinned skill, change diff, accompanying handoff explainer, README installation guidance and MIT licence. No installation or execution.
+- **Finding:** The patch adds a timestamp and directs the receiving agent to verify changing branches, PRs and issues. The manual-only artifact references existing documents and uses temporary storage. The explainer warns that an unverified assumption can still become a false premise, and that temporary paths can disappear.
+- **Supports:** Supplemental [skill inventory](skill-inventory.md#skill-matt-handoff) and [handoff note](recent-ai.md#dated-handoff-2026); not a replacement for C08's separately dated personal-use account or C09's October setup evidence.
+- **Limit:** Demonstrated / Published artifact means the instructions are inspectable. Daily use, reliable compliance, host support and effectiveness were not demonstrated. Other skill pins and claim inspection dates remain unchanged.

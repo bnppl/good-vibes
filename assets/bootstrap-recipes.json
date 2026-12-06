@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed": "2026-12-05",
+  "reviewed": "2026-12-06",
   "items": {
     "define-1": {
       "mode": "process",
@@ -1444,6 +1444,19 @@
         "Preserve the source manual-only invocation flag; do not turn this into an automatically triggered skill.",
         "Document the actual installed revision/path, trigger, prerequisites and a non-consequential discovery or smoke check. Installing the capability does not authorise publishing, merging, provisioning or accessing accounts.",
         "Configure tracker and domain-document conventions before using engineering workflows. Avoid simultaneous plugin and editable-copy installation of the same skill."
+      ]
+    },
+    "skill-matt-handoff": {
+      "mode": "artifact",
+      "instructions": [
+        "Inspect the exact skill file skills/productivity/handoff/SKILL.md at research revision 4536c43243015826ff5a107fa6379f3f2419ae6c in mattpocock/skills. Read the repository setup instructions and relevant companion files before choosing a current compatible installation.",
+        "Install this selected capability in the project scope for the chosen agent host, preserving its folder assets, relative references, licence and attribution. Verify required companion skills and any cross-folder references; do not copy only SKILL.md or install unrelated skills.",
+        "Preserve the source manual-only invocation flag; do not turn this into an automatically triggered skill.",
+        "Document the actual installed revision/path, trigger, prerequisites and a non-consequential discovery or smoke check. Installing the capability does not authorise publishing, merging, provisioning or accessing accounts.",
+        "The host must support explicit user invocation and access to an appropriate OS temporary directory; confirm its actual discovery mechanism.",
+        "Save the note in the OS temporary directory, not the workspace. Record its timestamp and recheck branches, PRs and issues before acting on its claims. Reference existing artifacts and redact sensitive information.",
+        "Temporary storage may disappear between sessions. If the handoff must persist, deliberately copy it to an approved durable location and verify its referenced paths.",
+        "The pinned README recommends setup-matt-pocock-skills for collection setup; this standalone file names no required companion. Inspect current setup guidance, host support and the MIT licence before installing. Avoid duplicate plugin and editable-copy installations."
       ]
     },
     "context-glossary-adrs": {

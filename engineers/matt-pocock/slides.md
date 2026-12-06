@@ -2,11 +2,11 @@
 title: Matt Pocock — bite-sized ideas
 parent: Matt Pocock Slides
 nav_order: 1
-last_updated: 2026-11-19
+last_updated: 2026-12-06
 last_read: null
 status: unread
-research_cutoff: '2026-11-19'
-research_checked: '2026-11-19'
+research_cutoff: '2026-12-06'
+research_checked: '2026-12-06'
 cache_schema: 1
 nav_exclude: true
 derived_from: engineers/matt-pocock/recent-ai.md
@@ -15,7 +15,23 @@ evidence_since: '2025-10-01'
 
 # Matt Pocock — recent AI evidence
 
-Window: **1 October 2025–19 November 2026**. Publication/revision dates and practice periods differ. [Earlier cards and principles](background.md).
+Window: **1 October 2025–6 December 2026**. Publication/revision dates and practice periods differ. [Earlier cards and principles](background.md).
+
+## Card 11
+
+### A timestamp is a prompt to recheck
+
+> **A correct handoff can become wrong while you are away.**
+>
+> Published artifact · revision 5 December 2026, inspected 6 December. The handoff skill asks for a dated note and a fresh check of branches, PRs and issues before acting.
+
+**In the wild:** Its manual-only instructions write to temporary storage and reference existing artifacts. No installation or execution was tested.
+
+**Takeaway:** Verify changing state and label assumptions; preserve temporary files deliberately when the next session needs them.
+
+[Optional practice: session 8](../../learning-plan.md#session-8-state-across-context-windows) · [Evidence](recent-ai.md#dated-handoff-2026) · [Source scope](sources.md#s16)
+
+---
 
 ## Card 10
 

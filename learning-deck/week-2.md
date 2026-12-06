@@ -2,7 +2,7 @@
 title: "02 · Give the agent what it needs"
 parent: Learning Deck
 nav_order: 2
-last_updated: 2026-12-03
+last_updated: 2026-12-06
 ---
 
 # 02 · Give the agent what it needs
@@ -69,13 +69,13 @@ Four quick ideas · around 30 seconds each · optional deeper reading.
 
 > **A fresh chat forgets more than your code.**
 >
-> The files survive. The reasons, unchecked assumptions, and failed approaches may not. A short handoff should record the goal, revision, verified state, open questions, and next action. Include remote task IDs, pending operations and explicit completion state.
+> The files survive. The reasons, unchecked assumptions, and failed approaches may not. A dated handoff should record the goal, revision, verified state, open questions, and next action. Include remote task IDs, pending operations and explicit completion state.
 
-**In the wild:** A sync response stops mid-sentence. Save its partial text and task ID, then inspect the remote state before retrying.
+**In the wild:** Pocock’s 5 December published handoff skill asks the next agent to recheck branches, PRs and issues. These instructions were inspected, not executed.
 
-**Takeaway:** Attach a source or check to important conclusions; label untested guesses.
+**Takeaway:** Recheck changing state before acting; label untested guesses.
 
-[Optional practice: session 8](../learning-plan.md#session-8-state-across-context-windows) · Go deeper: [Memory layer](../context-engineering/memory-layer.md) · [Orchestration layer](../context-engineering/orchestration-layer.md) · [Remote task state](../context-engineering/tool-layer.md#november-2026-a-remote-task-handle-is-not-a-result) · [Stream completion](../agent-patterns/production.md#november-2026-partial-output-is-not-completion)
+[Optional practice: session 8](../learning-plan.md#session-8-state-across-context-windows) · Go deeper: [Dated handoffs](../verification/characterization-and-handoff.md#december-2026-a-handoff-is-a-dated-snapshot) · [Memory layer](../context-engineering/memory-layer.md) · [Orchestration layer](../context-engineering/orchestration-layer.md) · [Remote task state](../context-engineering/tool-layer.md#november-2026-a-remote-task-handle-is-not-a-result) · [Stream completion](../agent-patterns/production.md#november-2026-partial-output-is-not-completion)
 
 ---
 

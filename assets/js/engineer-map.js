@@ -518,7 +518,8 @@ const toolExamples={
 ],
 'matt-pocock':[
 ['mattpocock/skills','Published artifact','Composable planning, implementation and orchestration instructions; README self-reports use.'],
-['Git worktrees + configured tracker','Documented design','Parallel implementation and repository-specific work tracking in the published setup.']
+['Git worktrees + configured tracker','Documented design','Parallel implementation and repository-specific work tracking in the published setup.'],
+['handoff skill','Published artifact · revised 5 Dec, checked 6 Dec 2026','Manual-only portable note: timestamp its claims and recheck branches, PRs and issues. Temporary storage; inspected, not installed or executed.']
 ],
 'robert-c-martin':[
 ['SwarmForge','Published artifact','Agent coordination, engineering instructions and structured handoffs; not proof of current private topology.'],
@@ -793,6 +794,10 @@ const toolLinkMetadata={
         "context"
       ],
       "url": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/implement/SKILL.md"
+    },
+    {
+      "categories": ["context"],
+      "url": "https://github.com/mattpocock/skills/blob/4536c43243015826ff5a107fa6379f3f2419ae6c/skills/productivity/handoff/SKILL.md"
     }
   ],
   "robert-c-martin": [
@@ -980,7 +985,7 @@ const popup=document.createElement('section');popup.className='card tool-popup';
 let returnFocus=null;
 function closePopup(restore=false){popup.hidden=true;selected=null;show();if(restore&&returnFocus?.isConnected)returnFocus.focus()}
 function positionPopup(){if(popup.hidden||selected===null)return;const person=root.querySelector(`[data-person="${selected}"]`);if(!person)return;const personRect=person.getBoundingClientRect(),rootRect=root.getBoundingClientRect();const width=popup.getBoundingClientRect().width;const left=Math.max(8,Math.min(rootRect.width-width-8,personRect.left-rootRect.left+personRect.width/2-width/2));popup.style.left=left+'px';const y=personRect.bottom-rootRect.top+10;const bottom=landscape.offsetTop+landscape.offsetHeight;const height=popup.getBoundingClientRect().height;popup.style.top=Math.max(0,y+height<=bottom?y:personRect.top-rootRect.top-height-10)+'px'}
-function renderPopup(){if(selected===null){popup.hidden=true;return}const d=data[selected];popup.replaceChildren();const heading=document.createElement('div');heading.className='popup-heading';const h=document.createElement('h3');h.id='engineer-linked-tools-heading';h.textContent=d[0];const close=document.createElement('button');close.type='button';close.className='btn btn-ghost';close.textContent='Close';close.setAttribute('aria-label','Close tooling popup');close.addEventListener('click',()=>closePopup(true));heading.append(h,close);popup.append(heading);const subtitle=document.createElement('div');subtitle.className='text-small';subtitle.textContent='Tool names link to the tool or documented account · checked 26 October 2026';popup.append(subtitle);
+function renderPopup(){if(selected===null){popup.hidden=true;return}const d=data[selected];popup.replaceChildren();const heading=document.createElement('div');heading.className='popup-heading';const h=document.createElement('h3');h.id='engineer-linked-tools-heading';h.textContent=d[0];const close=document.createElement('button');close.type='button';close.className='btn btn-ghost';close.textContent='Close';close.setAttribute('aria-label','Close tooling popup');close.addEventListener('click',()=>closePopup(true));heading.append(h,close);popup.append(heading);const subtitle=document.createElement('div');subtitle.className='text-small';subtitle.textContent='Tool names link to the tool or documented account · original check 26 October 2026; targeted additions carry their own dates';popup.append(subtitle);
 (toolExamples[d[1]]||[]).forEach((example,index)=>popup.append(makeToolRow(example,toolLinkMetadata[d[1]][index])));
 const scope=document.createElement('details');const summary=document.createElement('summary');summary.textContent='Verification, project and map evidence';scope.append(summary);for(const [label,text]of [['Verification',d[4]],['Project / date',d[5]]]){const p=document.createElement('p');const b=document.createElement('strong');b.textContent=label+': ';p.append(b,document.createTextNode(text));scope.append(p)}const basis=placementEvidence[d[1]];if(basis){const p=document.createElement('p');const label=document.createElement('strong');label.textContent='Map rationale: ';p.append(label,document.createTextNode(basis.note));scope.append(p);const links=document.createElement('p');links.className='text-small';links.append(document.createTextNode('Profile evidence: '));basis.claims.forEach((claim,index)=>{if(index)links.append(document.createTextNode(' · '));const a=document.createElement('a');a.textContent=claim.label;a.href=siteBase+'/engineers/'+d[1]+'/#'+claim.anchor;a.target='_blank';a.rel='noopener';links.append(a)});scope.append(links)}scope.addEventListener('toggle',positionPopup);popup.append(scope);
 if(d[3]){const p=document.createElement('p');p.className='text-small';p.textContent='Map placement remains provisional; tooling examples come from the current research cache.';popup.append(p)}const a=document.createElement('a');a.href=siteBase+'/engineers/'+d[1]+'/sources.html';a.textContent='Full source register ↗';a.target='_blank';a.rel='noopener';popup.append(a);popup.hidden=false;if(globalThis.lucide?.createIcons)globalThis.lucide.createIcons({attrs:{width:16,height:16}});positionPopup()}

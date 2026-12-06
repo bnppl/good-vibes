@@ -8,9 +8,9 @@ cache_schema: 1
 person_id: matt-pocock
 canonical_name: Matt Pocock
 aliases: []
-research_cutoff: '2026-11-19'
-research_checked: '2026-11-19'
-last_updated: 2026-11-19
+research_cutoff: '2026-12-06'
+research_checked: '2026-12-06'
+last_updated: 2026-12-06
 last_read: null
 status: unread
 tagline: Agree the seam. Build a slice. Review two questions.
@@ -20,7 +20,7 @@ strengths:
 - Agreed test seams
 - Thin verifiable tickets
 - Separate review axes
-tools_summary: Pinned October 2026 composable skills; displayed article update dates do not establish original publication.
+tools_summary: Pinned October skills plus a separately dated December handoff artifact; inspection is not installation or personal use.
 slides_url: /engineers/matt-pocock/learn/
 dimensions:
 - id: D01
@@ -229,6 +229,8 @@ evidence_focus: AI-specific publications since October 2025; personal use distin
 [AI use and recent publications](recent-ai.md) · [Earlier detailed research](research.md) · [Source register](sources.md) · [Comparison history](background.md) · [Slide notes](slides.md)
 
 The comparison prioritises AI-specific publications since **1 October 2025**. Publication date does not establish when a practice occurred. Older general advice no longer fills missing recent fields.
+
+The [5 December handoff artifact](recent-ai.md#dated-handoff-2026) is a targeted published-skill addition, inspected on 6 December. The twelve comparison claims retain their individual evidence dates and scopes. [Published skill inventory](skill-inventory.md).
 
 ## Comparison evidence
 

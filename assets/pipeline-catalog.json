@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "title": "Agentic engineering pipeline atlas",
-  "reviewed": "2026-12-05",
-  "cacheDate": "2026-12-05",
+  "reviewed": "2026-12-06",
+  "cacheDate": "2026-12-06",
   "since": "2025-10-01",
   "stages": [
     {
@@ -183,9 +183,9 @@
       "name": "Matt Pocock",
       "kind": "individual",
       "path": "engineers/matt-pocock",
-      "summary": "Pinned October 2026 composable skills; displayed article update dates do not establish original publication.",
+      "summary": "Pinned October skills plus a separately dated December handoff artifact; inspection is not installation or personal use.",
       "id": "engineers/matt-pocock",
-      "observations": 25
+      "observations": 26
     },
     {
       "name": "Peter Steinberger",
@@ -6172,6 +6172,47 @@
           "qualification": "Inspected, not installed or executed. Publication does not establish daily use or runtime compatibility. Configure tracker and domain-document conventions before using engineering workflows. Avoid simultaneous plugin and editable-copy installation of the same skill.",
           "source": "https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/skills/engineering/setup-matt-pocock-skills/SKILL.md",
           "detail": "/engineers/matt-pocock/skill-inventory.html#skill-matt-setup-matt-pocock-skills",
+          "register": "/engineers/matt-pocock/skill-inventory.html#sources",
+          "format": "Pinned SKILL.md instruction artifact"
+        }
+      ]
+    },
+    {
+      "id": "skill-matt-handoff",
+      "stage": "context",
+      "type": "skill",
+      "name": "handoff · Matt Pocock",
+      "usage": "Write a dated portable handoff and recheck changing repository state before continuing.",
+      "skill": {
+        "repository": "mattpocock/skills",
+        "revision": "4536c43243015826ff5a107fa6379f3f2419ae6c",
+        "revisionDate": "2026-12-05",
+        "path": "skills/productivity/handoff/SKILL.md",
+        "skillName": "handoff",
+        "library": "Skills for Real Engineers",
+        "manualOnly": true,
+        "companions": [],
+        "requirements": [
+          "The host must support explicit user invocation and access to an appropriate OS temporary directory; confirm its actual discovery mechanism."
+        ],
+        "notes": [
+          "Save the note in the OS temporary directory, not the workspace. Record its timestamp and recheck branches, PRs and issues before acting on its claims. Reference existing artifacts and redact sensitive information.",
+          "Temporary storage may disappear between sessions. If the handoff must persist, deliberately copy it to an approved durable location and verify its referenced paths.",
+          "The pinned README recommends setup-matt-pocock-skills for collection setup; this standalone file names no required companion. Inspect current setup guidance, host support and the MIT licence before installing. Avoid duplicate plugin and editable-copy installations."
+        ],
+        "testFirst": false
+      },
+      "observations": [
+        {
+          "entity": "engineers/matt-pocock",
+          "claim": "The published skill describes this capability: Write a dated portable handoff and recheck changing repository state before continuing.",
+          "kind": "Published artifact",
+          "published": "Repository revision 2026-12-05; individual publication date not established",
+          "practice": "Instruction artifact, not an observed personal session",
+          "checked": "2026-12-06",
+          "qualification": "Inspected, not installed or executed. Publication does not establish daily use or runtime compatibility. Save the note in the OS temporary directory, not the workspace. Record its timestamp and recheck branches, PRs and issues before acting on its claims. Reference existing artifacts and redact sensitive information. Temporary storage may disappear between sessions. If the handoff must persist, deliberately copy it to an approved durable location and verify its referenced paths. The pinned README recommends setup-matt-pocock-skills for collection setup; this standalone file names no required companion. Inspect current setup guidance, host support and the MIT licence before installing. Avoid duplicate plugin and editable-copy installations.",
+          "source": "https://github.com/mattpocock/skills/blob/4536c43243015826ff5a107fa6379f3f2419ae6c/skills/productivity/handoff/SKILL.md",
+          "detail": "/engineers/matt-pocock/skill-inventory.html#skill-matt-handoff",
           "register": "/engineers/matt-pocock/skill-inventory.html#sources",
           "format": "Pinned SKILL.md instruction artifact"
         }

@@ -2,20 +2,20 @@
 title: Matt Pocock — published AI skills
 parent: Matt Pocock
 nav_order: 8
-last_updated: '2026-10-27'
+last_updated: 2026-12-06
 ---
 
 # Published AI skill inventory
 
 [Project bootstrap wizard]({{ '/pipeline/bootstrap/' | relative_url }}) · [Engineer profile](index.md)
 
-These files were inspected as published instruction artifacts on 27 October 2026. They do not establish daily personal use, host compatibility, successful installation or runtime compliance. Summaries are our paraphrases. The linked revision date is a repository snapshot, not the first publication date of each skill.
+The original files were inspected as published instruction artifacts on 27 October 2026; the targeted handoff addition below was inspected on 6 December. Earlier pins and inspection dates are unchanged. They do not establish daily personal use, host compatibility, successful installation or runtime compliance. Summaries are our paraphrases. The linked revision date is a repository snapshot, not the first publication date of each skill.
 
 <a id="sources"></a>
 
 ## Sources and installation scope
 
-Public collection: [mattpocock/skills](https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/README.md). Pinned repository revision: `5beb35b040e3de97e54fa9e386d7e42d15c295c2` (2026-10-19). Complete selected SKILL.md files and repository setup guidance were inspected; no skill was installed or run.
+Public collection: [mattpocock/skills](https://github.com/mattpocock/skills/blob/5beb35b040e3de97e54fa9e386d7e42d15c295c2/README.md). Original inventory revision: `5beb35b040e3de97e54fa9e386d7e42d15c295c2` (2026-10-19). Complete selected SKILL.md files and repository setup guidance were inspected; no skill was installed or run.
 
 Install only selected capabilities plus their reviewed dependencies and companion assets. Follow current host documentation; preserve upstream licences and attribution. Source instructions that publish, merge, provision or modify accounts are not permission to perform those actions during bootstrap.
 
@@ -218,3 +218,17 @@ Configure repository tracker conventions, domain documentation and skill guidanc
 Invocation: manual-only in the source frontmatter.
 
 Limits: Configure tracker and domain-document conventions before using engineering workflows. Avoid simultaneous plugin and editable-copy installation of the same skill.
+
+<a id="skill-matt-handoff"></a>
+
+## handoff
+
+Write a portable snapshot for a fresh agent, with a timestamp and a warning to verify changing state.
+
+[Inspected skill file](https://github.com/mattpocock/skills/blob/4536c43243015826ff5a107fa6379f3f2419ae6c/skills/productivity/handoff/SKILL.md) · [Source findings](sources.md#s16)
+
+Revision: **5 December 2026**, `4536c43243015826ff5a107fa6379f3f2419ae6c`. Inspected: **6 December 2026**. The revision dates this change, not the skill's first publication.
+
+Invocation: **manual-only** (`disable-model-invocation: true`). The file requests the OS temporary directory, references settled artifacts rather than copying them, and redacts sensitive information. Recheck branches, PRs and issues before acting on a snapshot.
+
+Limits: Published instructions, not an installed or executed workflow. Temporary files may not survive a session boundary; preserve them deliberately when needed. Host discovery and compatibility remain untested. The [pinned README](https://github.com/mattpocock/skills/blob/4536c43243015826ff5a107fa6379f3f2419ae6c/README.md) recommends the collection's setup skill; this standalone file names no required companion. Inspect setup guidance and the [MIT licence](https://github.com/mattpocock/skills/blob/4536c43243015826ff5a107fa6379f3f2419ae6c/LICENSE), and avoid duplicate installation routes.

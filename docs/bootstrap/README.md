@@ -35,7 +35,7 @@ The project rules are the user’s adaptations. A factory’s prescribed failing
 
 ## Validation
 
-Earlier browser checks covered required inputs, preset selection, catalogue/entity search, empty results, evidence expansion, mixed verification conflicts and their resolution, internal-system adaptation text, exact downloaded Markdown bytes/filename, state restoration, live preview after removing a selection, all four steps at 320/390/768/1440 pixels, dark mode and reduced motion. Local catalogue validation checks 40 profiles, 187 entries and 256 source associations. The GitHub Pages Jekyll build is the full deployment check.
+Earlier browser checks covered required inputs, preset selection, catalogue/entity search, empty results, evidence expansion, mixed verification conflicts and their resolution, internal-system adaptation text, exact downloaded Markdown bytes/filename, state restoration, live preview after removing a selection, all four steps at 320/390/768/1440 pixels, dark mode and reduced motion. Local catalogue validation checks 40 profiles, 188 entries and 257 source associations. The GitHub Pages Jekyll build is the full deployment check.
 
 ## Expanded AI skill support
 
@@ -93,3 +93,7 @@ The existing `context-8` handoff recipe adds [stream completion state](../../age
 ## 30 November: CircleCI factory pattern
 
 `platform-circleci-chunk` adds the [reported factory case](../../companies/circleci/research.md) as a local process adaptation. Access remains waitlisted/unverified; no installation command is generated. Existing selections, IDs and pinned skills remain unchanged.
+
+## 6 December: dated portable handoffs
+
+`skill-matt-handoff` adds one separately pinned published artifact, bringing the supplemental inventory to 52 files. Its 5 December revision was inspected on 6 December. The original 51 pins and inspection dates are preserved through a per-item `checked` override with the original inventory date as fallback. The recipe preserves manual invocation, temporary-storage limits, source references and host checks; no installation command or effectiveness claim is inferred. Comparison claims and personal-use dates remain separate. See [S16](../../engineers/matt-pocock/sources.md#s16).

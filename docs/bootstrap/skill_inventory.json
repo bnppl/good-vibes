@@ -1096,6 +1096,31 @@
         "Configure tracker and domain-document conventions before using engineering workflows. Avoid simultaneous plugin and editable-copy installation of the same skill."
       ],
       "testFirst": false
+    },
+    {
+      "id": "skill-matt-handoff",
+      "stage": "context",
+      "name": "handoff · Matt Pocock",
+      "usage": "Write a dated portable handoff and recheck changing repository state before continuing.",
+      "entity": "engineers/matt-pocock",
+      "repository": "mattpocock/skills",
+      "revision": "4536c43243015826ff5a107fa6379f3f2419ae6c",
+      "revisionDate": "2026-12-05",
+      "checked": "2026-12-06",
+      "path": "skills/productivity/handoff/SKILL.md",
+      "skillName": "handoff",
+      "library": "Skills for Real Engineers",
+      "manualOnly": true,
+      "companions": [],
+      "requirements": [
+        "The host must support explicit user invocation and access to an appropriate OS temporary directory; confirm its actual discovery mechanism."
+      ],
+      "notes": [
+        "Save the note in the OS temporary directory, not the workspace. Record its timestamp and recheck branches, PRs and issues before acting on its claims. Reference existing artifacts and redact sensitive information.",
+        "Temporary storage may disappear between sessions. If the handoff must persist, deliberately copy it to an approved durable location and verify its referenced paths.",
+        "The pinned README recommends setup-matt-pocock-skills for collection setup; this standalone file names no required companion. Inspect current setup guidance, host support and the MIT licence before installing. Avoid duplicate plugin and editable-copy installations."
+      ],
+      "testFirst": false
     }
   ]
 }

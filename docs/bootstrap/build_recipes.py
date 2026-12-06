@@ -55,4 +55,4 @@ for item in catalog['items']:
     ('Preserve the source manual-only invocation flag; do not turn this into an automatically triggered skill.' if skill.get('manualOnly') else 'Confirm how the chosen host discovers and invokes this skill; do not invent an identical slash command across hosts.'),
     'Document the actual installed revision/path, trigger, prerequisites and a non-consequential discovery or smoke check. Installing the capability does not authorise publishing, merging, provisioning or accessing accounts.']+skill.get('requirements',[])+skill.get('notes',[])
  items[id]=dict(mode=kind,instructions=steps)
-(ROOT/'assets/bootstrap-recipes.json').write_text(json.dumps(dict(schema=1,reviewed='2026-12-05',items=items),ensure_ascii=False,indent=2)+'\n')
+(ROOT/'assets/bootstrap-recipes.json').write_text(json.dumps(dict(schema=1,reviewed='2026-12-06',items=items),ensure_ascii=False,indent=2)+'\n')

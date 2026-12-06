@@ -11,7 +11,15 @@ sitemap: false
     <description>Significant research findings, corrections and practical additions to the Good Vibes AI engineering knowledge base.</description>
     <language>en-GB</language>
     <atom:link href="https://bnppl.github.io/good-vibes/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 05 Dec 2026 08:18:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:08:31 +0000</lastBuildDate>
+    <item>
+      <title>A handoff needs a timestamp and a fresh state check</title>
+      <link>https://bnppl.github.io/good-vibes/verification/characterization-and-handoff.html#december-2026-a-handoff-is-a-dated-snapshot</link>
+      <guid isPermaLink="false">good-vibes:2026-12-06:dated-handoff-skill</guid>
+      <pubDate>Sun, 06 Dec 2026 09:08:31 +0000</pubDate>
+      <description>Added Pocock’s pinned manual-only handoff skill to the research cache, learning cards and bootstrap wizard. Recheck changing repository state before acting on a portable note; temporary files may need deliberate preservation. Published instructions, not a demonstrated run. Source: https://github.com/mattpocock/skills/blob/4536c43243015826ff5a107fa6379f3f2419ae6c/skills/productivity/handoff/SKILL.md . Skill inventory: https://bnppl.github.io/good-vibes/engineers/matt-pocock/skill-inventory.html#skill-matt-handoff .</description>
+      <category>Skills and context</category>
+    </item>
     <item>
       <title>Chase testing evidence narrows a company-profile gap</title>
       <link>https://bnppl.github.io/good-vibes/companies/jpmorgan-chase/</link>
