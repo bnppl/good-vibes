@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed": "2026-12-06",
+  "reviewed": "2026-12-07",
   "items": {
     "define-1": {
       "mode": "process",
@@ -612,7 +612,7 @@
     "learn-3": {
       "mode": "process",
       "instructions": [
-        "Compare outcome quality and cost on matched isolated runs with and without a selected skill. Record model, host and skill revisions; keep discovery separate from outcome scoring, and retest after upgrades before keeping, shortening or retiring guidance. This is a local adaptation, not installation of Uber’s internal Skill Workshop."
+        "Compare outcome quality and cost on matched isolated runs with and without a selected skill. Record model, host and skill revisions; keep discovery separate from outcome scoring, and retest after upgrades before keeping, shortening or retiring guidance. This is a local adaptation, not installation of Uber’s internal Skill Workshop. Before choosing a change, use a run trace to distinguish a suspected model-capability, task-cost, missing-context or infrastructure-capacity limit. Test one variable at fixed task and acceptance criteria; record queue/rate-limit time separately, and reassess the bottleneck after improvement. This diagnostic is our adaptation of swyx’s 6 December essay (https://latent.space/p/aisys/), not a new claim about the attributed profiles."
       ]
     },
     "learn-4": {

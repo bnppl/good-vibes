@@ -11,7 +11,15 @@ sitemap: false
     <description>Significant research findings, corrections and practical additions to the Good Vibes AI engineering knowledge base.</description>
     <language>en-GB</language>
     <atom:link href="https://bnppl.github.io/good-vibes/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 06 Dec 2026 09:08:31 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:16:32 +0000</lastBuildDate>
+    <item>
+      <title>Diagnose the agent bottleneck before tuning the harness</title>
+      <link>https://bnppl.github.io/good-vibes/context-engineering/harness-engineering.html#december-2026-diagnose-the-limit-before-changing-the-harness</link>
+      <guid isPermaLink="false">good-vibes:2026-12-07:diagnose-agent-bottlenecks</guid>
+      <pubDate>Mon, 07 Dec 2026 08:16:32 +0000</pubDate>
+      <description>Added a qualified diagnostic from swyx’s 6 December essay, refreshed Card 06 and the outcome-measurement bootstrap recipe. Use trace evidence to distinguish capability, task cost, missing context and infrastructure capacity before changing a workflow. Practitioner advice and our local experiment remain distinct. Source: https://latent.space/p/aisys/ . Bootstrap: https://bnppl.github.io/good-vibes/pipeline/bootstrap/ .</description>
+      <category>Harness engineering</category>
+    </item>
     <item>
       <title>A handoff needs a timestamp and a fresh state check</title>
       <link>https://bnppl.github.io/good-vibes/verification/characterization-and-handoff.html#december-2026-a-handoff-is-a-dated-snapshot</link>

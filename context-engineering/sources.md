@@ -2,7 +2,7 @@
 title: "Sources"
 parent: "Context Engineering"
 nav_order: 11
-last_updated: 2026-12-03
+last_updated: 2026-12-07
 last_read: null
 status: unread
 ---
@@ -691,3 +691,14 @@ Limitations: small task sets, simulated context pressure and oldest-event fallba
 ## December 3, 2026: Model–Harness Fit
 
 [Freehand: The Bitter Lesson Comes to Agent Harnesses, v1](https://arxiv.org/html/2612.02442v1) — Zezi Zeng and coauthors; submitted 1 December, inspected 3 December. Read architecture, setup, main results, ablations, lower-tier reversal and accounting. Five benchmark domains; GPT-6-astra, Claude Opus 5.5 and Gemini 4 Carbon, high reasoning; 2–5 rounds per benchmark. Evaluated releases and runners are pinned in Appendix C; costs use list prices and runtimes use normalization. Evaluation dates are not established here; per-setting uncertainty varies. This is a preprint, not independent replication, an internal Microsoft development case or a safety guarantee. Supports the [qualified harness experiment](harness-engineering.md#december-2026-test-the-presets-keep-the-boundary). No installation or runtime reproduction was performed.
+
+## December 7, 2026: Diagnose System Constraints
+
+<a id="ai-systems-bounds-2026"></a>
+
+### The Case for AI Systems Engineering
+
+- **Author:** swyx; [original essay](https://latent.space/p/aisys/), published **6 December 2026**, inspected **7 December**. Public essay text inspected; its linked keynote was not watched or transcribed.
+- **Kind:** Practitioner recommendation, not an experiment. Distinguishes capability, task cost, missing context and infrastructure capacity, then applies a repeat-and-reassess constraint process.
+- **Limits:** No controlled coding-task result establishes the framework's effectiveness or completeness. We do not adopt the article's macroeconomic figures, model-capability claims or suggestion that reliability reduces to spending more. Our fixed-task diagnosis exercise is a separate local adaptation.
+- **Used in:** [Harness engineering](harness-engineering.md#december-2026-diagnose-the-limit-before-changing-the-harness), main Card 06 and the outcome-measurement bootstrap recipe. This does not update any engineer/company adoption claim.

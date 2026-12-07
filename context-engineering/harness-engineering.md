@@ -2,7 +2,7 @@
 title: "Harness Engineering"
 parent: "Context Engineering"
 nav_order: 10
-last_updated: 2026-12-03
+last_updated: 2026-12-07
 last_read: null
 status: unread
 ---
@@ -99,3 +99,9 @@ Use [agent evaluation](../verification/agent-evaluation.md) to measure whether a
 The [Freehand v1 preprint](https://arxiv.org/html/2612.02442v1) reports that a shell, editable working transcript and resource feedback outperformed heavier harnesses on its tested frontier-model settings; lower-tier Terminal-Bench 4 comparisons reversed the result. This is author-reported benchmark evidence, not a production-security evaluation or a universal recommendation to remove scaffolding. [Protocol and scope](sources.md#freehand-2026).
 
 **Suggested experiment:** In disposable fixtures, compare the current harness with one procedural simplification at fixed model, task, permissions and budget. Preserve acceptance checks, external audit evidence and consequential-action boundaries. The candidate's editable working memory must not become the authoritative record of whether it passed. Measure final correctness, regressions, review effort and cost before retaining the change. Keep a rollback path; fewer instructions alone do not establish a better system.
+
+## December 2026: Diagnose the Limit Before Changing the Harness
+
+In [The Case for AI Systems Engineering](https://latent.space/p/aisys/) (6 December), swyx proposes four diagnostic bounds: **intelligence** (capability), **efficiency** (time or money), **context** (missing information) and **throughput** (capacity across tasks). This is practitioner framing, not a validated exhaustive classifier or evidence that more agents make work reliable. [Source scope](sources.md#ai-systems-bounds-2026).
+
+**Our adaptation:** label the suspected bottleneck from a trace, then change one variable on a fixed task. A missing repository fact suggests a retrieval check; a rate-limited run needs capacity evidence before another prompt rewrite. Record correctness, review effort, elapsed time and cost. Recheck the diagnosis after improvement: the constraint may move. Keep acceptance checks, permission boundaries and independent evidence throughout.

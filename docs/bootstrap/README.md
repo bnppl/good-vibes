@@ -97,3 +97,7 @@ The existing `context-8` handoff recipe adds [stream completion state](../../age
 ## 6 December: dated portable handoffs
 
 `skill-matt-handoff` adds one separately pinned published artifact, bringing the supplemental inventory to 52 files. Its 5 December revision was inspected on 6 December. The original 51 pins and inspection dates are preserved through a per-item `checked` override with the original inventory date as fallback. The recipe preserves manual invocation, temporary-storage limits, source references and host checks; no installation command or effectiveness claim is inferred. Comparison claims and personal-use dates remain separate. See [S16](../../engineers/matt-pocock/sources.md#s16).
+
+## 7 December: diagnose before tuning
+
+The existing `learn-3` outcome-measurement recipe now asks for a trace-based bottleneck hypothesis, one-variable check and separate queue/rate-limit timing. This is our adaptation of [swyx's diagnostic essay](../../context-engineering/sources.md#ai-systems-bounds-2026), not a new practice attribution to existing profiles. No catalogue ID, skill pin, install command or source-observation date changes.
