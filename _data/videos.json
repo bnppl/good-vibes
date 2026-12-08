@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T08:14:35Z",
+  "updated_at": "2026-12-08T08:53:36Z",
   "entries": [
     {
       "id": "6_BcCthVvb8",
@@ -830,6 +830,25 @@
         {
           "path": "companies/uber/index.md",
           "note": "Fills the Uber video gap with named Dev Platform practitioners; older platform discussion, not evidence that the later Skill Workshop workflow was demonstrated in this recording."
+        }
+      ]
+    },
+    {
+      "id": "5nMa3p3qw1w",
+      "title": "Chip Huyen: Building when it feels like there's nothing left to build - The Pragmatic Summit",
+      "channel": "The Pragmatic Engineer",
+      "published_on": "2026-03-29",
+      "kind": "Practitioner conference conversation",
+      "summary": "Chip Huyen discusses AI-system product decisions, customer-support and voice-agent realities, workflow interfaces, collaboration and reversibility.",
+      "qualification": "Older coverage addition. Verified from the organiser session listing and indexed original publisher description/chapter list; direct YouTube retrieval was blocked. Recorded 11 February 2026, uploaded 29 March, added 8 December. No transcript review. Discussion of building AI systems does not establish a personal coding-agent stack, internal company adoption or measured effectiveness.",
+      "source_url": "https://www.youtube.com/watch?v=5nMa3p3qw1w",
+      "checked_on": "2026-12-08",
+      "added_at": "2026-12-08T08:53:36Z",
+      "duration": null,
+      "topics": [
+        {
+          "path": "engineers/chip-huyen/index.md",
+          "note": "Fills the Chip Huyen video gap with her own AI-systems discussion; description-level topics preserve the profile’s AI-systems versus coding-workflow distinction."
         }
       ]
     }

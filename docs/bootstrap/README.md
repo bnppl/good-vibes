@@ -101,3 +101,7 @@ The existing `context-8` handoff recipe adds [stream completion state](../../age
 ## 7 December: diagnose before tuning
 
 The existing `learn-3` outcome-measurement recipe now asks for a trace-based bottleneck hypothesis, one-variable check and separate queue/rate-limit timing. This is our adaptation of [swyx's diagnostic essay](../../context-engineering/sources.md#ai-systems-bounds-2026), not a new practice attribution to existing profiles. No catalogue ID, skill pin, install command or source-observation date changes.
+
+## 8 December: review the security intent too
+
+The existing `review-5` packet recipe adds reviewed threats/countermeasures and a hidden-reference comparison for security-relevant changes. This is our adaptation of the [Clover study](../../verification/sources.md#security-review-context-2026), not a new claim about attributed profiles or a vendor installation. Preserve the distinction between specified behaviour and verified implementation. Catalogue IDs, skill pins, source observations and other recipes remain unchanged.

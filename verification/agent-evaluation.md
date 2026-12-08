@@ -2,7 +2,7 @@
 title: Agent Evaluation
 parent: Verification
 nav_order: 11
-last_updated: 2026-12-04
+last_updated: 2026-12-08
 last_read: null
 status: unread
 ---
@@ -99,3 +99,11 @@ In [GitHub's review evaluation](https://github.blog/ai-and-ml/github-copilot/mor
 Anton Sizikov's [3 December guidance](https://blog.cloud-eng.nl/2026/12/03/harness-engineering-part-4-many-sessions-one-human/) warns that separate worktrees still share ports and external state: Playwright can pass against another session's app if the target URL is wrong. This is practitioner advice, not a measured incident study or verified GitHub-wide workflow. [Source scope](sources.md#session-target-identity-2026).
 
 **Suggested check:** Record the checkout revision, run ID, base URL and fixture/database namespace with each result. Compare the running app's benign instance marker with the expected startup record before browser checks; stop on a mismatch. Demonstrate a relevant check detects a controlled change in the intended instance, rather than trusting the URL alone. Give sessions separate state where practical, or explicitly coordinate shared resources. Retain check artifacts with the tested revision, and verify the combined result after integration. This is our proposed local procedure; a matching marker does not prove every dependency was isolated.
+
+## December 2026: A Specification Is Not a Security Verdict
+
+Clover's [6 December report](https://clover.security/blog/do-frontier-models-improve-ai-security-code-review/) compares security reviews of 27 generated diffs with 68 implemented, planted business-logic flaws. Providing the specification alone did not improve aggregate recall; adding feature-specific threats and countermeasures did. Its worked example includes a reviewer discarding a finding because the unsafe behaviour matched the PRD.
+
+This is **vendor-reported experimental evidence**, not a general model ranking or a production-safety result. Findings are model-graded and counted within the first ten review findings; precision was not measured. Small sample, model/harness differences and grading limits matter. [Protocol, versions and caveats](sources.md#security-review-context-2026).
+
+**Our adaptation:** carry reviewed threats and expected countermeasures into the review packet, with independent checks of what the code actually enforces. Compare diff-only, spec-only and spec-plus-threat-review conditions on the same isolated fixtures. Keep the defect reference hidden from the reviewer; measure missed defects, false positives and triage cost separately. A requirement is something to evaluate, not proof that the implementation is correct or safe.

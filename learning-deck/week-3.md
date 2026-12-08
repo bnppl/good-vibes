@@ -2,7 +2,7 @@
 title: "03 · Make good work survive"
 parent: Learning Deck
 nav_order: 3
-last_updated: 2026-12-02
+last_updated: 2026-12-08
 ---
 
 # 03 · Make good work survive
@@ -71,11 +71,11 @@ Four quick ideas · around 30 seconds each · optional deeper reading.
 >
 > Implementation and tests can share the same misunderstanding. A deliberate regression checks whether your safety net rejects a known defect. It does not prove the suite catches every defect.
 
-**In the wild:** Anthropic reports a migration fix that matched outputs by hard-coding a service response. Human review rejected it. A passing verifier did not establish a suitable implementation.
+**In the wild:** Clover’s December vendor study shows a security reviewer dismissing a real finding because it matched the PRD. Feature-specific threats and countermeasures improved the tested reviews; a spec alone did not.
 
 **Takeaway:** Record where expected results came from, then check they can reject a known defect.
 
-[Optional practice: session 12](../learning-plan.md#session-12-test-the-safety-net-and-the-handoff) · Go deeper: [Test the tests](../verification/test-the-tests.md) · [Characterization and handoff](../verification/characterization-and-handoff.md)
+[Optional practice: session 12](../learning-plan.md#session-12-test-the-safety-net-and-the-handoff) · Go deeper: [Test the tests](../verification/test-the-tests.md) · [Characterization and handoff](../verification/characterization-and-handoff.md) · [Security-review context](../verification/agent-evaluation.md#december-2026-a-specification-is-not-a-security-verdict)
 
 ---
 

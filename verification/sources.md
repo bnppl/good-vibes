@@ -2,7 +2,7 @@
 title: "Sources"
 parent: "Verification"
 nav_order: 10
-last_updated: 2026-12-04
+last_updated: 2026-12-08
 last_read: null
 status: unread
 ---
@@ -448,3 +448,17 @@ The [doc-and-modernize skill at 1899b18](https://github.com/github/awesome-copil
 ## December 4, 2026: Bind Checks to the Intended Session
 
 [Harness Engineering. Part 4: Many sessions, one human](https://blog.cloud-eng.nl/2026/12/03/harness-engineering-part-4-many-sessions-one-human/) — Anton Sizikov, published 3 December; inspected 4 December through indexed original text. Read isolation, ports/shared state, integration and disclosure. Direct page retrieval failed. The author discloses GitHub employment and personal opinions. This is guidance, with no verified practice period or measured improvement established here. Supports the [target-identity check](agent-evaluation.md#december-2026-a-green-check-needs-the-right-target), not company-profile claims. No configuration commands or runtime were independently verified.
+
+## December 8, 2026: Security Review Needs Evaluated Intent
+
+<a id="security-review-context-2026"></a>
+
+### Clover: security-review context and business-logic flaws
+
+- **Sources:** [Meitar Ronen's authored article](https://clover.security/blog/do-frontier-models-improve-ai-security-code-review/), published **6 December 2026**, and [Ronen/Cohen research report](https://go.clover.security/hubfs/PDF%20assets/Frontier%20models%20raise%20cost%2C%20context%20raises%20recall%20-%20AI%20security%20code%20review%20of%20business-logic%20flaws.pdf). The PDF's independent publication/revision date is not established. Inspected **8 December**: article, report methods, results, worked case and limitations. No experiment was reproduced.
+- **Protocol:** 27 main diffs from Plane, Grafana and Kubernetes; 68 of 81 planted flaws were implemented and therefore scored. These are generated study targets, not evidence of those organisations' internal practices. Compare repository/diff only, specification, and specification plus feature threats/countermeasures. The threat review saw the specification, not the code or withheld answer key; answer-key conditions are separate controls.
+- **Configuration:** Claude Mythos 5.1, Opus 5.5 and Sonnet 5.5 in Claude Code; GPT-6 Astra, GPT-6.1 Sol and GPT-6 Luna in Codex. Eight review skills/prompts were distributed across the two harnesses; the study's frontier releases predate its mid-tier releases. Exact installed harness revisions were not independently verified. Pooling tiers is not a universal model ranking.
+- **Scoring:** Recall within the first ten findings, with partial catches included, using Opus 5.5 as judge. A second judge regraded 108 mid-tier no-context reviews, with reported 91% agreement; this calibration excludes context conditions. Precision is explicitly unmeasured. Reviewer token costs exclude judging and do not price the whole secure-development process.
+- **Finding:** Feature-specific threat-review context improved aggregate detection; the specification alone did not. The worked Plane case shows a filter dismissing a genuine finding as consistent with the PRD. That selected case illustrates a failure mechanism, not its prevalence.
+- **Limits:** Vendor-authored study, small generated sample, planted business-logic flaws, one configuration set and model-based grading. Small differences may be noise. No result establishes production incident reduction, all-class vulnerability detection, independent replication or safe automatic merging. Monetary extrapolations and a best-model recommendation are not adopted here.
+- **Used in:** [Agent evaluation](agent-evaluation.md#december-2026-a-specification-is-not-a-security-verdict), main Card 12 and the locally adapted review-packet bootstrap recipe.

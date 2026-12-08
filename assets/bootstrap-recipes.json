@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed": "2026-12-07",
+  "reviewed": "2026-12-08",
   "items": {
     "define-1": {
       "mode": "process",
@@ -495,7 +495,7 @@
     "review-5": {
       "mode": "process",
       "instructions": [
-        "Create a review packet containing intent, diff, tests actually run, results and remaining gaps. Automated review is advisory; human acceptance remains a separate decision."
+        "Create a review packet containing intent, diff, tests actually run, results and remaining gaps. Automated review is advisory; human acceptance remains a separate decision. Include reviewed feature threats and expected countermeasures where security-relevant; inspect what the code actually enforces rather than treating the spec as proof. On isolated fixtures, compare review-context conditions against a hidden known-defect reference and record false positives and triage cost. This is our adaptation of Clover’s December study (https://clover.security/blog/do-frontier-models-improve-ai-security-code-review/), not a new practice attribution or installation of a vendor product."
       ]
     },
     "review-6": {
