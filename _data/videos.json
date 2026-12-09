@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T08:53:36Z",
+  "updated_at": "2026-12-09T08:41:54Z",
   "entries": [
     {
       "id": "6_BcCthVvb8",
@@ -849,6 +849,25 @@
         {
           "path": "engineers/chip-huyen/index.md",
           "note": "Fills the Chip Huyen video gap with her own AI-systems discussion; description-level topics preserve the profile’s AI-systems versus coding-workflow distinction."
+        }
+      ]
+    },
+    {
+      "id": "0qr8Ir_ySsw",
+      "title": "AI@GSB: Peter Steinberger on Personal AI Agents",
+      "channel": "Stanford Graduate School of Business",
+      "published_on": "2026-12-08",
+      "kind": "Practitioner interview and student demos",
+      "summary": "Peter Steinberger discusses day-to-day personal agents, access choices and building agents for wider use, followed by student demos and audience questions.",
+      "qualification": "Verified from the indexed original Stanford GSB publisher description and chapter list; direct YouTube retrieval was blocked. Recorded 16 November 2026, uploaded 8 December, added 9 December. No transcript review. Personal-agent discussion and student demos do not establish a current personal coding stack, employer-wide adoption, security effectiveness or permission to delegate consequential actions.",
+      "source_url": "https://www.youtube.com/watch?v=0qr8Ir_ySsw",
+      "checked_on": "2026-12-09",
+      "added_at": "2026-12-09T08:41:54Z",
+      "duration": null,
+      "topics": [
+        {
+          "path": "engineers/peter-steinberger/index.md",
+          "note": "Fills the Steinberger video gap with a named practitioner interview; personal-agent background and demos remain separate from verified coding/delivery claims."
         }
       ]
     }

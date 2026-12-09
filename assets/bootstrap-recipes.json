@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed": "2026-12-08",
+  "reviewed": "2026-12-09",
   "items": {
     "define-1": {
       "mode": "process",
@@ -169,7 +169,7 @@
     "context-3": {
       "mode": "process",
       "instructions": [
-        "Create AGENTS.md as canonical shared project guidance. Record commands, architecture, test ownership and consequential-action boundaries; distinguish written guidance from enforced controls. Verify effective caller identity and an enforced denial separately from the list of discoverable tools."
+        "Create AGENTS.md as canonical shared project guidance. Record commands, architecture, test ownership and consequential-action boundaries; distinguish written guidance from enforced controls. Verify effective caller identity and an enforced denial separately from the list of discoverable tools. For selected shared or persistent agents, record audience and data destinations, and test current permission enforcement after an audience change or caller revocation using disposable fixtures, including saved context and memory. Document shutdown of active and queued runs plus prevention of future triggers; confirm a later trigger cannot restore access. This is our adaptation of LangChain’s 8 December account (https://www.langchain.com/blog/building-persistent-agents), not a new attributed practice or authority to provision unselected integrations."
       ]
     },
     "context-4": {

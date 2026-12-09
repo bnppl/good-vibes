@@ -105,3 +105,7 @@ The existing `learn-3` outcome-measurement recipe now asks for a trace-based bot
 ## 8 December: review the security intent too
 
 The existing `review-5` packet recipe adds reviewed threats/countermeasures and a hidden-reference comparison for security-relevant changes. This is our adaptation of the [Clover study](../../verification/sources.md#security-review-context-2026), not a new claim about attributed profiles or a vendor installation. Preserve the distinction between specified behaviour and verified implementation. Catalogue IDs, skill pins, source observations and other recipes remain unchanged.
+
+## 9 December: audience and persistent-work boundaries
+
+The existing `context-3` recipe adds conditional checks for selected shared/persistent agents: caller/audience changes, delayed execution and shutdown across active, queued and future work. These are our coding adaptations of [LangChain's reported design](../../agent-patterns/sources.md#persistent-agent-authority-2026), not new profile attributions, a vendor installation or provisioning of unselected integrations. All catalogue identities, source observations, skill pins and other recipes remain unchanged.

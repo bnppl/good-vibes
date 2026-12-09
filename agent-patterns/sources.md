@@ -2,7 +2,7 @@
 title: "Sources"
 parent: "Agent Architecture Patterns"
 nav_order: 5
-last_updated: 2026-12-02
+last_updated: 2026-12-09
 last_read: null
 status: unread
 ---
@@ -134,3 +134,16 @@ Re-read Anthropic's [context engineering](https://www.anthropic.com/research/eff
 ## December 2, 2026: Review Aggregation
 
 The [dated review-ensemble register](../verification/sources.md#review-ensembles-2026) records the source, populations and limits behind the [coordination example](multi-agent.md#december-2026-agreement-can-hide-a-miss). Keep product evaluation separate from a company's general engineering workflow.
+
+## December 9, 2026: Persistent Work Retains Authority Boundaries
+
+<a id="persistent-agent-authority-2026"></a>
+
+### Building Persistent Agents
+
+- **Authors:** Sydney Runkle, Victor Moreira, Harrison Chase and Nathan Drezner. [Primary account](https://www.langchain.com/blog/building-persistent-agents), published **8 December 2026**, inspected **9 December**.
+- **Scope inspected:** Public article, including multiplayer context, caller/service identity, durable runtime, gateway governance and shutdown sections. No deployment, credential, enforcement or cancellation test was executed.
+- **Reported case:** LangChain's GTM agent exposes personal email actions in DMs but not shared channels. This is a product-agent/team account, not a software-development workflow or evidence about all LangChain users.
+- **Design guidance:** Reconfigure context for the current caller; enforce permissions at the action boundary. Separate user-owned credentials from service identity. An always-on agent can wake after one run is cancelled, so shutdown must address pending work and subsequent triggers.
+- **Limits:** Vendor-authored architecture/product guidance, not independent security validation or an effectiveness study. Middleware/tool visibility alone does not prove enforcement. Persistence of agent state does not establish application-data durability or rollback of external effects. Our disposable coding-agent test is a separate adaptation.
+- **Used in:** [Production patterns](production.md#december-2026-identity-also-needs-an-audience), main Card 15 and the conditional shared/persistent-agent checks in bootstrap recipe context-3.

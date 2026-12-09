@@ -2,7 +2,7 @@
 title: "Production Patterns"
 parent: "Agent Architecture Patterns"
 nav_order: 4
-last_updated: 2026-11-30
+last_updated: 2026-12-09
 last_read: null
 status: unread
 ---
@@ -173,3 +173,9 @@ Anthropic's [Claude Ship announcement](https://claude.com/resources/articles/int
 [Pydantic AI v2.77.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.77.0), released 27 November, fixes a misleading stream state. For Anthropic, Google and OpenAI Responses, a stream ending before its provider terminal event now leaves the final response `incomplete`. The [merged patch](https://github.com/pydantic/pydantic-ai/pull/14086) reports state only: it does not automatically raise or retry. Chat Completions and other adapters are outside this fix's scope.
 
 **Suggested recovery check:** In a disposable fixture, cut a response after visible text but before its terminal event. Preserve the partial output, record completion state separately, and inspect any tool effects before deciding whether to retry. Also test normal completion and a provider refusal: receiving a complete response does not mean the task succeeded. This is a local adaptation of inspected code/release evidence, not a reproduced integration or a guarantee about every SDK. [Source scope](sources.md#stream-completion-2026).
+
+## December 2026: Identity Also Needs an Audience
+
+LangChain's [8 December persistent-agent account](https://www.langchain.com/blog/building-persistent-agents) reports that its GTM agent enables personal email tools in DMs but disables them in shared channels. It distinguishes user-initiated work from service-identity background work, and says cancelling one run is insufficient when another trigger can wake the agent. These are reported design and product capabilities, not independently verified security results or a coding-team deployment. [Evidence scope](sources.md#persistent-agent-authority-2026).
+
+**Our coding adaptation:** for a selected shared or persistent coding agent, record the caller, service identity, audience and allowed destinations with each action. On a disposable fixture, change from a private session to a shared one, revoke the caller's permission, then verify private data stays inaccessible through every active tool path. Include previously loaded context and saved memory in that test; hiding a tool does not remove data already in the thread. Check current policy at execution, including delayed work. Document how to stop active and queued runs and prevent future triggers from restoring unwanted activity. Confirm both a benign denial and continued authorised work; a shorter tool list or cancelled request alone is not that evidence.
