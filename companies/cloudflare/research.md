@@ -2,9 +2,9 @@
 title: Cloudflare — research
 parent: Cloudflare
 nav_order: 1
-last_updated: '2026-10-26'
-research_checked: '2026-10-26'
-research_cutoff: '2026-10-26'
+last_updated: 2026-12-10
+research_checked: '2026-12-10'
+research_cutoff: '2026-12-10'
 evidence_since: '2025-10-01'
 last_read: null
 status: unread
@@ -17,7 +17,7 @@ cache_schema: 1
 
 ## Scope and dates
 
-Internal AI code review, design review and the supporting platform; implementation and deployment policies are not assumed from review automation. Window: **1 October 2025–26 October 2026**. Sources and practice periods differ; a later article may discuss earlier work. The findings below are cached from public authored accounts checked on 2026-10-26. No private environment, paid recording or runtime experiment was inspected.
+Internal AI code review, design review and the supporting platform; implementation and deployment policies are not assumed from review automation. Window: **1 October 2025–10 December 2026**. Sources and practice periods differ; a later article may discuss earlier work. Original cases were checked on 26 October; the targeted security-audit addition was inspected on 10 December. Unchanged claim dates remain intact. No private environment, paid recording or runtime experiment was inspected.
 
 ## Documented cases
 
@@ -38,6 +38,14 @@ Internal AI code review, design review and the supporting platform; implementati
 **Reported team use · 2026-04-20.** The review article discusses orchestration, repeated reviews and operational failure handling. It also admits that diff-based review has boundaries. The important lesson for comparison is not how many agents it spawns, but how the combined output is controlled and what still requires human context.
 
 [Original account](https://blog.cloudflare.com/ai-code-review/) · [Cached findings](sources.md#s03)
+
+### December: a source check is not a vote
+
+**Reported team use · 9 December.** Dan Jones describes security diff audits across internal merge requests and pipelines that test proposed fixes before human review. This is security-team scope; no complete company test-first or release policy is inferred. [S04](sources.md#s04).
+
+The separately [pinned public harness](https://github.com/cloudflare/security-audit-skill/blob/b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6/README.md) moves planning and result assembly into scripts while models inspect units and check findings. Default unit/diff modes read source without running target code; findings remain leads. Cross-unit work and unresolved prerequisites matter. This artifact was inspected, not installed or executed. It is not a reproduction of the private fleet. [S05](sources.md#s05).
+
+Before this addition, C04 was an explicit gap under the April/August sources. Its stable ID now records only the supported security-verification case; other claim dates and scopes remain unchanged.
 
 ## A concrete failure boundary
 
@@ -99,11 +107,13 @@ Source format: Not established. Published: **Not established**. Practice: Not es
 
 ### C04 · D04 · Testing and verification
 
-**Not established · Not established.** An eligible recent AI-specific testing and verification policy is not established in these sources.
+**Stated · Reported team use.** The security team runs diff audits on internal merge requests and tests proposed fixes before human review.
 
-This bounded gap does not imply absence of the practice. The inspected case cannot supply a complete company policy.
+Reported security-team workflow, not an independent execution, universal test-first policy or automatic merge/release authority.
 
-Source format: Not established. Published: **Not established**. Practice: Not established. Checked: 2026-10-26.
+Source format: Authored security-engineering article. Published: **2026-12-09**. Practice: Internal security-audit use before publication; exact run dates not stated. Checked: 2026-12-10.
+
+[Primary source](https://blog.cloudflare.com/new-security-audit-skill/) · [Source register](sources.md#s04)
 
 <a id="c05"></a>
 

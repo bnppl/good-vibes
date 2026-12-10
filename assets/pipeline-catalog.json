@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "title": "Agentic engineering pipeline atlas",
-  "reviewed": "2026-12-06",
-  "cacheDate": "2026-12-06",
+  "reviewed": "2026-12-10",
+  "cacheDate": "2026-12-10",
   "since": "2025-10-01",
   "stages": [
     {
@@ -247,9 +247,9 @@
       "name": "Cloudflare",
       "kind": "company",
       "path": "companies/cloudflare",
-      "summary": "OpenCode-based review orchestration, GitLab CI, Cloudflare Access/AI Gateway, Backstage and AGENTS.md context, governed Engineering Codex. The Codex is internal standards, not OpenAI Codex.",
+      "summary": "OpenCode-based review orchestration, GitLab CI, Cloudflare Access/AI Gateway, Backstage and AGENTS.md context, governed Engineering Codex. The Codex is internal standards, not OpenAI Codex. Separately dated December security-audit harness; public artifact and private fleet remain distinct.",
       "id": "companies/cloudflare",
-      "observations": 6
+      "observations": 7
     },
     {
       "name": "Coinbase",
@@ -6303,6 +6303,28 @@
           "detail": "/companies/jpmorgan-chase/research.html#c04",
           "register": "/companies/jpmorgan-chase/sources.html#s07",
           "format": "Original reporter interview with named Chase participant"
+        }
+      ]
+    },
+    {
+      "id": "verify-cloudflare-security-audit",
+      "stage": "verify",
+      "type": "harness",
+      "name": "Cloudflare security-audit harness",
+      "usage": "Review source with explicit scope, checked findings and unresolved prerequisites; keep reproduction separate.",
+      "observations": [
+        {
+          "entity": "companies/cloudflare",
+          "claim": "The security team runs diff audits on internal merge requests and tests proposed fixes before human review.",
+          "kind": "Reported team use",
+          "published": "2026-12-09",
+          "practice": "Internal security-audit use before publication; exact run dates not stated",
+          "checked": "2026-12-10",
+          "qualification": "Reported security-team workflow, not an independent execution, universal test-first policy or automatic merge/release authority.",
+          "source": "https://blog.cloudflare.com/new-security-audit-skill/",
+          "detail": "/companies/cloudflare/research.html#c04",
+          "register": "/companies/cloudflare/sources.html#s04",
+          "format": "Authored security-engineering article"
         }
       ]
     }

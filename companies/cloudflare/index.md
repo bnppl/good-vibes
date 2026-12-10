@@ -6,11 +6,11 @@ company_profile: true
 company_id: cloudflare
 industry: Internet infrastructure / security
 organisation_context: Large public company
-research_checked: '2026-10-26'
+research_checked: '2026-12-10'
 evidence_since: '2025-10-01'
 published: '2026-04-20'
 evidence_kind: Reported company use
-last_updated: '2026-10-26'
+last_updated: 2026-12-10
 last_read: null
 status: unread
 canonical_name: Cloudflare
@@ -20,7 +20,7 @@ aliases: []
 practice_focus: coding-workflows
 focus_note: Internal AI code review, design review and the supporting platform; implementation and deployment policies
   are not assumed from review automation.
-research_cutoff: '2026-10-26'
+research_cutoff: '2026-12-10'
 tagline: Bring governed standards to the point where work changes.
 summary: Bring governed standards to the point where work changes. Internal AI code review, design review and the
   supporting platform; implementation and deployment policies are not assumed from review automation.
@@ -30,6 +30,7 @@ strengths:
 - Context freshness
 tools_summary: OpenCode-based review orchestration, GitLab CI, Cloudflare Access/AI Gateway, Backstage and AGENTS.md
   context, governed Engineering Codex. The Codex is internal standards, not OpenAI Codex.
+  Separately dated December security-audit harness; public artifact and private fleet remain distinct.
 slides_url: /companies/cloudflare/learn/
 dimensions:
 - id: D01
@@ -80,20 +81,21 @@ dimensions:
   source_format: Not established
 - id: D04
   title: Testing and verification
-  position: An eligible recent AI-specific testing and verification policy is not established in these sources.
-  evidence: Not established
+  position: The security team runs diff audits on internal merge requests and tests proposed fixes before
+    human review.
+  evidence: Stated
   claim: C04
   detail: research.md#c04
-  source: ''
-  checked: '2026-10-26'
-  qualification: This bounded gap does not imply absence of the practice. The inspected case cannot supply a complete
-    company policy.
-  evidence_kind: Not established
-  published: Not established
-  practice_date: Not established
-  source_id: ''
-  ai_specific: false
-  source_format: Not established
+  source: https://blog.cloudflare.com/new-security-audit-skill/
+  checked: '2026-12-10'
+  qualification: Reported security-team workflow, not an independent execution, universal test-first policy
+    or automatic merge/release authority.
+  evidence_kind: Reported team use
+  published: '2026-12-09'
+  practice_date: Internal security-audit use before publication; exact run dates not stated
+  source_id: S04
+  ai_specific: true
+  source_format: Authored security-engineering article
 - id: D05
   title: Design and refactoring
   position: Architecture-related standards inform pre-implementation review.
@@ -225,7 +227,7 @@ comparison_group: infrastructure
 
 Internal AI code review, design review and the supporting platform; implementation and deployment policies are not assumed from review automation.
 
-Evidence window: **1 October 2025–26 October 2026**. Publication, practice and inspection dates remain separate. The sources describe reported work; the cache does not claim an independent execution or organisation-wide audit.
+Evidence window: **1 October 2025–10 December 2026**. Publication, practice and inspection dates remain separate. The sources describe reported work; the cache does not claim an independent execution or organisation-wide audit.
 
 ## Research map
 
@@ -271,11 +273,13 @@ Source format: Not established. Published: **Not established**. Practice: Not es
 
 ### C04 · D04 · Testing and verification
 
-**Not established · Not established.** An eligible recent AI-specific testing and verification policy is not established in these sources.
+**Stated · Reported team use.** The security team runs diff audits on internal merge requests and tests proposed fixes before human review.
 
-This bounded gap does not imply absence of the practice. The inspected case cannot supply a complete company policy.
+Reported security-team workflow, not an independent execution, universal test-first policy or automatic merge/release authority.
 
-Source format: Not established. Published: **Not established**. Practice: Not established. Checked: 2026-10-26.
+Source format: Authored security-engineering article. Published: **2026-12-09**. Practice: Internal security-audit use before publication; exact run dates not stated. Checked: 2026-12-10.
+
+[Primary source](https://blog.cloudflare.com/new-security-audit-skill/) · [Source register](sources.md#s04)
 
 <a id="c05"></a>
 

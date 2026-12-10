@@ -2,7 +2,7 @@
 title: Companies
 nav_order: 7
 has_children: true
-last_updated: 2026-12-05
+last_updated: 2026-12-10
 last_read: null
 status: unread
 ---
@@ -47,7 +47,7 @@ These are suggested reading routes, not exclusive categories or an engineering-q
 | [Monzo](monzo/index.md) | [Research](monzo/research.md) · [Workflow](monzo/workflow.md) · [Sources](monzo/sources.md) | [Slideshow]({{ '/companies/monzo/learn/' | relative_url }}) · [Notes](monzo/slides.md) | 2 / 12 fields |
 | [Shopify](shopify/index.md) | [Research](shopify/research.md) · [Workflow](shopify/workflow.md) · [Sources](shopify/sources.md) | [Slideshow]({{ '/companies/shopify/learn/' | relative_url }}) · [Notes](shopify/slides.md) | 0 / 12 fields |
 | [Spotify](spotify/index.md) | [Research](spotify/research.md) · [Workflow](spotify/workflow.md) · [Sources](spotify/sources.md) | [Slideshow]({{ '/companies/spotify/learn/' | relative_url }}) · [Notes](spotify/slides.md) | 0 / 12 fields |
-| [Cloudflare](cloudflare/index.md) | [Research](cloudflare/research.md) · [Workflow](cloudflare/workflow.md) · [Sources](cloudflare/sources.md) | [Slideshow]({{ '/companies/cloudflare/learn/' | relative_url }}) · [Notes](cloudflare/slides.md) | 2 / 12 fields |
+| [Cloudflare](cloudflare/index.md) | [Research](cloudflare/research.md) · [Workflow](cloudflare/workflow.md) · [Sources](cloudflare/sources.md) | [Slideshow]({{ '/companies/cloudflare/learn/' | relative_url }}) · [Notes](cloudflare/slides.md) | 1 / 12 fields |
 | [Mozilla](mozilla/index.md) | [Research](mozilla/research.md) · [Workflow](mozilla/workflow.md) · [Sources](mozilla/sources.md) | [Slideshow]({{ '/companies/mozilla/learn/' | relative_url }}) · [Notes](mozilla/slides.md) | 3 / 12 fields |
 | [GitHub](github/index.md) | [Research](github/research.md) · [Workflow](github/workflow.md) · [Sources](github/sources.md) | [Slideshow]({{ '/companies/github/learn/' | relative_url }}) · [Notes](github/slides.md) | 0 / 12 fields |
 | [Microsoft](microsoft/index.md) | [Research](microsoft/research.md) · [Workflow](microsoft/workflow.md) · [Sources](microsoft/sources.md) | [Slideshow]({{ '/companies/microsoft/learn/' | relative_url }}) · [Notes](microsoft/slides.md) | 4 / 12 fields |
@@ -67,3 +67,5 @@ These are suggested reading routes, not exclusive categories or an engineering-q
 A gap is a bounded lack of evidence in this cache, not a judgment of capability or absence of AI use. Some sources describe declared policy rather than observed execution. Use the comparison’s evidence selector to distinguish those from reported use and inspected artifacts.
 
 To extend the collection, the repository’s `/company` command uses the shared research prompt (`docs/company-research-prompt.md`) and cache contract (`docs/company-cache-schema.md`). Research and slide generation are separate stages; views reuse the same claims and dates. Source details and optional practice remain available behind every slide.
+
+Cloudflare’s [9 December security case](cloudflare/research.md#december-a-source-check-is-not-a-vote) adds a bounded verification workflow; other claim dates remain separate.

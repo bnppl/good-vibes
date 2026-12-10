@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed": "2026-12-09",
+  "reviewed": "2026-12-10",
   "items": {
     "define-1": {
       "mode": "process",
@@ -1481,6 +1481,12 @@
       "mode": "internal",
       "instructions": [
         "Treat the named bank framework as internal, not an installable package. For an isolated project fixture, agree checks independently, review generated assertions and real outputs, and keep code-change acceptance with an engineer. Name the result as a local adaptation, not a reproduction of Chase infrastructure. Do not infer merge, release or data-access authority from this case."
+      ]
+    },
+    "verify-cloudflare-security-audit": {
+      "mode": "artifact",
+      "instructions": [
+        "Inspect the public cloudflare/security-audit-skill README at research revision b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6 (https://github.com/cloudflare/security-audit-skill/blob/b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6/README.md), the selected mode, its companion files and MIT licence. Confirm Node.js 18+, git and the chosen host’s actual discovery and delegation support. Adopt the complete selected skills/security-audit directory with resolved assets at one coherent revision; preserve existing local customisations and never blindly delete an installed copy. Document the installed revision separately from this research pin. Start with a non-consequential host discovery or record-validation check; installing this capability does not authorise an audit, subagents, dependency requests or target-code execution. For an authorised bounded review, distinguish source-only findings from reproduced outcomes, keep baselines/reports private, and retain unresolved prerequisites. Do not claim to install the private Cloudflare fleet or infer merge authority."
       ]
     }
   }

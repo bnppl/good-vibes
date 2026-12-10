@@ -2,9 +2,9 @@
 title: Cloudflare — workflow
 parent: Cloudflare
 nav_order: 3
-last_updated: '2026-10-26'
-research_checked: '2026-10-26'
-research_cutoff: '2026-10-26'
+last_updated: 2026-12-10
+research_checked: '2026-12-10'
+research_cutoff: '2026-12-10'
 evidence_since: '2025-10-01'
 last_read: null
 status: unread
@@ -26,6 +26,12 @@ This map keeps the related cases separate. It is not a fabricated single standar
 | Coordinate specialist findings into a review result | [S03](sources.md#s03) · 2026-04-20 | Structured outputs make duplicate handling and downstream actions explicit. |
 | Re-review the changed work with its history | [S03](sources.md#s03) · 2026-04-20 | Previously raised issues need a resolution state, not merely another fresh summary. |
 | Escalate what the review cannot establish | [S03](sources.md#s03) · 2026-04-20 | Architecture, dependency consumers and subtle timing behaviour can demand independent investigation. |
+
+## Separate December security-audit case
+
+The [9 December team report](sources.md#s04) describes source review on merge requests, cross-unit investigation, source-backed finding checks, then proposed fixes tested before human review. Keep this separate from April's coordinator/bot-approval case; do not splice them into one observed task trace.
+
+The [public snapshot](sources.md#s05) distinguishes source-only unit/diff review from sandboxed reproduction. A carried-forward baseline finding is known, not resolved. Our optional exercise can check a small owned fixture and record what remains unverified; it must not claim to reproduce the private fleet.
 
 ## What this map cannot establish
 

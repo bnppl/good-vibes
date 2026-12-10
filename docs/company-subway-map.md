@@ -46,3 +46,7 @@ CircleCI's 19 November Chunk factory team account adds approved plan → isolate
 ## 5 December addition
 
 JPMorgan Chase now has a partial assurance route from its February participant interview. It stops at the reported review boundary and does not invent merge/release stages. Earlier route data and renderer code are unchanged; this addition receives structural/built-data checks, not a repeat viewport audit.
+
+## 10 December scope clarification
+
+Cloudflare's April route and all station identities remain unchanged. Its inspector boundary now distinguishes the separate December security-audit/patch-testing case in the cache; no extra implementation, verification or release stop is attached to the April flow. The data check date records this targeted maintenance, not fresh inspection of every historical source. Renderer logic is unchanged.

@@ -2,7 +2,7 @@
 title: Company research review
 parent: Companies
 nav_order: 32
-last_updated: 2026-12-05
+last_updated: 2026-12-10
 last_read: null
 status: unread
 ---
@@ -75,3 +75,7 @@ The table and counts above are the retained **26 October snapshot**. [S06](circl
 ## 5 December targeted refresh — JPMorgan Chase
 
 The retained October snapshot above is historical. [S07](jpmorgan-chase/sources.md#s07) adds older newly incorporated evidence, published 5 February 2026. Current scope: seven sources, four stable-ID cards and seven unsupported dimensions. C01/C04/C06/C07 now use a qualified original participant interview. Other fields retain their previous sources and dates. No independent execution or causal outcome comparison was performed.
+
+## 10 December targeted refresh — Cloudflare
+
+The October table remains historical. New S04 records the 9 December security-team account; S05 pins the separately inspected public artifact. C04 now has bounded reported-team-use support, leaving one unsupported dimension (increment/planning). The cache has five sources and six stable-ID cards. Other comparison fields and source dates are unchanged. Pipeline/bootstrap add a distinct security-audit entry; the April visual route retains its original sequence with an explicit separate-case note. No audit or private deployment was executed.

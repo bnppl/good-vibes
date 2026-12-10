@@ -2,7 +2,7 @@
 title: Agent Evaluation
 parent: Verification
 nav_order: 11
-last_updated: 2026-12-08
+last_updated: 2026-12-10
 last_read: null
 status: unread
 ---
@@ -107,3 +107,9 @@ Clover's [6 December report](https://clover.security/blog/do-frontier-models-imp
 This is **vendor-reported experimental evidence**, not a general model ranking or a production-safety result. Findings are model-graded and counted within the first ten review findings; precision was not measured. Small sample, model/harness differences and grading limits matter. [Protocol, versions and caveats](sources.md#security-review-context-2026).
 
 **Our adaptation:** carry reviewed threats and expected countermeasures into the review packet, with independent checks of what the code actually enforces. Compare diff-only, spec-only and spec-plus-threat-review conditions on the same isolated fixtures. Keep the defect reference hidden from the reviewer; measure missed defects, false positives and triage cost separately. A requirement is something to evaluate, not proof that the implementation is correct or safe.
+
+## December 2026: Record Validation Is Not Finding Validation
+
+Cloudflare's [security-audit case](../companies/cloudflare/research.md#december-a-source-check-is-not-a-vote) distinguishes scripted planning/report assembly, model investigation and source-backed checking. Its public default review modes do not run target code. A valid record, a second model's agreement and a reproduced defect are different observations. [Pinned artifact scope](../companies/cloudflare/sources.md#s05).
+
+**Our adaptation:** retain covered and omitted scope, source revision, unresolved prerequisites and actual execution evidence. Test record validation separately from whether a known benign fixture defect is detected. Compare repeated runs; do not report an unexecuted reproduction as confirmed. A baseline can suppress a known finding without resolving it.

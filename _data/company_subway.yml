@@ -1,4 +1,4 @@
-checked: '2026-12-05'
+checked: '2026-12-10'
 window: Publications from 1 October 2025; cases retain their own dates.
 cases:
 - id: stripe
@@ -463,7 +463,7 @@ cases:
     relationship: Built internally on OpenCode
   - name: AI Gateway / Workers
     relationship: Supporting internal control plane
-  boundary: This is automated review, not code generation. No test, implementation, human-approval or deployment step is invented.
+  boundary: This April case is automated review, not code generation. No test, implementation, human-approval or deployment step is invented. The separate 9 December security-audit and patch-testing case is retained in the cache, not spliced into this route.
   loop: ''
 - id: datadog
   name: Datadog
