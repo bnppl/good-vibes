@@ -2,7 +2,7 @@
 title: Companies
 nav_order: 7
 has_children: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 last_read: null
 status: unread
 ---
@@ -56,7 +56,7 @@ These are suggested reading routes, not exclusive categories or an engineering-q
 | [Duolingo](duolingo/index.md) | [Research](duolingo/research.md) · [Workflow](duolingo/workflow.md) · [Sources](duolingo/sources.md) | [Slideshow]({{ '/companies/duolingo/learn/' | relative_url }}) · [Notes](duolingo/slides.md) | 0 / 12 fields |
 | [37signals](37signals/index.md) | [Research](37signals/research.md) · [Workflow](37signals/workflow.md) · [Sources](37signals/sources.md) | [Slideshow]({{ '/companies/37signals/learn/' | relative_url }}) · [Notes](37signals/slides.md) | 2 / 12 fields |
 | [PostHog](posthog/index.md) | [Research](posthog/research.md) · [Workflow](posthog/workflow.md) · [Sources](posthog/sources.md) | [Slideshow]({{ '/companies/posthog/learn/' | relative_url }}) · [Notes](posthog/slides.md) | 1 / 12 fields |
-| [Uber](uber/index.md) | [Research](uber/research.md) · [Workflow](uber/workflow.md) · [Sources](uber/sources.md) | [Slideshow]({{ '/companies/uber/learn/' | relative_url }}) · [Notes](uber/slides.md) | 1 / 12 fields |
+| [Uber](uber/index.md) | [Research](uber/research.md) · [Workflow](uber/workflow.md) · [Sources](uber/sources.md) | [Slideshow]({{ '/companies/uber/learn/' | relative_url }}) · [Notes](uber/slides.md) | 0 / 12 fields |
 | [Zalando](zalando/index.md) | [Research](zalando/research.md) · [Workflow](zalando/workflow.md) · [Sources](zalando/sources.md) | [Slideshow]({{ '/companies/zalando/learn/' | relative_url }}) · [Notes](zalando/slides.md) | 1 / 12 fields |
 | [Datadog](datadog/index.md) | [Research](datadog/research.md) · [Workflow](datadog/workflow.md) · [Sources](datadog/sources.md) | [Slideshow]({{ '/companies/datadog/learn/' | relative_url }}) · [Notes](datadog/slides.md) | 0 / 12 fields |
 | [Grafana Labs](grafana-labs/index.md) | [Research](grafana-labs/research.md) · [Workflow](grafana-labs/workflow.md) · [Sources](grafana-labs/sources.md) | [Slideshow]({{ '/companies/grafana-labs/learn/' | relative_url }}) · [Notes](grafana-labs/slides.md) | 1 / 12 fields |
@@ -69,3 +69,5 @@ A gap is a bounded lack of evidence in this cache, not a judgment of capability 
 To extend the collection, the repository’s `/company` command uses the shared research prompt (`docs/company-research-prompt.md`) and cache contract (`docs/company-cache-schema.md`). Research and slide generation are separate stages; views reuse the same claims and dates. Source details and optional practice remain available behind every slide.
 
 Cloudflare’s [9 December security case](cloudflare/research.md#december-a-source-check-is-not-a-vote) adds a bounded verification workflow; other claim dates remain separate.
+
+Uber’s [10 December Vibe case](uber/research.md#december-2026-vibe-is-a-separate-internal-app-case) adds scoped internal-app migration evidence and a separate mapped route.

@@ -1,4 +1,4 @@
-checked: '2026-12-10'
+checked: '2026-12-11'
 window: Publications from 1 October 2025; cases retain their own dates.
 cases:
 - id: stripe
@@ -463,7 +463,9 @@ cases:
     relationship: Built internally on OpenCode
   - name: AI Gateway / Workers
     relationship: Supporting internal control plane
-  boundary: This April case is automated review, not code generation. No test, implementation, human-approval or deployment step is invented. The separate 9 December security-audit and patch-testing case is retained in the cache, not spliced into this route.
+  boundary: This April case is automated review, not code generation. No test, implementation, human-approval or deployment
+    step is invented. The separate 9 December security-audit and patch-testing case is retained in the cache, not spliced
+    into this route.
   loop: ''
 - id: datadog
   name: Datadog
@@ -578,9 +580,43 @@ cases:
     relationship: Reported internal system; no public installation verified
   - name: Coding assistant
     relationship: Product not specified
-  boundary: Original participant interview, not an independently observed task trace. Future integrated
-    repair is not current packaging. No merge or deployment authority established.
+  boundary: Original participant interview, not an independently observed task trace. Future integrated repair is not current
+    packaging. No merge or deployment authority established.
   loop: No automatic retry policy established.
+- id: uber
+  name: Uber
+  case: Vibe · internal employee apps
+  published: '2026-12-10'
+  source: https://www.uber.com/us/en/blog/ai-vibe-coding/
+  sourceSection: How Vibe Works; Code and App Storage; Guardrails
+  kind: Reported team use
+  group: delivery
+  steps:
+  - station: context
+    label: App spec and context
+    actor: User / agent
+    detail: An updated spec records app behaviour and checks.
+  - station: change
+    label: Build internal app
+    actor: Agent
+    detail: The agent builds using the platform tools and skills.
+  - station: checks
+    label: Staging and browser checks
+    actor: Agent / harness
+    detail: A staging copy is exercised with a headless browser before publication.
+  - station: ship
+    label: Publish app version
+    actor: Platform
+    detail: Ordinary versions can be restored; graduated apps release only from main.
+  tools:
+  - name: Vibe / MCP Gateway
+    relationship: Internal platform
+  - name: Headless browser / staging slots
+    relationship: Reported verification infrastructure
+  boundary: Internal employee-app case, not customer-facing products or all Uber delivery. Delete/transfer confirmation is
+    separate from publish. No mandatory human publish checkpoint is inferred; graduated main-branch releases differ from ordinary
+    recovery.
+  loop: Failed checks return for correction; version restoration is available.
 excluded:
 - id: microsoft
   name: Microsoft
@@ -589,10 +625,6 @@ excluded:
   name: GitLab
   reason: The cache has a declared AI-development playbook, not a reported execution case. Policy is not drawn as observed
     practice.
-- id: uber
-  name: Uber
-  reason: The inspected overview combines multiple managed workflows and cost controls. It does not supply one case sequence
-    precise enough for this map.
 - id: zalando
   name: Zalando
   reason: The snapshot describes tool adoption, previews and risk-based approval, but does not connect them into a specific

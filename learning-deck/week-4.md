@@ -2,7 +2,7 @@
 title: "04 · Choose your workflow"
 parent: Learning Deck
 nav_order: 4
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # 04 · Choose your workflow
@@ -55,11 +55,11 @@ Four quick ideas · around 30 seconds each · optional deeper reading.
 >
 > An action needs both authority and an integration that can execute it. User identity, service accounts, and scheduled jobs can have different permissions. A tool list controls discovery; access needs an enforced policy.
 
-**In the wild:** LangChain’s December account says its GTM agent enables personal email tools in DMs and disables them in shared channels. This is a reported design, not an independently tested boundary.
+**In the wild:** Uber’s Vibe account says calls carry the current user’s identity and delete/transfer tools only request confirmation. LangChain separately scopes personal email tools by audience. Both are reports, not independently tested boundaries.
 
 **Takeaway:** Check current identity, audience and enforced policy when the action runs.
 
-[Optional practice: session 15](../learning-plan.md#session-15-autonomy-recovery-and-review) · Go deeper: [Autonomy](../agent-patterns/autonomy.md) · [Production lessons](../agent-patterns/production.md#december-2026-identity-also-needs-an-audience) · [Tool-policy distinction](../context-engineering/tool-layer.md#november-2026-discovery-is-not-authorisation)
+[Optional practice: session 15](../learning-plan.md#session-15-autonomy-recovery-and-review) · Go deeper: [Autonomy](../agent-patterns/autonomy.md) · [Production lessons](../agent-patterns/production.md#december-2026-identity-also-needs-an-audience) · [Vibe controls](../agent-patterns/production.md#december-2026-recovery-and-release-authority-differ) · [Tool-policy distinction](../context-engineering/tool-layer.md#november-2026-discovery-is-not-authorisation)
 
 ---
 

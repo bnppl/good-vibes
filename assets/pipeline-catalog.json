@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "title": "Agentic engineering pipeline atlas",
-  "reviewed": "2026-12-10",
-  "cacheDate": "2026-12-10",
+  "reviewed": "2026-12-11",
+  "cacheDate": "2026-12-11",
   "since": "2025-10-01",
   "stages": [
     {
@@ -367,9 +367,9 @@
       "name": "Uber",
       "kind": "company",
       "path": "companies/uber",
-      "summary": "Reported shared agent wrapper, model gateway, managed review/maintenance agents and PRD Evaluator; no complete private release setup inspected. November account adds internal aifx skill distribution and Skill Workshop evaluation; public installation not established.",
+      "summary": "Reported shared agent wrapper, model gateway, managed review/maintenance agents and PRD Evaluator; no complete private release setup inspected. November account adds internal aifx skill distribution and Skill Workshop evaluation; public installation not established. December Vibe is a separate internal-app platform case.",
       "id": "companies/uber",
-      "observations": 5
+      "observations": 6
     },
     {
       "name": "Zalando",
@@ -6325,6 +6325,28 @@
           "detail": "/companies/cloudflare/research.html#c04",
           "register": "/companies/cloudflare/sources.html#s04",
           "format": "Authored security-engineering article"
+        }
+      ]
+    },
+    {
+      "id": "build-uber-vibe-migration",
+      "stage": "build",
+      "type": "process",
+      "name": "Vibe staged migration",
+      "usage": "Adapt a staged internal-app migration with explicit verification and recovery.",
+      "observations": [
+        {
+          "entity": "companies/uber",
+          "claim": "Vibe agents migrate internal app storage with staging and end-to-end verification.",
+          "kind": "Reported team use",
+          "published": "2026-12-10",
+          "practice": "Vibe migrations before publication; exact execution dates not stated",
+          "checked": "2026-12-11",
+          "qualification": "Reported internal-app platform migration, not an independently reproduced result or company-wide refactoring policy.",
+          "source": "https://www.uber.com/us/en/blog/ai-vibe-coding/",
+          "detail": "/companies/uber/research.html#c05",
+          "register": "/companies/uber/sources.html#s05",
+          "format": "Authored engineering article"
         }
       ]
     }

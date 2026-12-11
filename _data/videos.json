@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T08:41:54Z",
+  "updated_at": "2026-12-11T08:18:24Z",
   "entries": [
     {
       "id": "6_BcCthVvb8",
@@ -868,6 +868,29 @@
         {
           "path": "engineers/peter-steinberger/index.md",
           "note": "Fills the Steinberger video gap with a named practitioner interview; personal-agent background and demos remain separate from verified coding/delivery claims."
+        }
+      ]
+    },
+    {
+      "id": "yDoGEqXzR9c",
+      "title": "Your AI agent is a distributed system (Connect 2026)",
+      "channel": "Cloudflare Developers",
+      "published_on": "2026-12-05",
+      "kind": "Official conference talk",
+      "summary": "Sunil Pai connects agent crashes, retries and timeouts to recovery, idempotency, durable streams and scheduling.",
+      "qualification": "Verified from indexed official publisher description, chapters and upload metadata; direct YouTube retrieval was blocked. No transcript review or independent runtime validation. Product architecture guidance, not evidence of Cloudflare internal coding adoption or a security guarantee.",
+      "source_url": "https://www.youtube.com/watch?v=yDoGEqXzR9c",
+      "checked_on": "2026-12-11",
+      "added_at": "2026-12-11T08:18:24Z",
+      "duration": null,
+      "topics": [
+        {
+          "path": "agent-patterns/production.md",
+          "note": "Official architecture talk on recovery and idempotency for long-running agents; not a reproduced deployment."
+        },
+        {
+          "path": "context-engineering/orchestration-layer.md",
+          "note": "Description-level guidance on durable state, retries and scheduling; product-specific mechanisms are not universal requirements."
         }
       ]
     }

@@ -2,7 +2,7 @@
 title: Company research review
 parent: Companies
 nav_order: 32
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 last_read: null
 status: unread
 ---
@@ -79,3 +79,7 @@ The retained October snapshot above is historical. [S07](jpmorgan-chase/sources.
 ## 10 December targeted refresh — Cloudflare
 
 The October table remains historical. New S04 records the 9 December security-team account; S05 pins the separately inspected public artifact. C04 now has bounded reported-team-use support, leaving one unsupported dimension (increment/planning). The cache has five sources and six stable-ID cards. Other comparison fields and source dates are unchanged. Pipeline/bootstrap add a distinct security-audit entry; the April visual route retains its original sequence with an explicit separate-case note. No audit or private deployment was executed.
+
+## 11 December targeted refresh — Uber
+
+S05 adds the 10 December Vibe internal-app account, distinct from earlier cases. C05 replaces its bounded gap with reported migration evidence; the eleven other fields retain their dates. Five sources, six cards and no unsupported dimensions remain in this cache. This does not establish complete company-wide policy. The Vibe route supersedes Uber's map exclusion; earlier routes stay intact.

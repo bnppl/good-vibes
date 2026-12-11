@@ -2,9 +2,9 @@
 title: Uber — detailed research
 parent: Uber
 nav_order: 1
-last_updated: '2026-11-24'
-research_checked: '2026-11-24'
-research_cutoff: '2026-11-24'
+last_updated: 2026-12-11
+research_checked: '2026-12-11'
+research_cutoff: '2026-12-11'
 evidence_since: '2025-10-01'
 last_read: null
 status: unread
@@ -85,11 +85,13 @@ Published / revision: **2026-08-27**. Practice: February–August 2026 measureme
 
 ### C05 · D05 · Design and refactoring
 
-**Not established · Not established.** Recent AI-assisted development evidence for this dimension is not established in this reviewed cache.
+**Stated · Reported team use.** Vibe agents migrate internal app storage with staging and end-to-end verification.
 
-The bounded source review does not establish a complete current organisational policy. A gap does not imply the practice is absent.
+Reported internal-app platform migration, not an independently reproduced result or company-wide refactoring policy.
 
-Published / revision: **Not established**. Practice: Not established. Checked: 2026-10-26. Format: Not established.
+Published / revision: **2026-12-10**. Practice: Vibe migrations before publication; exact execution dates not stated. Checked: 2026-12-11. Format: Authored engineering article.
+
+[Source record](sources.md#s05) · [Original source](https://www.uber.com/us/en/blog/ai-vibe-coding/)
 
 <a id="c06"></a>
 
@@ -182,3 +184,9 @@ Uber reports replaying real prompts with and without skills in isolated environm
 The article separates currently described evaluation from future A/B canaries and model-specific compilation. It does not publish a fixed reproducible model/harness/sample for a general productivity claim. The invocation headline measures activity, not accepted delivery. Our adaptation is to retest a skill after model changes and keep, shorten or retire it based on outcomes, without imposing Uber's suggested evaluation mix as a standard.
 
 **Claim history:** C12 previously used the August outcome-cost account ([S01](sources.md#s01)); that remains background support. November evidence extends the same evaluation dimension rather than reassigning the claim ID. Private Skill Workshop/aifx installation and company-wide compliance were not verified.
+
+## December 2026: Vibe is a separate internal-app case
+
+Jason Varbedian's [10 December account](sources.md#s05) describes employee-built internal apps, distinct from the earlier PRD and software-factory cases. An updated spec, staging slot and browser checks precede publication. Storage migrations use staging and end-to-end verification; C05 now records that bounded case rather than the older evidence gap.
+
+Identity travels through the MCP Gateway as the current user; services apply existing access. Delete/transfer tools record a request, with execution conditional on confirmation. Ordinary app version recovery and the graduated main-branch release path are separate controls. No mandatory human gate is invented for every publish. Reported usage and owner-survey savings are not a controlled productivity result; external-user access remains proposed.

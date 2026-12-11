@@ -2,7 +2,7 @@
 title: "Production Patterns"
 parent: "Agent Architecture Patterns"
 nav_order: 4
-last_updated: 2026-12-09
+last_updated: 2026-12-11
 last_read: null
 status: unread
 ---
@@ -179,3 +179,9 @@ Anthropic's [Claude Ship announcement](https://claude.com/resources/articles/int
 LangChain's [8 December persistent-agent account](https://www.langchain.com/blog/building-persistent-agents) reports that its GTM agent enables personal email tools in DMs but disables them in shared channels. It distinguishes user-initiated work from service-identity background work, and says cancelling one run is insufficient when another trigger can wake the agent. These are reported design and product capabilities, not independently verified security results or a coding-team deployment. [Evidence scope](sources.md#persistent-agent-authority-2026).
 
 **Our coding adaptation:** for a selected shared or persistent coding agent, record the caller, service identity, audience and allowed destinations with each action. On a disposable fixture, change from a private session to a shared one, revoke the caller's permission, then verify private data stays inaccessible through every active tool path. Include previously loaded context and saved memory in that test; hiding a tool does not remove data already in the thread. Check current policy at execution, including delayed work. Document how to stop active and queued runs and prevent future triggers from restoring unwanted activity. Confirm both a benign denial and continued authorised work; a shorter tool list or cancelled request alone is not that evidence.
+
+## December 2026: Recovery and Release Authority Differ
+
+Uber's [Vibe account](../companies/uber/sources.md#s05) separates staging/browser checks, ordinary version recovery, graduated main-branch releases and confirmed delete/transfer requests. It reports an internal employee-app platform, not a universal delivery policy or independently tested security result.
+
+**Our adaptation:** record the release path for this app, not an assumed company-wide gate. Test a staging failure, restoration and a withheld/expired synthetic destructive request independently. Observe both the forbidden effect and continued authorised work. A recovery mechanism does not grant permission to perform an action.

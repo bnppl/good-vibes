@@ -2,9 +2,9 @@
 title: Uber — workflow and optional practice
 parent: Uber
 nav_order: 3
-last_updated: '2026-11-24'
-research_checked: '2026-11-24'
-research_cutoff: '2026-11-24'
+last_updated: 2026-12-11
+research_checked: '2026-12-11'
+research_cutoff: '2026-12-11'
 evidence_since: '2025-10-01'
 last_read: null
 status: unread
@@ -57,3 +57,9 @@ Compare the initial and final change using completion, reviewer effort, defect d
 ## Skill maintenance extension — our adaptation
 
 The [November account](sources.md#s04) adds an evaluation loop to the observed map; it is not a mandatory step for every Uber change. Retain the existing reward contract above. As an optional separate exercise, replay a natural request with and without one skill from identical isolated states, blind the review where practical, and compare outcome quality and cost. Record host/model/skill revisions. Include a concurrent-session check if the skill writes temporary files. Keep a failure report separate from an approved skill change; do not install a guessed internal platform.
+
+## Separate Vibe flow — December report
+
+[Reported internal-app case](sources.md#s05): app spec/context → agent build → staging/browser verification → publish. Keep this distinct from the PRD evaluator and August software factory. Version recovery is available; graduated apps publish only from main-branch releases. Delete/transfer confirmation is a separate action boundary, not a universal publish approval.
+
+**Our optional extension:** on an owned disposable app, preserve a reference behaviour, migrate storage, test staging and restoration, and compare observations. Separately test a synthetic destructive request with confirmation withheld/expired and authorised work still functioning. No Uber platform is installed or reproduced by this exercise.

@@ -6,11 +6,11 @@ company_profile: true
 company_id: uber
 industry: Transport / logistics
 organisation_context: Large public company
-research_checked: '2026-11-24'
+research_checked: '2026-12-11'
 evidence_since: '2025-10-01'
-published: '2026-11-23'
+published: '2026-12-10'
 evidence_kind: Company engineering account
-last_updated: '2026-11-24'
+last_updated: 2026-12-11
 last_read: null
 status: unread
 canonical_name: Uber
@@ -19,10 +19,10 @@ cache_schema: 1
 aliases:
 - Uber Engineering
 practice_focus: coding-workflows
-research_cutoff: '2026-11-24'
+research_cutoff: '2026-12-11'
 focus_note: PRD evaluation and managed engineering-agent platform accounts; not every Uber team’s private delivery process.
 tagline: Measure the outcome and the work around the model.
-summary: May, August and November 2026 accounts connect product review, managed-agent execution and skill evaluation. Reported
+summary: May, August and November accounts connect product review, managed-agent execution and skill evaluation; December adds a separate internal-app platform case. Reported
   internal practices retain their scope and limits.
 strengths:
 - Outcome economics
@@ -30,7 +30,7 @@ strengths:
 - Contextual review
 tools_summary: Reported shared agent wrapper, model gateway, managed review/maintenance agents and PRD Evaluator; no complete
   private release setup inspected. November account adds internal aifx skill distribution and Skill Workshop evaluation; public
-  installation not established.
+  installation not established. December Vibe is a separate internal-app platform case.
 slides_url: /companies/uber/learn/
 dimensions:
 - id: D01
@@ -97,18 +97,18 @@ dimensions:
   title: Design and refactoring
   claim: C05
   detail: research.md#c05
-  checked: '2026-10-26'
-  position: Recent AI-assisted development evidence for this dimension is not established in this reviewed cache.
-  evidence: Not established
-  source: ''
-  qualification: The bounded source review does not establish a complete current organisational policy. A gap does not imply
-    the practice is absent.
-  evidence_kind: Not established
-  published: Not established
-  practice_date: Not established
-  source_id: ''
-  ai_specific: false
-  source_format: Not established
+  checked: '2026-12-11'
+  position: Vibe agents migrate internal app storage with staging and end-to-end verification.
+  evidence: Stated
+  source: https://www.uber.com/us/en/blog/ai-vibe-coding/
+  qualification: Reported internal-app platform migration, not an independently reproduced result or company-wide
+    refactoring policy.
+  evidence_kind: Reported team use
+  published: '2026-12-10'
+  practice_date: Vibe migrations before publication; exact execution dates not stated
+  source_id: S05
+  ai_specific: true
+  source_format: Authored engineering article
 - id: D06
   title: Human understanding and review
   claim: C06
@@ -222,11 +222,11 @@ comparison_group: transport
 
 [Detailed research](research.md) · [Source findings](sources.md) · [Workflow and optional practice](workflow.md) · [Slide notes](slides.md) · [Open slideshow]({{ '/companies/uber/learn/' | relative_url }}) · [Compare companies](../comparison.md)
 
-May, August and November 2026 accounts connect product review, managed-agent execution and skill evaluation. Reported internal practices retain their scope and limits.
+May, August and November accounts connect product review, managed-agent execution and skill evaluation; December adds a separate internal-app platform case. Reported internal practices retain their scope and limits.
 
 ## Scope
 
-PRD evaluation and managed engineering-agent platform accounts; not every Uber team’s private delivery process. Publication window: **1 October 2025–24 November 2026**. Practice and publication dates are different. Sources were inspected, not independently executed.
+PRD evaluation and managed engineering-agent platform accounts; not every Uber team’s private delivery process. Publication window: **1 October 2025–11 December 2026**. Practice and publication dates are different. Sources were inspected, not independently executed.
 
 Open-source background: [Cadence (Uber-origin; community project)](https://github.com/cadence-workflow/cadence). It is not proof that the reported internal harness is public or that this workflow produced the project.
 
@@ -284,11 +284,13 @@ Published / revision: **2026-08-27**. Practice: February–August 2026 measureme
 
 ### C05 · D05 · Design and refactoring
 
-**Not established · Not established.** Recent AI-assisted development evidence for this dimension is not established in this reviewed cache.
+**Stated · Reported team use.** Vibe agents migrate internal app storage with staging and end-to-end verification.
 
-The bounded source review does not establish a complete current organisational policy. A gap does not imply the practice is absent.
+Reported internal-app platform migration, not an independently reproduced result or company-wide refactoring policy.
 
-Published / revision: **Not established**. Practice: Not established. Checked: 2026-10-26. Format: Not established.
+Published / revision: **2026-12-10**. Practice: Vibe migrations before publication; exact execution dates not stated. Checked: 2026-12-11. Format: Authored engineering article.
+
+[Source record](sources.md#s05) · [Original source](https://www.uber.com/us/en/blog/ai-vibe-coding/)
 
 <a id="c06"></a>
 

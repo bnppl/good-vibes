@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed": "2026-12-10",
+  "reviewed": "2026-12-11",
   "items": {
     "define-1": {
       "mode": "process",
@@ -1487,6 +1487,12 @@
       "mode": "artifact",
       "instructions": [
         "Inspect the public cloudflare/security-audit-skill README at research revision b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6 (https://github.com/cloudflare/security-audit-skill/blob/b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6/README.md), the selected mode, its companion files and MIT licence. Confirm Node.js 18+, git and the chosen host’s actual discovery and delegation support. Adopt the complete selected skills/security-audit directory with resolved assets at one coherent revision; preserve existing local customisations and never blindly delete an installed copy. Document the installed revision separately from this research pin. Start with a non-consequential host discovery or record-validation check; installing this capability does not authorise an audit, subagents, dependency requests or target-code execution. For an authorised bounded review, distinguish source-only findings from reproduced outcomes, keep baselines/reports private, and retain unresolved prerequisites. Do not claim to install the private Cloudflare fleet or infer merge authority."
+      ]
+    },
+    "build-uber-vibe-migration": {
+      "mode": "internal",
+      "instructions": [
+        "Vibe is Uber internal infrastructure, not a public package. For an owned disposable app, record its release path, source revision and independently agreed behaviour. Adapt staging checks, storage migration and restoration with explicit before/after observations. Separate ordinary recovery from a graduated main-branch release requirement; do not impose a fictional human gate on every source case. Test a synthetic delete/transfer request with confirmation withheld or expired, and check both prohibited effects and continued authorised work. This local adaptation neither installs Vibe nor grants deployment or data-access authority."
       ]
     }
   }

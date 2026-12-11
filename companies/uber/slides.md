@@ -2,9 +2,9 @@
 title: Uber — bite-sized ideas
 parent: Uber Company Slides
 nav_order: 1
-last_updated: '2026-11-24'
-research_checked: '2026-11-24'
-research_cutoff: '2026-11-24'
+last_updated: 2026-12-11
+research_checked: '2026-12-11'
+research_cutoff: '2026-12-11'
 evidence_since: '2025-10-01'
 last_read: null
 status: unread
@@ -94,3 +94,19 @@ Recent AI-assisted software development, with dates and source scope attached. [
 **Takeaway:** Retest discovery and outcomes after upgrades. Keep a regression for each meaningful failure; planned A/B canaries are future work.
 
 [Optional practice: inspect an outcome](workflow.md#optional-practice) · [Detailed evidence](research.md#november-2026-skills-have-a-retirement-path) · [Source record](sources.md#s04)
+
+---
+
+## Card 06
+
+### A release path can change with the app
+
+> **Easy recovery and stronger release controls solve different problems.**
+>
+> Reported team use · published 10 December 2026. Uber's Vibe stages and browser-checks employee apps before publishing.
+
+**In the wild:** The account separates ordinary version recovery from graduated apps released from main. Destructive requests require confirmation. This is not a blanket human-review rule for every publish.
+
+**Takeaway:** Name the app's release path and observe its checks; recovery does not establish permission.
+
+[Optional practice: inspect an outcome](workflow.md#optional-practice) · [Case and limits](research.md#december-2026-vibe-is-a-separate-internal-app-case) · [Source](sources.md#s05)

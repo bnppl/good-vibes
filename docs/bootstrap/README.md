@@ -35,7 +35,7 @@ The project rules are the user’s adaptations. A factory’s prescribed failing
 
 ## Validation
 
-Earlier browser checks covered required inputs, preset selection, catalogue/entity search, empty results, evidence expansion, mixed verification conflicts and their resolution, internal-system adaptation text, exact downloaded Markdown bytes/filename, state restoration, live preview after removing a selection, all four steps at 320/390/768/1440 pixels, dark mode and reduced motion. Local catalogue validation checks 40 profiles, 189 entries and 258 source associations. The GitHub Pages Jekyll build is the full deployment check.
+Earlier browser checks covered required inputs, preset selection, catalogue/entity search, empty results, evidence expansion, mixed verification conflicts and their resolution, internal-system adaptation text, exact downloaded Markdown bytes/filename, state restoration, live preview after removing a selection, all four steps at 320/390/768/1440 pixels, dark mode and reduced motion. Local catalogue validation checks 40 profiles, 190 entries and 259 source associations. The GitHub Pages Jekyll build is the full deployment check.
 
 ## Expanded AI skill support
 
@@ -113,3 +113,7 @@ The existing `context-3` recipe adds conditional checks for selected shared/pers
 ## 10 December: Cloudflare security-audit harness
 
 `verify-cloudflare-security-audit` adds the separately pinned public harness, with its full-folder assets, prerequisites, host checks and source-only/reproduction distinction. No audit runs during setup verification. The private fleet and reported internal workflow remain separate from the installable artifact. All 188 prior items/recipes and 52 supplemental skill pins are preserved. [Cache and revision](../../companies/cloudflare/sources.md#s05).
+
+## 11 December: Vibe migration adaptation
+
+`build-uber-vibe-migration` is an internal-system pattern, not an installable platform. The scoped recipe separates staging, restoration, release path and destructive-action confirmation. All 189 earlier items/recipes and 52 skill pins remain intact. [Case](../../companies/uber/sources.md#s05).

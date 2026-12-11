@@ -50,3 +50,7 @@ JPMorgan Chase now has a partial assurance route from its February participant i
 ## 10 December scope clarification
 
 Cloudflare's April route and all station identities remain unchanged. Its inspector boundary now distinguishes the separate December security-audit/patch-testing case in the cache; no extra implementation, verification or release stop is attached to the April flow. The data check date records this targeted maintenance, not fresh inspection of every historical source. Renderer logic is unchanged.
+
+## 11 December addition — Uber Vibe
+
+The dated internal-app case now provides spec/context → build → staging/browser verification → publish. It replaces Uber's earlier overview-only exclusion: current data has 17 cases and three exclusions. The historical snapshot above remains dated. Separate destructive-action confirmation and graduated release controls stay in the inspector; neither becomes an invented human publish stop. Renderer code is unchanged. Structural and built-data checks cover this addition; no repeat viewport audit is claimed.

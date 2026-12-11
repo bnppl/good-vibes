@@ -1,14 +1,14 @@
 ---
 title: Pipeline evidence catalogue
 nav_exclude: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Pipeline evidence catalogue
 
 [Open the interactive atlas](index.html)
 
-Reviewed all 20 engineer and 20 company caches. This is a stage index, not a claim that any person or team follows the combined pipeline. Source inspection dates vary by attribution, including targeted additions on 18–19, 24 and 30 November, and 5–6 and 10 December 2026; this catalogue does not revalidate current installations. Prioritises publications from 1 October 2025. Undated public artifacts remain explicitly labelled. AI-product evaluation and our hypothetical practice exercises are excluded. A retrospective publication may describe older work.
+Reviewed all 20 engineer and 20 company caches. This is a stage index, not a claim that any person or team follows the combined pipeline. Source inspection dates vary by attribution, including targeted additions on 18–19, 24 and 30 November, and 5–6 and 10–11 December 2026; this catalogue does not revalidate current installations. Prioritises publications from 1 October 2025. Undated public artifacts remain explicitly labelled. AI-product evaluation and our hypothetical practice exercises are excluded. A retrospective publication may describe older work.
 
 Tool names are attributed only within the named case. “Published artifact” means published by or associated with the subject, not proof of use. Declared policy and advice are not treated as observed practice. Internal harnesses are not necessarily available to install.
 
@@ -648,6 +648,12 @@ Skill. Implement an agreed specification or tickets with focused checks and a re
 Skill. Implement a coherent visual direction for a working user interface.
 
 - **Peter Steinberger · Published artifact** — The published skill describes this capability: Implement a coherent visual direction for a working user interface. [Primary evidence](https://github.com/steipete/agent-scripts/blob/1159adf26ad007df38b87debb107d3946008d38b/skills/frontend-design/SKILL.md) · [Cached claim](../engineers/peter-steinberger/skill-inventory.md#skill-peter-frontend-design). Publication/revision: Repository revision 2026-10-20; individual publication date not established. Practice: Instruction artifact, not an observed personal session. Limit: Inspected, not installed or executed. Publication does not establish daily use or runtime compatibility. Some source instructions assume the maintainer’s machine paths or tools. Adapt only verified project paths; do not run the repository-wide global sync script as a project bootstrap step. The skill has a per-directory licence notice. Inspect and preserve LICENSE.txt and any upstream credit.
+
+### Vibe staged migration
+
+Process. Adapt a staged internal-app migration with explicit verification and recovery.
+
+- **Uber · Reported team use** — Vibe agents migrate internal app storage with staging and end-to-end verification. [Primary evidence](https://www.uber.com/us/en/blog/ai-vibe-coding/) · [Cached claim](../companies/uber/research.md#c05). Publication/revision: 2026-12-10. Practice: Vibe migrations before publication; exact execution dates not stated. Limit: Reported internal-app platform migration, not an independently reproduced result or company-wide refactoring policy.
 
 ## Verify behaviour
 
@@ -1293,5 +1299,5 @@ All 40 profiles were reviewed. Missing observations indicate a gap in this curat
 - [Shopify](../companies/shopify/index.md): 10 indexed evidence associations. River in Slack; World monorepo and Nix substrate; Remote Dev mobile environments; Dispatch security scanning. Internal configuration and a complete daily stack remain private.
 - [Spotify](../companies/spotify/index.md): 6 indexed evidence associations. Honk / Claude Code, Fleetshift, Backstage, restricted verification/Git tools and Kubernetes-hosted background sessions. Tool access evolved; November restrictions are not silently applied to later versions.
 - [Stripe](../companies/stripe/index.md): 11 indexed evidence associations. February 2026 reports: custom goose-derived Minions harness, AWS devboxes, scoped Cursor-compatible rules, Toolshed MCP and existing CI. The private harness was not executed.
-- [Uber](../companies/uber/index.md): 5 indexed evidence associations. Reported shared agent wrapper, model gateway, managed review/maintenance agents and PRD Evaluator; no complete private release setup inspected. November account adds internal aifx skill distribution and Skill Workshop evaluation; public installation not established.
+- [Uber](../companies/uber/index.md): 6 indexed evidence associations. Reported shared agent wrapper, model gateway, managed review/maintenance agents and PRD Evaluator; no complete private release setup inspected. November account adds internal aifx skill distribution and Skill Workshop evaluation; public installation not established. December Vibe is a separate internal-app platform case.
 - [Zalando](../companies/zalando/index.md): 7 indexed evidence associations. Reported LiteLLM-based access, reference coding-agent configs, shared skills and risk-approval tooling; future sandbox/identity work stays future.

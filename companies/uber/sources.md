@@ -2,9 +2,9 @@
 title: Uber — source findings
 parent: Uber
 nav_order: 2
-last_updated: '2026-11-24'
-research_checked: '2026-10-26'
-research_cutoff: '2026-10-26'
+last_updated: 2026-12-11
+research_checked: '2026-12-11'
+research_cutoff: '2026-12-11'
 evidence_since: '2025-10-01'
 last_read: null
 status: unread
@@ -80,3 +80,12 @@ No private configuration, exact current installed stack, undisclosed permissions
 - **Findings:** Skill ownership and review tiers, spec-based authoring, isolated with/without-skill comparisons, separate outcome/trajectory measures, failure reports and maintenance-PR feedback. Concurrent temporary-file interference is a reported failure.
 - **Supports:** C12; November research, workflow and card 05. Adds context to existing tool discussion without changing older claim dates.
 - **Limits:** Self-report; fixed public model/harness versions and exact ablation trial sample are not established. Proposed A/B testing and per-model compilation remain future work. No reproducible public installation of internal aifx or Skill Workshop established.
+
+<a id="s05"></a>
+
+## S05 · Vibe internal-app platform
+
+- **Author / original:** Jason Varbedian, [Uber Engineering](https://www.uber.com/us/en/blog/ai-vibe-coding/). Published **10 December 2026**; inspected **11 December**. Practice predates publication; exact migration dates are not stated.
+- **Kind / scope:** Reported team use / authored engineering account. Full public body inspected; no private configuration or execution. Supports **C05** and the separate Vibe workflow/card/route.
+- **Findings:** Spec-guided staging/browser verification, storage migration, user-identity passthrough, confirmation-only destructive requests and version recovery; graduated apps release from main. Platform maintenance also uses staging regression checks.
+- **Limits:** Internal employee apps, not customer-facing products or all Uber teams. Survey savings and activity counts are self-reported, not causal comparisons. No public Vibe installation or independently verified security guarantee. External access and expanded persistent workflows are future work.
