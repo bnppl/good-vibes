@@ -2,7 +2,7 @@
 title: "02 · Give the agent what it needs"
 parent: Learning Deck
 nav_order: 2
-last_updated: 2026-12-07
+last_updated: 2026-12-12
 ---
 
 # 02 · Give the agent what it needs
@@ -39,11 +39,11 @@ Four quick ideas · around 30 seconds each · optional deeper reading.
 >
 > A harness connects the model to tools, checks, state, and permissions. Feedback only helps the next decision when it reaches the agent in a form it can act on.
 
-**In the wild:** Swyx’s 6 December essay separates capability, cost, context and capacity limits. This is a diagnostic heuristic. A rate-limited run needs infrastructure evidence before another prompt rewrite.
+**In the wild:** A December preprint finds that changing the harness around the same model changes measured safety behaviour. Orderings vary by task and model; this is experimental evidence, not a safest-harness ranking.
 
 **Takeaway:** Use the trace to choose one change, then test whether it helps.
 
-[Optional practice: session 6](../learning-plan.md#session-6-harness-engineering) · Go deeper: [Diagnose the limit](../context-engineering/harness-engineering.md#december-2026-diagnose-the-limit-before-changing-the-harness) · [Model–harness fit](../context-engineering/harness-engineering.md#december-2026-test-the-presets-keep-the-boundary)
+[Optional practice: session 6](../learning-plan.md#session-6-harness-engineering) · Go deeper: [Diagnose the limit](../context-engineering/harness-engineering.md#december-2026-diagnose-the-limit-before-changing-the-harness) · [Safety-transfer check](../verification/agent-evaluation.md#december-2026-safety-results-do-not-transfer-automatically) · [Model–harness fit](../context-engineering/harness-engineering.md#december-2026-test-the-presets-keep-the-boundary)
 
 ---
 

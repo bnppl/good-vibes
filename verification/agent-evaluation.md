@@ -2,7 +2,7 @@
 title: Agent Evaluation
 parent: Verification
 nav_order: 11
-last_updated: 2026-12-10
+last_updated: 2026-12-12
 last_read: null
 status: unread
 ---
@@ -113,3 +113,9 @@ This is **vendor-reported experimental evidence**, not a general model ranking o
 Cloudflare's [security-audit case](../companies/cloudflare/research.md#december-a-source-check-is-not-a-vote) distinguishes scripted planning/report assembly, model investigation and source-backed checking. Its public default review modes do not run target code. A valid record, a second model's agreement and a reproduced defect are different observations. [Pinned artifact scope](../companies/cloudflare/sources.md#s05).
 
 **Our adaptation:** retain covered and omitted scope, source revision, unresolved prerequisites and actual execution evidence. Test record validation separately from whether a known benign fixture defect is detected. Compare repeated runs; do not report an unexecuted reproduction as confirmed. A baseline can suppress a known finding without resolving it.
+
+## December 2026: Safety Results Do Not Transfer Automatically
+
+The [6 December harness-safety preprint](sources.md#harness-safety-transfer-2026) holds models fixed while changing harnesses across five safety settings. Relative orderings vary by model and task; even prompt/tool effects can reverse. The study does not establish a universally safest harness, and its resource limits and outcome scales differ. This is author-reported experimental evidence, not a production audit.
+
+**Our adaptation:** after a model, system-prompt or tool-interface change, repeat representative benign allowed/denied cases in the intended deployment configuration. Record versions, effective permissions, resource limits, refusals, errors and actual effects separately. Preserve an independent oracle and legitimate-task checks; a refusal is not evidence of an enforced boundary. A small no-difference result does not establish transfer to other tasks or harnesses.

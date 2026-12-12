@@ -11,7 +11,15 @@ sitemap: false
     <description>Significant research findings, corrections and practical additions to the Good Vibes AI engineering knowledge base.</description>
     <language>en-GB</language>
     <atom:link href="https://bnppl.github.io/good-vibes/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 11 Dec 2026 08:20:42 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:55:43 +0000</lastBuildDate>
+    <item>
+      <title>Retest safety when the model or harness changes</title>
+      <link>https://bnppl.github.io/good-vibes/verification/agent-evaluation.html#december-2026-safety-results-do-not-transfer-automatically</link>
+      <guid isPermaLink="false">good-vibes:2026-12-12:harness-safety-transfer</guid>
+      <pubDate>Sat, 12 Dec 2026 08:55:43 +0000</pubDate>
+      <description>Added qualified evidence that measured safety behaviour changes across model-harness-task combinations. The evaluation guide, Card 06 and bootstrap recipe now call for deployment-matched benign allowed/denied checks, without ranking harnesses or treating refusals as enforced boundaries. Source: https://arxiv.org/html/2612.09954v1 .</description>
+      <category>Verification</category>
+    </item>
     <item>
       <title>Uber Vibe separates recovery from release authority</title>
       <link>https://bnppl.github.io/good-vibes/companies/uber/research.html#december-2026-vibe-is-a-separate-internal-app-case</link>

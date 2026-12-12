@@ -2,7 +2,7 @@
 title: "Harness Engineering"
 parent: "Context Engineering"
 nav_order: 10
-last_updated: 2026-12-07
+last_updated: 2026-12-12
 last_read: null
 status: unread
 ---
@@ -105,3 +105,7 @@ The [Freehand v1 preprint](https://arxiv.org/html/2612.02442v1) reports that a s
 In [The Case for AI Systems Engineering](https://latent.space/p/aisys/) (6 December), swyx proposes four diagnostic bounds: **intelligence** (capability), **efficiency** (time or money), **context** (missing information) and **throughput** (capacity across tasks). This is practitioner framing, not a validated exhaustive classifier or evidence that more agents make work reliable. [Source scope](sources.md#ai-systems-bounds-2026).
 
 **Our adaptation:** label the suspected bottleneck from a trace, then change one variable on a fixed task. A missing repository fact suggests a retrieval check; a rate-limited run needs capacity evidence before another prompt rewrite. Record correctness, review effort, elapsed time and cost. Recheck the diagnosis after improvement: the constraint may move. Keep acceptance checks, permission boundaries and independent evidence throughout.
+
+## December 2026: Retest the Deployed Combination
+
+Capability gains and safety behaviour need separate evidence. A [6 December preprint](../verification/sources.md#harness-safety-transfer-2026) reports model-dependent safety changes when harnesses change; it does not test whether Freehand is safe or establish one best harness. Keep the earlier capability experiment's boundary intact. [Local safety-transfer check](../verification/agent-evaluation.md#december-2026-safety-results-do-not-transfer-automatically).

@@ -117,3 +117,7 @@ The existing `context-3` recipe adds conditional checks for selected shared/pers
 ## 11 December: Vibe migration adaptation
 
 `build-uber-vibe-migration` is an internal-system pattern, not an installable platform. The scoped recipe separates staging, restoration, release path and destructive-action confirmation. All 189 earlier items/recipes and 52 skill pins remain intact. [Case](../../companies/uber/sources.md#s05).
+
+## 12 December: retest safety after harness changes
+
+The existing `learn-3` recipe adds benign allowed/denied checks after selected model, prompt or tool-interface changes. This is our adaptation of the [harness-safety preprint](../../verification/sources.md#harness-safety-transfer-2026), not a new claim about attributed profiles or a benchmark installation. All 190 catalogue IDs, 259 source associations, other recipes and skill pins remain unchanged.

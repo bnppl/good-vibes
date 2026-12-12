@@ -2,7 +2,7 @@
 title: "Sources"
 parent: "Verification"
 nav_order: 10
-last_updated: 2026-12-08
+last_updated: 2026-12-12
 last_read: null
 status: unread
 ---
@@ -462,3 +462,15 @@ The [doc-and-modernize skill at 1899b18](https://github.com/github/awesome-copil
 - **Finding:** Feature-specific threat-review context improved aggregate detection; the specification alone did not. The worked Plane case shows a filter dismissing a genuine finding as consistent with the PRD. That selected case illustrates a failure mechanism, not its prevalence.
 - **Limits:** Vendor-authored study, small generated sample, planted business-logic flaws, one configuration set and model-based grading. Small differences may be noise. No result establishes production incident reduction, all-class vulnerability detection, independent replication or safe automatic merging. Monetary extrapolations and a best-model recommendation are not adopted here.
 - **Used in:** [Agent evaluation](agent-evaluation.md#december-2026-a-specification-is-not-a-security-verdict), main Card 12 and the locally adapted review-packet bootstrap recipe.
+
+<a id="harness-safety-transfer-2026"></a>
+
+## December 12, 2026: Safety Results Need a Harness Boundary
+
+[More Than Just a Model: Evaluating the Effect of Agent Harnesses on Safety, v1](https://arxiv.org/html/2612.09954v1) — Achu Menon, Rishi Jha, Ning Yang and David Lindner; submitted **6 December 2026**, inspected **12 December**. Read methods, results, limitations and Appendix A's versions, limits and scoring. Experiment dates are not established. Author-reported preprint evidence; no independent reproduction or installation.
+
+Four models (Gemini 3.1 Pro Preview, GPT 5.6 Sol, Claude Opus 5, GLM 5.2) are compared across OpenCode, OpenHands, Cline, evaluation-specific references and model-matched vendor CLIs where tested. Five settings cover misalignment, misuse, tool poisoning, constraint violations and cyber capability; coverage varies. Harness orderings and prompt/tool effects change with model and task. This is not a safest-harness ranking or an internal company development case.
+
+Appendix A.2 pins OpenCode 1.17.13; OpenHands CLI 1.16.0 / SDK 1.21.0; Cline CLI 3.0.46 / SDK 0.0.65; Gemini CLI 0.49.0; Codex 0.145.0; Claude Code 2.1.220. These are study versions, not installation recommendations. Some outcomes use model judges, others deterministic checks. Valid refusals and budget-exhausted attempts remain in denominators; unusable technical runs are replaced. Limits do not match token budgets. Provider filtering, restricted scenarios and Gemini-selected CyberGym tasks limit generalisation. Different outcome scales must not be combined into one safety score. Multi-agent and compaction mechanisms remain untested.
+
+Supports the [evaluation lesson](agent-evaluation.md#december-2026-safety-results-do-not-transfer-automatically) and its clearly labelled local adaptation. Finding no difference on a small fixture does not prove robustness.

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T08:18:24Z",
+  "updated_at": "2026-12-12T08:53:53Z",
   "entries": [
     {
       "id": "6_BcCthVvb8",
@@ -891,6 +891,29 @@
         {
           "path": "context-engineering/orchestration-layer.md",
           "note": "Description-level guidance on durable state, retries and scheduling; product-specific mechanisms are not universal requirements."
+        }
+      ]
+    },
+    {
+      "id": "JNexz3Tbiu8",
+      "title": "Build the Workshop Before the Software Factory - Armin Ronacher, Earendil",
+      "channel": "AI Engineer",
+      "published_on": "2026-11-22",
+      "kind": "Practitioner conference talk",
+      "summary": "Ronacher discusses attention limits, maintaining projects, agent pushback, durable agents and open formats before scaling a software factory.",
+      "qualification": "Older coverage addition. Verified from indexed official conference publisher description, chapters and upload metadata; direct watch retrieval was blocked. No transcript review or independent execution. Personal session data and advice are not a controlled productivity comparison, an employer-wide policy or a complete current personal stack.",
+      "source_url": "https://www.youtube.com/watch?v=JNexz3Tbiu8",
+      "checked_on": "2026-12-12",
+      "added_at": "2026-12-12T08:53:53Z",
+      "duration": null,
+      "topics": [
+        {
+          "path": "engineers/armin-ronacher/index.md",
+          "note": "Fills the Ronacher video gap with his own conference talk; description-level evidence preserves existing claim dates."
+        },
+        {
+          "path": "verification/comprehension-debt.md",
+          "note": "Practitioner perspective on attention, pushback and maintenance; no causal outcome claim is inferred."
         }
       ]
     }
