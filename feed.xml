@@ -11,7 +11,15 @@ sitemap: false
     <description>Significant research findings, corrections and practical additions to the Good Vibes AI engineering knowledge base.</description>
     <language>en-GB</language>
     <atom:link href="https://bnppl.github.io/good-vibes/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 12 Dec 2026 08:55:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:58:09 +0000</lastBuildDate>
+    <item>
+      <title>Correct Tessl’s current scope and verification claims</title>
+      <link>https://bnppl.github.io/good-vibes/frameworks/tessl.html</link>
+      <guid isPermaLink="false">good-vibes:2026-12-13:tessl-scope-correction</guid>
+      <pubDate>Sun, 13 Dec 2026 08:58:09 +0000</pubDate>
+      <description>Corrected the stale spec-as-source product description using Tessl’s official Framework pause/removal notice and pinned SDD tile. Updated the survey, Card 12 and bootstrap guidance: approval instructions and valid file links do not establish enforced approval or tested behaviour. Sources: https://docs.tessl.io/changelog-cli#0503 and https://github.com/tesslio/spec-driven-development-tile/tree/b8fdff700a5df98386d82d29f1ef3dc783092daf .</description>
+      <category>Correction</category>
+    </item>
     <item>
       <title>Retest safety when the model or harness changes</title>
       <link>https://bnppl.github.io/good-vibes/verification/agent-evaluation.html#december-2026-safety-results-do-not-transfer-automatically</link>

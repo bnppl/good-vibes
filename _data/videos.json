@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T08:53:53Z",
+  "updated_at": "2026-12-13T08:55:33Z",
   "entries": [
     {
       "id": "6_BcCthVvb8",
@@ -914,6 +914,33 @@
         {
           "path": "verification/comprehension-debt.md",
           "note": "Practitioner perspective on attention, pushback and maintenance; no causal outcome claim is inferred."
+        }
+      ]
+    },
+    {
+      "id": "NxypyNu1944",
+      "title": "Why Your Agent Needs Ambient Context, Not Just Skills | Birgitta Boeckeler, Unblocked",
+      "channel": "AI Native Dev",
+      "published_on": "2026-11-23",
+      "kind": "Practitioner conference talk",
+      "summary": "Boeckeler distinguishes reusable authored guidance from task-time organizational context, with ingestion, evaluation, assembly and observation lifecycles.",
+      "qualification": "Older coverage addition. YouTube oEmbed, watch-page description, chapters and upload metadata inspected directly, cross-checked against the speaker’s slides and organiser listing. Talk recorded at AI DevCon New York 2026; the slides page is dated 10 November, upload 23 November, addition 13 December. No transcript review or independent implementation check. Advice and reported experience do not establish a complete personal coding stack, universal conflict-resolution rule or measured effectiveness.",
+      "source_url": "https://www.youtube.com/watch?v=NxypyNu1944",
+      "checked_on": "2026-12-13",
+      "added_at": "2026-12-13T08:55:33Z",
+      "duration": null,
+      "topics": [
+        {
+          "path": "engineers/birgitta-bockeler/index.md",
+          "note": "Fills the Böckeler video gap with her conference talk; metadata-level addition preserves the profile’s original claim dates."
+        },
+        {
+          "path": "context-engineering/knowledge-layer.md",
+          "note": "A practitioner account of task-time context, source conflicts and maintenance; code is evidence of current behaviour, not authority over intent."
+        },
+        {
+          "path": "context-engineering/instruction-layer.md",
+          "note": "Distinguishes authored reusable instructions from ambient facts; not a guarantee that a particular skill or retrieval system works."
         }
       ]
     }

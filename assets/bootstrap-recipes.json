@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed": "2026-12-12",
+  "reviewed": "2026-12-13",
   "items": {
     "define-1": {
       "mode": "process",
@@ -19,7 +19,7 @@
     "define-3": {
       "mode": "process",
       "instructions": [
-        "Record observable acceptance examples, edge cases and non-goals in docs/acceptance.md before implementation. Keep the human-agreed expectations separate from the generated solution. For a living spec, record an owner and a behaviour-change review trigger; this is a local adaptation, not a universal SDD requirement."
+        "Record observable acceptance examples, edge cases and non-goals in docs/acceptance.md before implementation. Keep the human-agreed expectations separate from the generated solution. For a living spec, record an owner and a behaviour-change review trigger; this is a local adaptation, not a universal SDD requirement. Check the active product and artifact revision before adopting a named workflow. Distinguish approval instructions, metadata/path validation and executed behavioural tests. If specs are required, explicitly test the missing-specs case; a successful link check does not prove coverage or intent. This is our adaptation of the inspected Tessl tile, not a public installation recipe or a new attribution to existing profiles. See frameworks/tessl.md#how-it-works."
       ]
     },
     "define-4": {

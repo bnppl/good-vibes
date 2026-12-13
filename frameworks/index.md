@@ -2,22 +2,24 @@
 has_children: true
 title: SDD Frameworks
 nav_order: 4
-last_updated: 2026-06-23
+last_updated: 2026-12-13
 last_read: null
 status: unread
 ---
 
 # Spec-Driven Development Frameworks
 
-A curated guide to the top tools where structured specifications drive code generation -- not general AI coding assistants, but frameworks where the spec is the primary artifact. The SDD space has grown to [30+ frameworks](https://medium.com/@visrow/spec-driven-development-is-eating-software-engineering-a-map-of-30-agentic-coding-frameworks-6ac0b5e2b484) as of early 2026, with [15+ compared in depth](https://medium.com/@wasowski.jarek/comparing-15-spec-driven-development-frameworks-artifacts-and-decision-paths-sdd-c052df529274) by Jaroslaw Wasowski (Apr 2026) on an 8-dimensional matrix. This guide covers the twelve most significant. Notable ecosystem additions since last update: **Superpowers** (166K GitHub stars — most in category), **GSD** (473 HN points, March 2026), **MUSUBI** (EARS format, C4 diagrams, traceability matrix). New convergence: SDD frameworks increasingly integrate harness engineering patterns — spec-as-source is meeting verification loops.
+A survey of tools and approaches that use structured specifications to guide AI-assisted development. Chapters mix historical experiments and current product notes; check their dates and source qualifications before adopting a workflow. The 13 December correction rechecks Tessl; other entries retain their earlier evidence.
 
 ## Rankings
+
+The retained scores below are historical editorial opinions, not validated comparative measurements or current recommendations. Tessl’s scores are withdrawn after checking its changed product scope; other rows have not been re-researched in this correction.
 
 | Framework | Ease of Adoption | Effectiveness | Cost | Open Source |
 |-----------|:---:|:---:|:---:|:---:|
 | [Kiro (AWS)](kiro.md) | 8 | 8 | 7 | No |
 | [GitHub Spec Kit](github-spec-kit.md) | 6 | 7 | 10 | Yes |
-| [Tessl](tessl.md) | 4 | 7 | 5 | No (beta) |
+| [Tessl](tessl.md) | Not rated | Not rated | Not rated | MIT methodology tile; hosted platform separate |
 | [OpenSpec](openspec.md) | 7 | 6 | 10 | Yes |
 | [Augment Intent](augment-intent.md) | 5 | 8 | 3 | No |
 | [MetaGPT / MGX](metagpt.md) | 5 | 7 | 9 | Yes |
@@ -41,14 +43,14 @@ Martin Fowler's team (Thoughtworks) identifies three levels of spec-driven matur
 |-------|-------------|---------------------|
 | **Spec-first** | Spec written upfront, guides AI, then often becomes stale | Kiro, Spec Kit, OpenSpec, MetaGPT, GPT Pilot, Smol Developer, Factory Droids, Traycer |
 | **Spec-anchored** | Spec persists and evolves alongside code as living documentation | Augment Intent, Intent |
-| **Spec-as-source** | Spec IS the source -- humans maintain specs, never edit generated code | Tessl |
+| **Spec-as-source** | Spec IS the source -- humans maintain specs, never edit generated code | Historical Tessl Framework (paused) |
 
 ## Categories
 
 ### Purpose-Built SDD Tools
 - [Kiro (AWS)](kiro.md) -- IDE with three-phase requirements/design/tasks pipeline using EARS notation
 - [GitHub Spec Kit](github-spec-kit.md) -- Agent-agnostic CLI generating 8+ interconnected spec files with a Constitution
-- [Tessl](tessl.md) -- Bidirectional spec-code sync with a 10k+ library Spec Registry
+- [Tessl](tessl.md) -- Current skills/registry platform and published SDD guidance; spec-as-source Framework is historical
 - [OpenSpec](openspec.md) -- Universal standard across 21+ AI tools, brownfield-first
 - [Augment Intent](augment-intent.md) -- Living specs with multi-agent orchestration (Coordinator/Implementor/Verifier)
 - **Intent** -- Standalone desktop workspace featuring bidirectional sync to prevent spec drift.

@@ -121,3 +121,7 @@ The existing `context-3` recipe adds conditional checks for selected shared/pers
 ## 12 December: retest safety after harness changes
 
 The existing `learn-3` recipe adds benign allowed/denied checks after selected model, prompt or tool-interface changes. This is our adaptation of the [harness-safety preprint](../../verification/sources.md#harness-safety-transfer-2026), not a new claim about attributed profiles or a benchmark installation. All 190 catalogue IDs, 259 source associations, other recipes and skill pins remain unchanged.
+
+## 13 December: specification checks need an execution boundary
+
+The existing `define-3` recipe now separates active product scope, approval guidance, structural/path checks and executed behaviour, including a missing-specs case. This is a local adaptation of the [corrected Tessl source findings](../../context-engineering/sources.md#tessl-current-scope-2026), not new profile evidence or a guessed installation. Catalogue IDs, source observations, skill pins and all other recipes are preserved.

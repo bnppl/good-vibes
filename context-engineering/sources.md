@@ -2,7 +2,7 @@
 title: "Sources"
 parent: "Context Engineering"
 nav_order: 11
-last_updated: 2026-12-07
+last_updated: 2026-12-13
 last_read: null
 status: unread
 ---
@@ -702,3 +702,13 @@ Limitations: small task sets, simulated context pressure and oldest-event fallba
 - **Kind:** Practitioner recommendation, not an experiment. Distinguishes capability, task cost, missing context and infrastructure capacity, then applies a repeat-and-reassess constraint process.
 - **Limits:** No controlled coding-task result establishes the framework's effectiveness or completeness. We do not adopt the article's macroeconomic figures, model-capability claims or suggestion that reliability reduces to spending more. Our fixed-task diagnosis exercise is a separate local adaptation.
 - **Used in:** [Harness engineering](harness-engineering.md#december-2026-diagnose-the-limit-before-changing-the-harness), main Card 06 and the outcome-measurement bootstrap recipe. This does not update any engineer/company adoption claim.
+
+<a id="tessl-current-scope-2026"></a>
+
+## December 13, 2026: Correct the Tessl Product Boundary
+
+- **Official history:** [CLI changelog, 0.50.3](https://docs.tessl.io/changelog-cli#0503), dated **14 November 2025**, entry updated **27 November 2025**; inspected **13 December 2026**. It explicitly pauses the Framework and removes its functionality from the rewritten CLI. This corrects the survey's current-product framing and unsupported January percentage claim.
+- **Current scope:** [Tessl product page](https://tessl.io/) and [web changelog](https://docs.tessl.io/changelog-web), inspected **13 December**. Vendor documentation of skills, registry, loops/factory and PR workflows, not observed customer compliance or an independent effectiveness result. A live page's inspection date is not its original publication date.
+- **Artifact:** [SDD methodology tile](https://github.com/tesslio/spec-driven-development-tile/tree/b8fdff700a5df98386d82d29f1ef3dc783092daf), revision `b8fdff700a5df98386d82d29f1ef3dc783092daf`, commit **30 March 2026**, manifest v2.0.1, inspected **13 December**. Read README, manifest, `spec-before-code` rule, both validation scripts and MIT licence. Rule exceptions include trivial changes and emergency work. No installation, script execution, eval or hosted workflow ran.
+- **Finding:** The rule requests approval; scripts check structure and paths, not runtime behaviour. Both return success for a missing specs directory. A path-valid test reference does not establish that a test ran, passed or expresses independently agreed intent. No causal reliability gain, complete coverage or hard approval enforcement is inferred.
+- **Used in:** [Corrected Tessl chapter](../frameworks/tessl.md), framework index, main Card 12 and the `define-3` local spec-lifecycle recipe. Historical Böckeler comparison observations remain dated to their original study; no engineer/company practice claim changes.
