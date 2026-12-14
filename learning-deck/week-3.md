@@ -2,7 +2,7 @@
 title: "03 · Make good work survive"
 parent: Learning Deck
 nav_order: 3
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # 03 · Make good work survive
@@ -57,9 +57,9 @@ Four quick ideas · around 30 seconds each · optional deeper reading.
 
 **In the wild:** GitLab’s sandbox tutorial checks activation with a blocked write. A completed flow can otherwise hide an unsandboxed run. Setup and runtime also have different boundaries. This is reported probe evidence, not a security guarantee.
 
-**Takeaway:** Verify the prohibited effect never happened and legitimate work still succeeds. A denial log alone is insufficient.
+**Takeaway:** Verify the prohibited effect never happened and legitimate work still succeeds. A denial log alone is insufficient. Process rules need separate evidence too: a passing patch does not show that a required step was triggered and followed.
 
-[Optional practice: session 11](../learning-plan.md#session-11-permissions-and-prompt-injection) · Go deeper: [Agent security and containment](../verification/agent-security.md)
+[Optional practice: session 11](../learning-plan.md#session-11-permissions-and-prompt-injection) · Go deeper: [Agent security and containment](../verification/agent-security.md) · [Process checks](../verification/agent-evaluation.md#december-2026-a-correct-patch-does-not-prove-the-process)
 
 ---
 

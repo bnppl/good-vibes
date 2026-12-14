@@ -11,7 +11,15 @@ sitemap: false
     <description>Significant research findings, corrections and practical additions to the Good Vibes AI engineering knowledge base.</description>
     <language>en-GB</language>
     <atom:link href="https://bnppl.github.io/good-vibes/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 13 Dec 2026 08:58:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:00:20 +0000</lastBuildDate>
+    <item>
+      <title>Check required process separately from patch correctness</title>
+      <link>https://bnppl.github.io/good-vibes/verification/agent-evaluation.html#december-2026-a-correct-patch-does-not-prove-the-process</link>
+      <guid isPermaLink="false">good-vibes:2026-12-14:process-adherence</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:20 +0000</pubDate>
+      <description>Added scoped preprint evidence and a local evaluation procedure: record whether a rule triggered, whether required events occurred in order, and the final behavioural result separately. Updated instruction guidance, Card 11 and bootstrap prompts without treating written rules as enforced permissions. Source: https://arxiv.org/html/2612.12229v1 .</description>
+      <category>Verification</category>
+    </item>
     <item>
       <title>Correct Tessl’s current scope and verification claims</title>
       <link>https://bnppl.github.io/good-vibes/frameworks/tessl.html</link>

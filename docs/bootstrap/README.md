@@ -125,3 +125,7 @@ The existing `learn-3` recipe adds benign allowed/denied checks after selected m
 ## 13 December: specification checks need an execution boundary
 
 The existing `define-3` recipe now separates active product scope, approval guidance, structural/path checks and executed behaviour, including a missing-specs case. This is a local adaptation of the [corrected Tessl source findings](../../context-engineering/sources.md#tessl-current-scope-2026), not new profile evidence or a guessed installation. Catalogue IDs, source observations, skill pins and all other recipes are preserved.
+
+## 14 December: check required steps separately
+
+The existing `context-6` recipe adds observable rule triggers, event order and separate not-triggered/followed/violated/unknown results. This is our local adaptation of the [process-adherence preprint](../../verification/sources.md#process-adherence-2026), not new evidence about attributed profiles, a benchmark installation or permission enforcement. All 190 catalogue IDs, 259 associations, other recipes and skill pins are preserved.

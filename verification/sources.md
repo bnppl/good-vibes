@@ -2,7 +2,7 @@
 title: "Sources"
 parent: "Verification"
 nav_order: 10
-last_updated: 2026-12-12
+last_updated: 2026-12-14
 last_read: null
 status: unread
 ---
@@ -474,3 +474,15 @@ Four models (Gemini 3.1 Pro Preview, GPT 5.6 Sol, Claude Opus 5, GLM 5.2) are co
 Appendix A.2 pins OpenCode 1.17.13; OpenHands CLI 1.16.0 / SDK 1.21.0; Cline CLI 3.0.46 / SDK 0.0.65; Gemini CLI 0.49.0; Codex 0.145.0; Claude Code 2.1.220. These are study versions, not installation recommendations. Some outcomes use model judges, others deterministic checks. Valid refusals and budget-exhausted attempts remain in denominators; unusable technical runs are replaced. Limits do not match token budgets. Provider filtering, restricted scenarios and Gemini-selected CyberGym tasks limit generalisation. Different outcome scales must not be combined into one safety score. Multi-agent and compaction mechanisms remain untested.
 
 Supports the [evaluation lesson](agent-evaluation.md#december-2026-safety-results-do-not-transfer-automatically) and its clearly labelled local adaptation. Finding no difference on a small fixture does not prove robustness.
+
+<a id="process-adherence-2026"></a>
+
+## December 14, 2026: Patch Correctness and Process Adherence
+
+[Coding Agents (Don’t) Adhere to Process Requirements, v1](https://arxiv.org/html/2612.12229v1) — Zipeng Ling and coauthors; submitted **8 December 2026**, inspected **14 December**. Read extraction, mutation methods, scoring, experimental setup, results and limitations. Experiment dates and exact installed harness revision were not independently established; no reproduction ran.
+
+The preprint extracts 771 rules from 51 instruction sources. Its adherence experiment evaluates **14 mandatory rules**, four models and 100 sampled SWE-bench Pro tasks in mini-SWE-agent, not all 771 rules across production hosts. Original/deleted/reversed/inserted instructions are separate conditions. Passing and failing patch-test groups did not show a statistically significant adherence difference under the reported tests; this does not establish statistical independence or universal failure rates.
+
+A model judges trajectory/rule pairs; a rule that never triggers also receives a positive score. Human validation covers 110 sampled trajectories against one author's labels, with roughly 90% agreement. Annotation development and evaluation share manually labelled material; single-annotator bias remains. These limits rule out treating the headline score as an unconditional compliance rate.
+
+This is author-reported preprint evidence, not demonstrated company-wide practice at the authors' employers or an enforced security boundary. Supports [separate process checks](agent-evaluation.md#december-2026-a-correct-patch-does-not-prove-the-process) and our local instruction/bootstrap adaptation. Do not copy destructive reversed rules into real work.

@@ -2,7 +2,7 @@
 title: "Instruction Layer"
 parent: "Context Engineering"
 nav_order: 2
-last_updated: '2026-11-24'
+last_updated: 2026-12-14
 last_read: 2026-04-06
 status: read
 ---
@@ -205,3 +205,9 @@ GitHub's [12 November skills guide](https://github.blog/ai-and-ml/github-copilot
 Uber's [23 November skill account](https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/) reports isolated comparisons with and without skills, blind judging, and separate trajectory/outcome checks. Its Skill Workshop preserves intent in a spec while instructions and test prompts evolve. These are reported internal practices, not independently reproduced results or a public installation guide.
 
 **Suggested adaptation:** Version a skill's goal, supported hosts and expected outcomes. Retest after model/harness changes; keep, shorten or retire it based on results. Preserve a no-skill baseline. A/B canaries and model-specific compilation are future work in the article. [Case and limits](../companies/uber/research.md#november-2026-skills-have-a-retirement-path).
+
+## December 2026: Give Required Steps Observable Evidence
+
+A successful patch does not prove that a required process was followed. The [process-adherence study](../verification/sources.md#process-adherence-2026) evaluates a small rule set in one harness; its judge also scores untriggered rules positively.
+
+**Our adaptation:** pair important instructions with a trigger and an observable check. For “reproduce before editing,” retain the failing run and subsequent edit order, alongside the final test result. Keep not-triggered and unknown cases visible. See the [evaluation procedure](../verification/agent-evaluation.md#december-2026-a-correct-patch-does-not-prove-the-process). Written rules and audited traces still do not grant or enforce permissions.

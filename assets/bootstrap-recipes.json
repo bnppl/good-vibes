@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed": "2026-12-13",
+  "reviewed": "2026-12-14",
   "items": {
     "define-1": {
       "mode": "process",
@@ -188,7 +188,7 @@
     "context-6": {
       "mode": "process",
       "instructions": [
-        "Create repository-owned agent instructions describing architecture, actual setup/test commands, file boundaries, review authority and known limitations. Add host-specific instruction files only for the selected agent hosts, linked to a canonical source. Give agents a place to report missing or incorrect guidance separately from active instructions; review source, scope and the proposed correction before promotion."
+        "Create repository-owned agent instructions describing architecture, actual setup/test commands, file boundaries, review authority and known limitations. Add host-specific instruction files only for the selected agent hosts, linked to a canonical source. Give agents a place to report missing or incorrect guidance separately from active instructions; review source, scope and the proposed correction before promotion. For consequential process rules, define the trigger, required event order and observable evidence; record not-triggered, followed, violated and unknown separately from final behavioural checks. Try a benign reproduce-before-edit fixture in a disposable state, with independently agreed acceptance checks protected. This is our adaptation of the 8 December process-adherence preprint (verification/sources.md#process-adherence-2026), not new evidence about attributed profiles or an enforced permission boundary."
       ]
     },
     "context-7": {

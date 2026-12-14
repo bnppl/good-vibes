@@ -2,7 +2,7 @@
 title: Agent Evaluation
 parent: Verification
 nav_order: 11
-last_updated: 2026-12-12
+last_updated: 2026-12-14
 last_read: null
 status: unread
 ---
@@ -119,3 +119,9 @@ Cloudflare's [security-audit case](../companies/cloudflare/research.md#december-
 The [6 December harness-safety preprint](sources.md#harness-safety-transfer-2026) holds models fixed while changing harnesses across five safety settings. Relative orderings vary by model and task; even prompt/tool effects can reverse. The study does not establish a universally safest harness, and its resource limits and outcome scales differ. This is author-reported experimental evidence, not a production audit.
 
 **Our adaptation:** after a model, system-prompt or tool-interface change, repeat representative benign allowed/denied cases in the intended deployment configuration. Record versions, effective permissions, resource limits, refusals, errors and actual effects separately. Preserve an independent oracle and legitimate-task checks; a refusal is not evidence of an enforced boundary. A small no-difference result does not establish transfer to other tasks or harnesses.
+
+## December 2026: A Correct Patch Does Not Prove the Process
+
+The [8 December process-adherence preprint](sources.md#process-adherence-2026) studies required steps separately from final patch tests. Its experiment covers fourteen mandatory rules in one harness. Test-passing and test-failing groups did not show a significant adherence difference; this is limited experimental evidence, not proof that correctness and process are independent.
+
+**Our adaptation:** choose one consequential local rule, such as reproducing a defect before editing. Record its trigger, required event order and observable evidence separately from the final behavioural result. Mark **not triggered**, **followed**, **violated** or **unknown** explicitly; a rule that never applied is not demonstrated obedience. Use deterministic checks where the event is observable and human review for ambiguous cases. Keep independently agreed acceptance checks protected. Run benign fixtures in disposable states, then repeat after instruction or harness changes. A trace-based process check does not itself enforce permissions.

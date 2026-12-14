@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T08:55:33Z",
+  "updated_at": "2026-12-14T09:00:20Z",
   "entries": [
     {
       "id": "6_BcCthVvb8",
@@ -941,6 +941,29 @@
         {
           "path": "context-engineering/instruction-layer.md",
           "note": "Distinguishes authored reusable instructions from ambient facts; not a guarantee that a particular skill or retrieval system works."
+        }
+      ]
+    },
+    {
+      "id": "T4El6dQBnks",
+      "title": "Building autonomous coding agents at Stripe",
+      "channel": "Stripe Developers",
+      "published_on": "2026-12-08",
+      "kind": "Practitioner talk and demo",
+      "summary": "Mark Doyle presents Orbit planning, per-minion devboxes and a deterministic validation/diagnosis loop before pull-request handoff.",
+      "qualification": "Later official recording, distinct from the May talk. Title, publisher, date, description and chapters verified from indexed YouTube publisher text; direct retrieval was blocked or lacked metadata. No transcript review or independent execution. Activity claims do not establish causal productivity or production-release authority.",
+      "source_url": "https://www.youtube.com/watch?v=T4El6dQBnks",
+      "checked_on": "2026-12-14",
+      "added_at": "2026-12-14T09:00:20Z",
+      "duration": null,
+      "topics": [
+        {
+          "path": "companies/stripe/index.md",
+          "note": "A later official Orbit demo complements the earlier Minions talk; reported internal workflow, not an independent outcome study."
+        },
+        {
+          "path": "context-engineering/harness-engineering.md",
+          "note": "Connects isolated devboxes and deterministic validation, diagnosis and retry steps with the harness loop."
         }
       ]
     }
