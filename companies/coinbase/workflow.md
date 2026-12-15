@@ -2,9 +2,9 @@
 title: Coinbase — observed workflow and optional practice
 parent: Coinbase
 nav_order: 2
-last_updated: '2026-10-26'
-research_checked: '2026-10-26'
-research_cutoff: '2026-10-26'
+last_updated: '2026-12-15'
+research_checked: '2026-12-15'
+research_cutoff: '2026-12-15'
 evidence_since: '2025-10-01'
 last_read: null
 status: unread
@@ -49,3 +49,17 @@ The result should be a small review packet: original intent, permitted files/act
 ## Reflection
 
 Which part required the most human judgment: specifying intent, preparing the environment, evaluating the result, or integrating it? Which checks caught a real error? Which controls existed only in prose? These questions help compare the named case with local conditions without pretending the company’s private tooling has been reproduced.
+
+## December Pain2PR: observed sequence
+
+This is a separate case, not extra stages appended to June's Figma workflow. [S04](sources.md#s04)
+
+| Stage | Reported boundary |
+|---|---|
+| Qualify and group | Match surface and failure mode; retain uncertainty, not just volume. |
+| Investigate and brief | Prepare redacted evidence and hypotheses; inconclusive stays inconclusive. |
+| Propose and revise | Intake-dependent start gate; same PR receives actionable feedback and checks. Human direction wins conflicts. |
+| Accept and roll out | Owning team decides; merge alone is not customer delivery. |
+| Learn across PRs | Source-linked lessons from merged and closed work, retrieved only when relevant. |
+
+This is reported internal operation, not a reproduced installation. Future visual-validation expansion is not a present universal gate.

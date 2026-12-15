@@ -1,4 +1,4 @@
-checked: '2026-12-11'
+checked: '2026-12-15'
 window: Publications from 1 October 2025; cases retain their own dates.
 cases:
 - id: stripe
@@ -111,7 +111,7 @@ cases:
   - name: Reference implementation
     relationship: Team-provided example
   boundary: The scaffold contains its own checks and draft PR. Parallel workers are a fan-out, not a serial worker chain.
-    Later partner-team refinement is outside this route.
+    Later partner-team refinement is outside this route. The separate December Pain2PR case is cached but does not add stops to this June route.
   loop: ''
 - id: github
   name: GitHub

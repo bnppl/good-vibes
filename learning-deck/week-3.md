@@ -2,7 +2,7 @@
 title: "03 · Make good work survive"
 parent: Learning Deck
 nav_order: 3
-last_updated: 2026-12-14
+last_updated: '2026-12-15'
 ---
 
 # 03 · Make good work survive
@@ -23,11 +23,11 @@ Four quick ideas · around 30 seconds each · optional deeper reading.
 >
 > Agents working in fresh sessions may not know which old behaviours matter. Executable examples preserve those agreements across changes, even when the conversation has disappeared.
 
-**In the wild:** A new hint button works beautifully. It also resets the retry limit.
+**In the wild:** Coinbase’s December Pain2PR account retains lessons from merged and closed PRs for later work. Those retrieved lessons complement executable regression checks; they do not replace them.
 
 **Takeaway:** Protect existing behaviour alongside the new feature.
 
-[Optional practice: session 9](../learning-plan.md#session-9-behaviour-across-sessions) · Go deeper: [Cross-session regression](../verification/cross-session-regression.md) · [BDD for agents](../verification/bdd-for-agents.md)
+[Optional practice: session 9](../learning-plan.md#session-9-behaviour-across-sessions) · Go deeper: [Cross-session regression](../verification/cross-session-regression.md) · [BDD for agents](../verification/bdd-for-agents.md) · [Dated memory case](../context-engineering/memory-layer.md#december-2026-learn-from-closed-work-too)
 
 ---
 

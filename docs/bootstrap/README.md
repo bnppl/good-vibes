@@ -129,3 +129,7 @@ The existing `define-3` recipe now separates active product scope, approval guid
 ## 14 December: check required steps separately
 
 The existing `context-6` recipe adds observable rule triggers, event order and separate not-triggered/followed/violated/unknown results. This is our local adaptation of the [process-adherence preprint](../../verification/sources.md#process-adherence-2026), not new evidence about attributed profiles, a benchmark installation or permission enforcement. All 190 catalogue IDs, 259 associations, other recipes and skill pins are preserved.
+
+## 15 December: source-linked lessons from closed work
+
+The existing `context-8` recipe adds relevance and authority checks for lessons from closed/rejected work. This is our adaptation of [Pain2PR](../../companies/coinbase/sources.md#s04), not a Coinbase installation or new attribution to other profiles. All IDs, skill pins and other recipes remain intact.

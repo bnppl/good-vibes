@@ -2,7 +2,7 @@
 title: Companies
 nav_order: 7
 has_children: true
-last_updated: 2026-12-11
+last_updated: '2026-12-15'
 last_read: null
 status: unread
 ---
@@ -52,7 +52,7 @@ These are suggested reading routes, not exclusive categories or an engineering-q
 | [GitHub](github/index.md) | [Research](github/research.md) · [Workflow](github/workflow.md) · [Sources](github/sources.md) | [Slideshow]({{ '/companies/github/learn/' | relative_url }}) · [Notes](github/slides.md) | 0 / 12 fields |
 | [Microsoft](microsoft/index.md) | [Research](microsoft/research.md) · [Workflow](microsoft/workflow.md) · [Sources](microsoft/sources.md) | [Slideshow]({{ '/companies/microsoft/learn/' | relative_url }}) · [Notes](microsoft/slides.md) | 4 / 12 fields |
 | [Block](block/index.md) | [Research](block/research.md) · [Workflow](block/workflow.md) · [Sources](block/sources.md) | [Slideshow]({{ '/companies/block/learn/' | relative_url }}) · [Notes](block/slides.md) | 0 / 12 fields |
-| [Coinbase](coinbase/index.md) | [Research](coinbase/research.md) · [Workflow](coinbase/workflow.md) · [Sources](coinbase/sources.md) | [Slideshow]({{ '/companies/coinbase/learn/' | relative_url }}) · [Notes](coinbase/slides.md) | 1 / 12 fields |
+| [Coinbase](coinbase/index.md) | [Research](coinbase/research.md) · [Workflow](coinbase/workflow.md) · [Sources](coinbase/sources.md) | [Slideshow]({{ '/companies/coinbase/learn/' | relative_url }}) · [Notes](coinbase/slides.md) | 0 / 12 fields |
 | [Duolingo](duolingo/index.md) | [Research](duolingo/research.md) · [Workflow](duolingo/workflow.md) · [Sources](duolingo/sources.md) | [Slideshow]({{ '/companies/duolingo/learn/' | relative_url }}) · [Notes](duolingo/slides.md) | 0 / 12 fields |
 | [37signals](37signals/index.md) | [Research](37signals/research.md) · [Workflow](37signals/workflow.md) · [Sources](37signals/sources.md) | [Slideshow]({{ '/companies/37signals/learn/' | relative_url }}) · [Notes](37signals/slides.md) | 2 / 12 fields |
 | [PostHog](posthog/index.md) | [Research](posthog/research.md) · [Workflow](posthog/workflow.md) · [Sources](posthog/sources.md) | [Slideshow]({{ '/companies/posthog/learn/' | relative_url }}) · [Notes](posthog/slides.md) | 1 / 12 fields |

@@ -2,9 +2,9 @@
 title: Coinbase — source findings
 parent: Coinbase
 nav_order: 3
-last_updated: '2026-10-26'
-research_checked: '2026-10-26'
-research_cutoff: '2026-10-26'
+last_updated: '2026-12-15'
+research_checked: '2026-12-15'
+research_cutoff: '2026-12-15'
 evidence_since: '2025-10-01'
 last_read: null
 status: unread
@@ -15,7 +15,7 @@ cache_schema: 1
 
 [Profile](index.md) · [Research](research.md)
 
-All records inspected **26 October 2026**. Original authored pages were used for active claims. Repository overviews are background and remain unpinned; they cannot establish a recent internal deployment. No full third-party article, transcript or private configuration is archived.
+S01–S03 were inspected **26 October 2026**; S04 was inspected **15 December**. Original authored pages were used for active claims. Repository overviews are background and remain unpinned; they cannot establish a recent internal deployment. No full third-party article, transcript or private configuration is archived.
 
 <a id="s01"></a>
 
@@ -77,3 +77,13 @@ All records inspected **26 October 2026**. Original authored pages were used for
 ## Search and exclusion boundary
 
 The current pass searched original company engineering sources beyond the shortlist seed. AI customer-facing features, general model-development techniques, marketing adoption figures and old engineering principles were not treated as proof of an internal software-development workflow. Source coverage is bounded, not an exhaustive absence claim. Exact task dates remain unknown where authors do not state them.
+
+<a id="s04"></a>
+
+## S04 · Pain2PR: from customer pain to a pull request
+
+- **Author / original:** Jonathan Devlin, [Coinbase engineering](https://www.coinbase.com/blog/from-customer-pain-to-a-pull-request).
+- **Published:** 8 December 2026. **Practice:** three-month account through November; exact execution dates unknown. **Inspected:** 15 December 2026, full article including intake, review, learning, measurement and future work.
+- **Kind:** Stated · Reported team use. No private configuration or runtime was inspected or executed.
+- **Findings:** CEEcil qualifies and groups reports by failure mode, retains uncertain hypotheses and prepares redacted briefs. Coding agents revise the same PR from checks and feedback; human product/engineering decisions take precedence over conflicting automated review. Merged and closed PRs yield source-linked, scoped lessons retrieved for later work. Owning teams decide merge and rollout. Supports C11 and the separate workflow chapter; earlier claims retain their original sources/dates.
+- **Limits:** Self-reported case. Funnel counts are events, not matched issues; repeated events prevent reading ratios as conversion probabilities. Unique merged fixes and activity ratios do not establish causal productivity, security or customer impact. Wider screenshot/recording validation and PM product manifestos are next steps. Redaction and untrusted-input handling are reported safeguards, not independently verified enforcement.

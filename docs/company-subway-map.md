@@ -54,3 +54,7 @@ Cloudflare's April route and all station identities remain unchanged. Its inspec
 ## 11 December addition — Uber Vibe
 
 The dated internal-app case now provides spec/context → build → staging/browser verification → publish. It replaces Uber's earlier overview-only exclusion: current data has 17 cases and three exclusions. The historical snapshot above remains dated. Separate destructive-action confirmation and graduated release controls stay in the inspector; neither becomes an invented human publish stop. Renderer code is unchanged. Structural and built-data checks cover this addition; no repeat viewport audit is claimed.
+
+## 15 December scope clarification
+
+Coinbase’s June route retains its original sequence and source. Its inspector now notes the separate December Pain2PR cache without splicing in later PR-learning stages. All station/route identities and renderer code remain unchanged. This is a targeted boundary clarification, not fresh review of the other cases.

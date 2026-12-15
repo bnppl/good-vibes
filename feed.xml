@@ -11,7 +11,15 @@ sitemap: false
     <description>Significant research findings, corrections and practical additions to the Good Vibes AI engineering knowledge base.</description>
     <language>en-GB</language>
     <atom:link href="https://bnppl.github.io/good-vibes/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 14 Dec 2026 09:00:20 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:07:48 +0000</lastBuildDate>
+    <item>
+      <title>Coinbase Pain2PR: evidence-led fixes and lessons from closed work</title>
+      <link>https://bnppl.github.io/good-vibes/companies/coinbase/research.html#december-pain2pr-is-a-separate-feedback-loop</link>
+      <guid isPermaLink="false">good-vibes:2026-12-15:coinbase-pain2pr</guid>
+      <pubDate>Tue, 15 Dec 2026 08:07:48 +0000</pubDate>
+      <description>Added Coinbase’s December maintenance case, including redacted briefs, human review precedence and source-linked learning from merged and closed PRs. Updated the profile safeguard gap, memory guidance, Card 09 and bootstrap adaptation. Activity ratios remain distinct from customer outcomes. Source: https://www.coinbase.com/blog/from-customer-pain-to-a-pull-request .</description>
+      <category>Company practice</category>
+    </item>
     <item>
       <title>Check required process separately from patch correctness</title>
       <link>https://bnppl.github.io/good-vibes/verification/agent-evaluation.html#december-2026-a-correct-patch-does-not-prove-the-process</link>

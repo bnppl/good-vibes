@@ -1,14 +1,14 @@
 ---
 title: Pipeline evidence catalogue
 nav_exclude: true
-last_updated: 2026-12-11
+last_updated: 2026-12-15
 ---
 
 # Pipeline evidence catalogue
 
 [Open the interactive atlas](index.html)
 
-Reviewed all 20 engineer and 20 company caches. This is a stage index, not a claim that any person or team follows the combined pipeline. Source inspection dates vary by attribution, including targeted additions on 18–19, 24 and 30 November, and 5–6 and 10–11 December 2026; this catalogue does not revalidate current installations. Prioritises publications from 1 October 2025. Undated public artifacts remain explicitly labelled. AI-product evaluation and our hypothetical practice exercises are excluded. A retrospective publication may describe older work.
+Reviewed all 20 engineer and 20 company caches. This is a stage index, not a claim that any person or team follows the combined pipeline. Source inspection dates vary by attribution, including targeted additions on 18–19, 24 and 30 November, and 5–6 and 10–11 and 15 December 2026; this catalogue does not revalidate current installations. Prioritises publications from 1 October 2025. Undated public artifacts remain explicitly labelled. AI-product evaluation and our hypothetical practice exercises are excluded. A retrospective publication may describe older work.
 
 Tool names are attributed only within the named case. “Published artifact” means published by or associated with the subject, not proof of use. Declared policy and advice are not treated as observed practice. Internal harnesses are not necessarily available to install.
 
@@ -1285,7 +1285,7 @@ All 40 profiles were reviewed. Missing observations indicate a gap in this curat
 - [Block](../companies/block/index.md): 8 indexed evidence associations. Dated accounts include goose, a TypeScript diagnostics/migration runtime, targeted Jest execution, CI repair agents and a versioned skills marketplace. Runtime evolution must not be flattened into a single October stack.
 - [CircleCI](../companies/circleci/index.md): 1 indexed evidence associations. Reported Chunk factory, CLI, worktrees, microVM sidecars and role-specific Claude agents; public factory access is waitlisted, not installed here.
 - [Cloudflare](../companies/cloudflare/index.md): 7 indexed evidence associations. OpenCode-based review orchestration, GitLab CI, Cloudflare Access/AI Gateway, Backstage and AGENTS.md context, governed Engineering Codex. The Codex is internal standards, not OpenAI Codex. Separately dated December security-audit harness; public artifact and private fleet remain distinct.
-- [Coinbase](../companies/coinbase/index.md): 7 indexed evidence associations. June internal tooling: screenshot inputs, reference implementations, versioned rules/templates and local checks. May Mux: worktree/branch/terminal isolation within a broader portfolio including Cursor, Copilot, OpenCode and Claude Code.
+- [Coinbase](../companies/coinbase/index.md): 7 indexed evidence associations. June internal tooling: screenshot inputs, reference implementations, versioned rules/templates and local checks. May Mux: worktree/branch/terminal isolation within a broader portfolio including Cursor, Copilot, OpenCode and Claude Code. December Pain2PR uses CEEcil and a coding agent; private setup unverified.
 - [Datadog](../companies/datadog/index.md): 8 indexed evidence associations. Named cases use Claude Code/Cursor/Codex and verification tools. Pinned redis-rust is research, not a production replacement.
 - [Duolingo](../companies/duolingo/index.md): 7 indexed evidence associations. Published accounts: Temporal, shared Codex/Claude wrappers, S3 state and CI; not a private installed inventory.
 - [GitHub](../companies/github/index.md): 8 indexed evidence associations. March Copilot CLI/VS Code account; September runtime-port retrospective. Current private company-wide stack unknown.

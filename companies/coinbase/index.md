@@ -6,11 +6,11 @@ company_profile: true
 company_id: coinbase
 industry: Crypto / financial infrastructure
 organisation_context: Large public company
-research_checked: '2026-10-26'
+research_checked: '2026-12-15'
 evidence_since: '2025-10-01'
-published: '2026-06-03'
+published: '2026-12-08'
 evidence_kind: Reported team use
-last_updated: '2026-10-26'
+last_updated: '2026-12-15'
 last_read: null
 status: unread
 canonical_name: Coinbase
@@ -19,19 +19,19 @@ cache_schema: 1
 aliases: []
 practice_focus: coding-workflows
 focus_note: Internal tooling Figma-to-Code case and the May 2026 Mux adoption account; not all Coinbase engineering
-  or trading software.
-research_cutoff: '2026-10-26'
-tagline: Prepare references, split the output, and preserve human judgment.
+  or trading software. December Pain2PR is a separate maintenance case.
+research_cutoff: '2026-12-15'
+tagline: Prepare evidence, review focused changes, and retain accountable decisions.
 summary: Coinbase’s authored Figma-to-Code account supplies a concrete plan/scaffold/worker workflow with local
   validation and human corrections. Its separate Mux account explains isolated parallel sessions while explicitly
-  acknowledging selection bias in output metrics.
+  acknowledging selection bias in output metrics. December Pain2PR adds evidence-led triage and reviewed PR learning.
 strengths:
 - Reference-driven generation
 - Reviewable work slices
 - Explicit metric caveats
 tools_summary: 'June internal tooling: screenshot inputs, reference implementations, versioned rules/templates and
   local checks. May Mux: worktree/branch/terminal isolation within a broader portfolio including Cursor, Copilot,
-  OpenCode and Claude Code.'
+  OpenCode and Claude Code. December Pain2PR uses CEEcil and a coding agent; private setup unverified.'
 slides_url: /companies/coinbase/learn/
 dimensions:
 - id: D01
@@ -186,20 +186,21 @@ dimensions:
   source_format: Authored engineering case study
 - id: D11
   title: Boundaries and safeguards
-  position: A recent AI-assisted development policy for this dimension is not established in the reviewed accounts.
-  evidence: Not established
+  position: Pain2PR redacts coding briefs and treats customer text as untrusted; owning teams retain merge and rollout
+    decisions.
+  evidence: Stated
   claim: C11
   detail: research.md#c11
-  source: ''
-  checked: '2026-10-26'
-  qualification: The bounded gap is not evidence of opposition, absence of practice or poor engineering. General
-    principles cannot fill it.
-  evidence_kind: Not established
-  published: Not established
-  practice_date: Not established
-  source_id: ''
-  ai_specific: false
-  source_format: Not established
+  source: https://www.coinbase.com/blog/from-customer-pain-to-a-pull-request
+  checked: '2026-12-15'
+  qualification: December case report, not an audited technical enforcement boundary or a company-wide policy. Exact
+    runtime and permission configuration remain unverified.
+  evidence_kind: Reported team use
+  published: '2026-12-08'
+  practice_date: Three-month account through November 2026; exact execution dates unknown
+  source_id: S04
+  ai_specific: true
+  source_format: Authored engineering account
 - id: D12
   title: Evaluation and tradeoffs
   position: Interpret adoption/output comparisons with explicit self-selection caveats.
@@ -224,9 +225,11 @@ comparison_group: crypto
 
 Coinbase’s authored Figma-to-Code account supplies a concrete plan/scaffold/worker workflow with local validation and human corrections. Its separate Mux account explains isolated parallel sessions while explicitly acknowledging selection bias in output metrics.
 
-**Evidence scope:** Internal tooling Figma-to-Code case and the May 2026 Mux adoption account; not all Coinbase engineering or trading software.
+**Evidence scope:** June Figma-to-Code, May Mux and December Pain2PR are separate cases; not a single mandatory company-wide workflow.
 
-Publication window: **1 October 2025–26 October 2026**. Publication, practice and inspection dates are distinct. Only actual AI-assisted development evidence fills the active fields; older OSS background and unverified private setup do not.
+Publication window: **1 October 2025–15 December 2026**. Publication, practice and inspection dates are distinct. Only actual AI-assisted development evidence fills the active fields; older OSS background and unverified private setup do not.
+
+The separate [December Pain2PR case](research.md#december-pain2pr-is-a-separate-feedback-loop) adds evidence-led triage, human review precedence and source-linked learning from closed work.
 
 ## What makes this a useful engineering study
 
@@ -358,11 +361,13 @@ Source format: Authored engineering case study. Published / revision: **2026-06-
 
 ### C11 · D11 · Boundaries and safeguards
 
-**Not established · Not established.** A recent AI-assisted development policy for this dimension is not established in the reviewed accounts.
+**Stated · Reported team use.** Pain2PR redacts coding briefs and treats customer text as untrusted; owning teams retain merge and rollout decisions.
 
-The bounded gap is not evidence of opposition, absence of practice or poor engineering. General principles cannot fill it.
+December case report, not an audited technical enforcement boundary or a company-wide policy. Exact runtime and permission configuration remain unverified.
 
-Source format: Not established. Published / revision: **Not established**. Practice: Not established. Checked: 2026-10-26.
+Source format: Authored engineering account. Published / revision: **2026-12-08**. Practice: Three-month account through November 2026; exact execution dates unknown. Checked: 2026-12-15.
+
+[Primary source](https://www.coinbase.com/blog/from-customer-pain-to-a-pull-request) · [Source register](sources.md#s04)
 
 <a id="c12"></a>
 

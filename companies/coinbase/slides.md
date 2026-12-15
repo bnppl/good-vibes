@@ -3,16 +3,16 @@ title: Coinbase — bite-sized ideas
 parent: Coinbase Company Slides
 nav_order: 1
 nav_exclude: true
-last_updated: '2026-10-26'
+last_updated: '2026-12-15'
 cache_schema: 1
 derived_from: companies/coinbase/research.md
-research_checked: '2026-10-26'
+research_checked: '2026-12-15'
 evidence_since: '2025-10-01'
 ---
 
 # Coinbase: bite-sized ideas
 
-Derived from the dated source findings checked on 26 October 2026. Team/company reports, background and our optional practice remain separate.
+Derived from the dated source findings checked on 26 October and, for Card 06, 15 December 2026. Team/company reports, background and our optional practice remain separate.
 
 ## Card 01
 
@@ -93,3 +93,17 @@ Derived from the dated source findings checked on 26 October 2026. Team/company 
 [Optional practice: inspect one change](workflow.md#optional-practice) · [Detailed research](research.md) · [Source finding](sources.md#s02)
 
 ---
+
+## Card 06
+
+### A closed PR can still teach
+
+> **Keep the decision, not just the successful patch.**
+>
+> Reported team use · published 8 December 2026. Pain2PR carries scoped, source-linked lessons from merged and closed PRs into later work.
+
+**In the wild:** Human product and engineering direction takes precedence when automated review disagrees. Retrieval changes the next run's context, not the underlying model.
+
+**Takeaway:** Preserve scope and evidence with a lesson. Past acceptance is not current authority.
+
+[Optional practice: inspect one change](workflow.md#optional-practice) · [Case and limits](research.md#december-pain2pr-is-a-separate-feedback-loop) · [S04](sources.md#s04)

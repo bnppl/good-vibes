@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T09:00:20Z",
+  "updated_at": "2026-12-15T08:07:48Z",
   "entries": [
     {
       "id": "6_BcCthVvb8",
@@ -964,6 +964,29 @@
         {
           "path": "context-engineering/harness-engineering.md",
           "note": "Connects isolated devboxes and deterministic validation, diagnosis and retry steps with the harness loop."
+        }
+      ]
+    },
+    {
+      "id": "aFsAOu2bgFk",
+      "title": "From IDEs to AI Agents with Steve Yegge",
+      "channel": "The Pragmatic Engineer",
+      "published_on": "2026-03-11",
+      "kind": "Practitioner interview",
+      "summary": "Yegge discusses changing engineering knowledge, levels of agent adoption, Gas Town and the operating pressures of agent-assisted work.",
+      "qualification": "Older coverage addition. Verified from indexed original publisher description, chapters and upload metadata. Direct watch-page retrieval was blocked. No transcript review or independent execution. Personal forecasts and adoption categories are not controlled productivity evidence or a recommendation to install Gas Town.",
+      "source_url": "https://www.youtube.com/watch?v=aFsAOu2bgFk",
+      "checked_on": "2026-12-15",
+      "added_at": "2026-12-15T08:07:48Z",
+      "duration": null,
+      "topics": [
+        {
+          "path": "engineers/steve-yegge/index.md",
+          "note": "First-person interview fills the profile video gap; preserves the warning that most developers should avoid his orchestrator."
+        },
+        {
+          "path": "agent-patterns/autonomy.md",
+          "note": "Background on adoption levels and supervision pressures; not proof that increasing autonomy improves outcomes."
         }
       ]
     }

@@ -2,7 +2,7 @@
 title: Comparing company approaches
 parent: Companies
 nav_order: 30
-last_updated: 2026-12-05
+last_updated: '2026-12-15'
 last_read: null
 status: unread
 ---
@@ -97,3 +97,7 @@ PostHog [C09](posthog/research.md#c09) now links the October DevEx CI account. I
 ## 19 November 2026 · Datadog security evidence
 
 The [additional Datadog hunt case](datadog/research.md#security-hunts-2026) is security-team practice. It is indexed separately from the existing systems/optimization dimensions. Comparing rediscovery with code-test coverage or optimization savings would mix different outcomes; no shared performance score is inferred.
+
+## December: review feedback and learning
+
+[Coinbase’s Pain2PR case](coinbase/research.md#december-pain2pr-is-a-separate-feedback-loop) keeps human product/engineering decisions ahead of conflicting automated review and retrieves scoped lessons from closed as well as merged PRs. This adds reported evidence, not a universal approval policy or comparative effectiveness result.

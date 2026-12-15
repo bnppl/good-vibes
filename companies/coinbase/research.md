@@ -2,9 +2,9 @@
 title: Coinbase — detailed research
 parent: Coinbase
 nav_order: 1
-last_updated: '2026-10-26'
-research_checked: '2026-10-26'
-research_cutoff: '2026-10-26'
+last_updated: '2026-12-15'
+research_checked: '2026-12-15'
+research_cutoff: '2026-12-15'
 evidence_since: '2025-10-01'
 last_read: null
 status: unread
@@ -17,7 +17,7 @@ cache_schema: 1
 
 ## Scope and chronology
 
-Internal tooling Figma-to-Code case and the May 2026 Mux adoption account; not all Coinbase engineering or trading software. The evidence was inspected on **26 October 2026**. These are authored reports, not independently executed experiments. No complete private setup or uniform policy is assumed.
+Internal tooling Figma-to-Code case and the May 2026 Mux adoption account; not all Coinbase engineering or trading software. Earlier evidence was inspected on **26 October 2026**; the separate December Pain2PR account was inspected **15 December**. These are authored reports, not independently executed experiments. No complete private setup or uniform policy is assumed.
 
 ## A full article now replaces the archive-only lead
 
@@ -161,11 +161,13 @@ Source format: Authored engineering case study. Published / revision: **2026-06-
 
 ### C11 · D11 · Boundaries and safeguards
 
-**Not established · Not established.** A recent AI-assisted development policy for this dimension is not established in the reviewed accounts.
+**Stated · Reported team use.** Pain2PR redacts coding briefs and treats customer text as untrusted; owning teams retain merge and rollout decisions.
 
-The bounded gap is not evidence of opposition, absence of practice or poor engineering. General principles cannot fill it.
+December case report, not an audited technical enforcement boundary or a company-wide policy. Exact runtime and permission configuration remain unverified.
 
-Source format: Not established. Published / revision: **Not established**. Practice: Not established. Checked: 2026-10-26.
+Source format: Authored engineering account. Published / revision: **2026-12-08**. Practice: Three-month account through November 2026; exact execution dates unknown. Checked: 2026-12-15.
+
+[Primary source](https://www.coinbase.com/blog/from-customer-pain-to-a-pull-request) · [Source register](sources.md#s04)
 
 <a id="c12"></a>
 
@@ -178,3 +180,11 @@ PR volume is not customer value and does not establish a causal tool effect.
 Source format: Authored engineering account. Published / revision: **2026-05-11**. Practice: Early-2026 rollout; reported adoption/output observations include April 2026. Checked: 2026-10-26.
 
 [Primary source](https://www.coinbase.com/blog/coding-had-a-concurrency-problem-how-mux-helped-solve-it) · [Source register](sources.md#s02)
+
+## December: Pain2PR is a separate feedback loop
+
+The [December account](sources.md#s04) connects customer evidence to maintained software, rather than merely describing a support AI product. CEEcil prepares a scoped issue, including uncertainty; a coding agent opens and revises a PR; owners review and decide merge and rollout. Some intake paths start after quality checks, others require a human decision first. Do not import June's mandatory plan checkpoint into every December path.
+
+Review occurs inside each PR and learning across PRs. CEEcil summarizes source-linked decisions from both merged and closed work; later agents retrieve relevant lessons by product/code area. This changes retrieved context, not the underlying model. Human direction takes priority over contradictory bot advice. Published grouping defaults are configuration examples, not calibrated probabilities or universal adoption recommendations.
+
+The reported funnel counts events, not a cohort of unique issues, so its activity ratios are not issue-conversion rates. Acceptance, rollout and customer outcomes remain distinct. Wider automated visual evidence and product manifestos are future work. Private permissions, exact models and full deployment/rollback controls remain unknown. [S04](sources.md#s04)

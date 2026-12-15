@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "title": "Agentic engineering pipeline atlas",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-15",
   "cacheDate": "2026-12-11",
   "since": "2025-10-01",
   "stages": [
@@ -255,7 +255,7 @@
       "name": "Coinbase",
       "kind": "company",
       "path": "companies/coinbase",
-      "summary": "June internal tooling: screenshot inputs, reference implementations, versioned rules/templates and local checks. May Mux: worktree/branch/terminal isolation within a broader portfolio including Cursor, Copilot, OpenCode and Claude Code.",
+      "summary": "June internal tooling: screenshot inputs, reference implementations, versioned rules/templates and local checks. May Mux: worktree/branch/terminal isolation within a broader portfolio including Cursor, Copilot, OpenCode and Claude Code. December Pain2PR uses CEEcil and a coding agent; private setup unverified.",
       "id": "companies/coinbase",
       "observations": 7
     },

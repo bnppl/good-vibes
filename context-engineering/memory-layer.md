@@ -2,7 +2,7 @@
 title: "Memory Layer"
 parent: "Context Engineering"
 nav_order: 5
-last_updated: 2026-11-22
+last_updated: '2026-12-15'
 last_read: null
 status: unread
 ---
@@ -146,3 +146,9 @@ Anthropic's [6 November memory study](https://www.anthropic.com/research/compone
 ## Shared knowledge updates
 
 For a proposed separation between reporting a gap and changing reusable guidance, see [report gaps before promoting shared knowledge](knowledge-layer.md#november-2026-report-gaps-before-promoting-shared-knowledge). Keep the proposed change's source and scope visible; this coding exercise is an adaptation, not a demonstrated personal workflow.
+
+## December 2026: Learn from Closed Work Too
+
+Coinbase's [Pain2PR case](../companies/coinbase/research.md#december-pain2pr-is-a-separate-feedback-loop) reports source-linked lessons from merged and closed PRs, retrieved by product/code area. This is context curation, not model retraining; human direction and current evidence remain authoritative. The account does not establish a causal productivity benefit.
+
+**Our adaptation:** preserve what was decided, why, supporting sources, applicability and unresolved questions. A rejected approach can prevent repetition without becoming a permanent prohibition. Recheck relevance before reuse; memory complements independently reviewed regression checks.
