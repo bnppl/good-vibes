@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T08:07:48Z",
+  "updated_at": "2026-12-16T08:15:26Z",
   "entries": [
     {
       "id": "6_BcCthVvb8",
@@ -987,6 +987,37 @@
         {
           "path": "agent-patterns/autonomy.md",
           "note": "Background on adoption levels and supervision pressures; not proof that increasing autonomy improves outcomes."
+        }
+      ]
+    },
+    {
+      "id": "bQp756z71R0",
+      "title": "Our Agents Shipped 6,000 PRs. Now They Build Features - Alex Lebedev, PostHog",
+      "channel": "AI Engineer",
+      "published_on": "2026-12-15",
+      "kind": "Practitioner talk and demo",
+      "summary": "Lebedev presents product-error intake, prioritised reports, sandboxed PRs and feature requests, with scouts, persistent memory, benchmarks and follow-up checks.",
+      "qualification": "Verified from indexed original conference-publisher title, description, chapters and upload date; direct watch-page retrieval was blocked. Recording date not established. No transcript review or independent execution. The title’s PR count is activity, not causal productivity, quality or universal release authority; description-level claims do not establish company-wide practice.",
+      "source_url": "https://www.youtube.com/watch?v=bQp756z71R0",
+      "checked_on": "2026-12-16",
+      "added_at": "2026-12-16T08:15:26Z",
+      "duration": null,
+      "topics": [
+        {
+          "path": "companies/posthog/index.md",
+          "note": "A named PostHog practitioner presents agent-assisted maintenance and feature work; fills the profile video gap without rewriting cached practice claims."
+        },
+        {
+          "path": "agent-patterns/production.md",
+          "note": "Connects error/report intake and sandboxed PR work with follow-up checks after merge."
+        },
+        {
+          "path": "verification/agent-evaluation.md",
+          "note": "Publisher chapters identify rubric benchmarking, report ranking and review reliability; not independent effectiveness evidence."
+        },
+        {
+          "path": "context-engineering/memory-layer.md",
+          "note": "Scouts and persistent memory are part of the reported workflow; no general benefit or complete implementation is inferred."
         }
       ]
     }
