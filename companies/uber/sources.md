@@ -2,9 +2,9 @@
 title: Uber — source findings
 parent: Uber
 nav_order: 2
-last_updated: 2026-12-11
-research_checked: '2026-12-11'
-research_cutoff: '2026-12-11'
+last_updated: '2026-12-17'
+research_checked: '2026-12-17'
+research_cutoff: '2026-12-17'
 evidence_since: '2025-10-01'
 last_read: null
 status: unread
@@ -15,7 +15,7 @@ cache_schema: 1
 
 [Profile](index.md) · [Research](research.md)
 
-Sources inspected on **26 October 2026**. No tools, services or experiments were executed. Dates below are publication/revision dates, not inspection dates substituted for freshness. Original pages may change; pinned artifacts preserve only the stated revision.
+S01–S03 were inspected **26 October 2026**; later records retain their own inspection dates, including S06 on **17 December**. No tools, services or experiments were executed. Dates below are publication/revision dates, not inspection dates substituted for freshness. Original pages may change; pinned artifacts preserve only the stated revision.
 
 <a id="s01"></a>
 
@@ -89,3 +89,14 @@ No private configuration, exact current installed stack, undisclosed permissions
 - **Kind / scope:** Reported team use / authored engineering account. Full public body inspected; no private configuration or execution. Supports **C05** and the separate Vibe workflow/card/route.
 - **Findings:** Spec-guided staging/browser verification, storage migration, user-identity passthrough, confirmation-only destructive requests and version recovery; graduated apps release from main. Platform maintenance also uses staging regression checks.
 - **Limits:** Internal employee apps, not customer-facing products or all Uber teams. Survey savings and activity counts are self-reported, not causal comparisons. No public Vibe installation or independently verified security guarantee. External access and expanded persistent workflows are future work.
+
+<a id="s06"></a>
+
+## S06 · Uber SWE Benchmark: Scoring Coding Agents on Our Own Merged Pull Requests
+
+- **Author / original:** Uday Kiran Medisetty and coauthors, [Uber Engineering](https://www.uber.com/us/en/blog/uber-swe-benchmark/). **Published:** 16 December 2026. **Practice:** dashboards as of 15 December; exact trial dates unknown. **Inspected:** 17 December, full original body retrieved directly after web-page retrieval failed. Read selection, task validation, leakage, gates, judges, runtime, results and future work. No private artifact or experiment was executed.
+- **Kind:** Stated · Reported company use. Supports C12 and the separate evaluation workflow/Card 07; earlier dimensions retain their own sources/dates.
+- **Population:** 1,075 merged-PR tasks across Go, Java and Python monorepos; 19 models measured across all three. Go effort sweeps are separate. The displayed GPT-6.3 Astra Java/Python scores are projected from Go, not observed results. Selection requires merged changes and human review; this is not a representative sample of every engineering task.
+- **Task oracle:** Held-out tests must fail on the base and pass with the gold patch. An early run found a reachable solution in Git history; the account reports blocking revealing commands. This is a mitigation report, not proof of complete non-leakage. Private tasks do not prove absence from vendor training.
+- **Scoring:** Build/lint, hidden fail-to-pass tests, existing-test integrity and scope gates precede quality review; the coverage gate is Go-specific. Task validity is checked once, not a candidate outcome. Composite score multiplies gate pass rate by mean quality among passing patches; equal composites can hide different failure/quality mixes. Three judge votes are not three independent model families.
+- **Limits:** Claude-judge preference risk, run flakiness, fixed per-repository effort settings and mixed observed/projected chart points. Vendor list-price/token estimates are lower bounds, not measured whole-delivery cost. Shared bootstrap ranks do not prove equivalence. Per-task rubrics, a judge panel and additional managed-agent tasks are future work. Private corpora/runtime and exact installed CLI revisions were not independently inspected; no general model winner or causal productivity result is adopted.

@@ -133,3 +133,7 @@ The existing `context-6` recipe adds observable rule triggers, event order and s
 ## 15 December: source-linked lessons from closed work
 
 The existing `context-8` recipe adds relevance and authority checks for lessons from closed/rejected work. This is our adaptation of [Pain2PR](../../companies/coinbase/sources.md#s04), not a Coinbase installation or new attribution to other profiles. All IDs, skill pins and other recipes remain intact.
+
+## 17 December: validate owned benchmark fixtures
+
+The existing `learn-3` recipe adds task-oracle validation, an answer-free candidate snapshot and separate gate/quality/cost results. This adapts [UberBench](../../companies/uber/sources.md#s06); it does not install a private dataset/runtime or add a new practice attribution to other profiles. All IDs, skill pins and other recipes remain intact.

@@ -2,7 +2,7 @@
 title: Comparing company approaches
 parent: Companies
 nav_order: 30
-last_updated: '2026-12-15'
+last_updated: '2026-12-17'
 last_read: null
 status: unread
 ---
@@ -101,3 +101,7 @@ The [additional Datadog hunt case](datadog/research.md#security-hunts-2026) is s
 ## December: review feedback and learning
 
 [Coinbase’s Pain2PR case](coinbase/research.md#december-pain2pr-is-a-separate-feedback-loop) keeps human product/engineering decisions ahead of conflicting automated review and retrieves scoped lessons from closed as well as merged PRs. This adds reported evidence, not a universal approval policy or comparative effectiveness result.
+
+## December: a score needs its task boundary
+
+[UberBench](uber/research.md#december-2026-verify-the-benchmark-before-ranking-the-agent) adds reported private-task evaluation to Uber's D12 field. Keep broken-base/gold-patch oracle checks, answer leakage, gate pass rate, passing quality and cost visible. This complements the earlier skill/no-skill study; it is not comparable outcome evidence against the other companies' differently scoped cases.

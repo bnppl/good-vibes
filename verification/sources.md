@@ -2,7 +2,7 @@
 title: "Sources"
 parent: "Verification"
 nav_order: 10
-last_updated: 2026-12-14
+last_updated: '2026-12-17'
 last_read: null
 status: unread
 ---
@@ -486,3 +486,11 @@ The preprint extracts 771 rules from 51 instruction sources. Its adherence exper
 A model judges trajectory/rule pairs; a rule that never triggers also receives a positive score. Human validation covers 110 sampled trajectories against one author's labels, with roughly 90% agreement. Annotation development and evaluation share manually labelled material; single-annotator bias remains. These limits rule out treating the headline score as an unconditional compliance rate.
 
 This is author-reported preprint evidence, not demonstrated company-wide practice at the authors' employers or an enforced security boundary. Supports [separate process checks](agent-evaluation.md#december-2026-a-correct-patch-does-not-prove-the-process) and our local instruction/bootstrap adaptation. Do not copy destructive reversed rules into real work.
+
+<a id="uber-task-oracle-2026"></a>
+
+## December 17, 2026: Validate the Evaluation Task
+
+[Uber SWE Benchmark](https://www.uber.com/us/en/blog/uber-swe-benchmark/), Uday Kiran Medisetty and coauthors; published **16 December**, inspected **17 December**. Full primary body read directly; web-page retrieval failed. [Company S06](../companies/uber/sources.md#s06) records population, oracle, score construction and limits. No private implementation or experiment was independently verified.
+
+Supports the [task-oracle lesson](agent-evaluation.md#december-2026-validate-the-task-oracle-and-the-score-mix), Card 02 and our bootstrap adaptation. Measured and projected scores, model-judged quality and machine gates, and task cost versus delivery cost remain distinct. It supplies no universal model recommendation.

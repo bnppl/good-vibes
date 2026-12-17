@@ -2,7 +2,7 @@
 title: Agent Evaluation
 parent: Verification
 nav_order: 11
-last_updated: 2026-12-14
+last_updated: '2026-12-17'
 last_read: null
 status: unread
 ---
@@ -125,3 +125,9 @@ The [6 December harness-safety preprint](sources.md#harness-safety-transfer-2026
 The [8 December process-adherence preprint](sources.md#process-adherence-2026) studies required steps separately from final patch tests. Its experiment covers fourteen mandatory rules in one harness. Test-passing and test-failing groups did not show a significant adherence difference; this is limited experimental evidence, not proof that correctness and process are independent.
 
 **Our adaptation:** choose one consequential local rule, such as reproducing a defect before editing. Record its trigger, required event order and observable evidence separately from the final behavioural result. Mark **not triggered**, **followed**, **violated** or **unknown** explicitly; a rule that never applied is not demonstrated obedience. Use deterministic checks where the event is observable and human review for ambiguous cases. Keep independently agreed acceptance checks protected. Run benign fixtures in disposable states, then repeat after instruction or harness changes. A trace-based process check does not itself enforce permissions.
+
+## December 2026: Validate the Task Oracle and the Score Mix
+
+Uber's [16 December benchmark account](../companies/uber/sources.md#s06) validates held-out tests against the broken base and gold patch before scoring candidates. It reports an ineffective fixture-only test and a solution reachable through Git history. Its composite combines gate pass rate and quality among passing patches; equal scores can hide different outcomes.
+
+**Our adaptation:** on owned disposable tasks, show that the oracle fails for the intended defect and succeeds for an accepted fix. Give the candidate a snapshot without the held-out solution or its history; test that boundary and protect acceptance checks from edits. Keep valid alternative implementations possible. Report failures, passing quality, actual cost and uncertainty separately, with projected or inferred results labelled. A private corpus is not proof against training contamination; a model judge is not independent correctness evidence. These checks adapt one reported internal benchmark, not a general model ranking.

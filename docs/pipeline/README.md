@@ -26,3 +26,5 @@ Validation on 27 October 2026: all 40 profile joins, 181 item records and 250 ev
 The 27 October skill expansion appends 51 pinned instruction artifacts from `docs/bootstrap/skill_inventory.json` without changing existing item IDs. The generator also publishes per-engineer inventory links and precise install metadata for the wizard. Run `build_catalog.py` before regenerating bootstrap recipes.
 
 15 December: refreshed the Coinbase entity summary after inspecting Pain2PR. Existing pipeline attributions retain their original claims/sources; no new tool use is inferred from this separate case. All 190 item IDs and 259 associations remain intact.
+
+17 December: refreshed Uber’s existing D12 outcome-measurement attribution from the December UberBench account. It retains private-task, model-judge and projected-score limits. All 190 item IDs, 259 associations and 52 skill pins remain intact.

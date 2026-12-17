@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:15:26Z",
+  "updated_at": "2026-12-17T08:32:56Z",
   "entries": [
     {
       "id": "6_BcCthVvb8",
@@ -1020,6 +1020,56 @@
           "note": "Scouts and persistent memory are part of the reported workflow; no general benefit or complete implementation is inferred."
         }
       ]
+    },
+    {
+      "id": "nlE77AZqFuk",
+      "title": "Cloudflare OS: Automating work with agents connected to your systems (Connect 2026)",
+      "channel": "Cloudflare Developers",
+      "published_on": "2026-12-15",
+      "kind": "Practitioner talk and demo",
+      "summary": "Dan Carter and Phillip Jones present model routing, per-service gatekeepers, scoped access, dashboards and scheduled agents.",
+      "qualification": "Indexed original publisher title, description, chapters and upload date checked; direct video retrieval failed. Recorded at Connect 2026, exact recording date not established. No transcript review or independent execution. A company platform demo, not evidence of internal coding-agent adoption, audited security or the separate review/audit case in this profile.",
+      "topics": [
+        {
+          "path": "companies/cloudflare/index.md",
+          "note": "Official company platform demo fills a video gap; it does not demonstrate the separate code-review/audit workflow cached here."
+        },
+        {
+          "path": "context-engineering/tool-layer.md",
+          "note": "Illustrates per-service tool mediation and scoped access; effective enforcement needs local verification."
+        },
+        {
+          "path": "agent-patterns/production.md",
+          "note": "Shows scoped agents, shared applications and scheduled work as a reported design."
+        }
+      ],
+      "source_url": "https://www.youtube.com/watch?v=nlE77AZqFuk",
+      "checked_on": "2026-12-17",
+      "added_at": "2026-12-17T08:32:56Z",
+      "duration": null
+    },
+    {
+      "id": "HC8T1OlgYi0",
+      "title": "Stop being skeptical about AI for development with Charity Majors",
+      "channel": "The Pragmatic Engineer",
+      "published_on": "2026-08-12",
+      "kind": "Practitioner interview",
+      "summary": "Majors discusses changing views on AI, code review, production feedback, observability and the economics of verification.",
+      "qualification": "Older coverage addition. Indexed original publisher description, chapters and upload date checked; direct video retrieval failed. No transcript review or independent execution. Views and forecasts are attributed to the guest; publisher framing does not establish a universal adoption rule, complete personal stack or measured productivity.",
+      "topics": [
+        {
+          "path": "engineers/charity-majors/index.md",
+          "note": "First-person interview fills the profile video gap and distinguishes personal viewpoints from measured workflow results."
+        },
+        {
+          "path": "verification/comprehension-debt.md",
+          "note": "Background on review, context overload and human understanding; not a reproduction of this guide’s learning exercise."
+        }
+      ],
+      "source_url": "https://www.youtube.com/watch?v=HC8T1OlgYi0",
+      "checked_on": "2026-12-17",
+      "added_at": "2026-12-17T08:32:56Z",
+      "duration": null
     }
   ]
 }

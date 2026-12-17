@@ -6,11 +6,11 @@ company_profile: true
 company_id: uber
 industry: Transport / logistics
 organisation_context: Large public company
-research_checked: '2026-12-11'
+research_checked: '2026-12-17'
 evidence_since: '2025-10-01'
-published: '2026-12-10'
+published: '2026-12-16'
 evidence_kind: Company engineering account
-last_updated: 2026-12-11
+last_updated: '2026-12-17'
 last_read: null
 status: unread
 canonical_name: Uber
@@ -19,18 +19,18 @@ cache_schema: 1
 aliases:
 - Uber Engineering
 practice_focus: coding-workflows
-research_cutoff: '2026-12-11'
-focus_note: PRD evaluation and managed engineering-agent platform accounts; not every Uber team’s private delivery process.
+research_cutoff: '2026-12-17'
+focus_note: PRD evaluation, managed-agent platform, Vibe and UberBench cases; not every Uber team’s private delivery process.
 tagline: Measure the outcome and the work around the model.
 summary: May, August and November accounts connect product review, managed-agent execution and skill evaluation; December adds a separate internal-app platform case. Reported
-  internal practices retain their scope and limits.
+  internal practices retain their scope and limits. The 16 December UberBench account adds private-task evaluation.
 strengths:
 - Outcome economics
 - Task benchmarks
 - Contextual review
 tools_summary: Reported shared agent wrapper, model gateway, managed review/maintenance agents and PRD Evaluator; no complete
   private release setup inspected. November account adds internal aifx skill distribution and Skill Workshop evaluation; public
-  installation not established. December Vibe is a separate internal-app platform case.
+  installation not established. December Vibe and UberBench are separate internal app and evaluation cases; no public benchmark installation verified.
 slides_url: /companies/uber/learn/
 dimensions:
 - id: D01
@@ -203,16 +203,18 @@ dimensions:
   title: Evaluation and tradeoffs
   claim: C12
   detail: research.md#c12
-  checked: '2026-11-24'
-  position: Compare skill-assisted and no-skill runs with blind judging; retain outcome, trajectory and cost measures separately.
+  checked: '2026-12-17'
+  position: Replay merged-PR tasks in isolated environments; report gate pass rate, passing-patch quality and cost
+    per task separately.
   evidence: Stated
-  source: https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/
-  qualification: November 2026 internal report; no independent reproduction or fixed public model/harness/task sample. A/B
-    canaries and per-model compilation are future work, not deployed guarantees.
+  source: https://www.uber.com/us/en/blog/uber-swe-benchmark/
+  qualification: December internal benchmark on private tasks; Claude-judge bias, flakiness and repository-specific
+    settings limit transfer. Some displayed scores are projections, not measurements; no universal model ranking
+    or independent reproduction.
   evidence_kind: Reported company use
-  published: '2026-11-23'
-  practice_date: Marketplace and evaluation work before publication; exact ablation trial dates not established
-  source_id: S04
+  published: '2026-12-16'
+  practice_date: Benchmark dashboards as of 15 December 2026; exact trial dates unknown
+  source_id: S06
   ai_specific: true
   source_format: Authored engineering article
 comparison_group: transport
@@ -222,11 +224,11 @@ comparison_group: transport
 
 [Detailed research](research.md) · [Source findings](sources.md) · [Workflow and optional practice](workflow.md) · [Slide notes](slides.md) · [Open slideshow]({{ '/companies/uber/learn/' | relative_url }}) · [Compare companies](../comparison.md)
 
-May, August and November accounts connect product review, managed-agent execution and skill evaluation; December adds a separate internal-app platform case. Reported internal practices retain their scope and limits.
+May, August and November accounts connect product review, managed-agent execution and skill evaluation; December adds separate Vibe and UberBench cases. Reported internal practices retain their scope and limits.
 
 ## Scope
 
-PRD evaluation and managed engineering-agent platform accounts; not every Uber team’s private delivery process. Publication window: **1 October 2025–11 December 2026**. Practice and publication dates are different. Sources were inspected, not independently executed.
+PRD evaluation, managed-agent platform, Vibe and UberBench cases; not every Uber team’s private delivery process. Publication window: **1 October 2025–17 December 2026**. Practice and publication dates are different. Sources were inspected, not independently executed.
 
 Open-source background: [Cadence (Uber-origin; community project)](https://github.com/cadence-workflow/cadence). It is not proof that the reported internal harness is public or that this workflow produced the project.
 
@@ -368,10 +370,10 @@ Published / revision: **2026-08-27**. Practice: February–August 2026 measureme
 
 ### C12 · D12 · Evaluation and tradeoffs
 
-**Stated · Reported company use.** Compare skill-assisted and no-skill runs with blind judging; retain outcome, trajectory and cost measures separately.
+**Stated · Reported company use.** Replay merged-PR tasks in isolated environments; report gate pass rate, passing-patch quality and cost per task separately.
 
-November 2026 internal report; no independent reproduction or fixed public model/harness/task sample. A/B canaries and per-model compilation are future work, not deployed guarantees.
+December internal benchmark on private tasks; Claude-judge bias, flakiness and repository-specific settings limit transfer. Some displayed scores are projections, not measurements; no universal model ranking or independent reproduction.
 
-Published / revision: **2026-11-23**. Practice: Marketplace and evaluation work before publication; exact ablation trial dates not established. Checked: 2026-11-24. Format: Authored engineering article.
+Published / revision: **2026-12-16**. Practice: Benchmark dashboards as of 15 December 2026; exact trial dates unknown. Checked: 2026-12-17. Format: Authored engineering article.
 
-[Source record](sources.md#s04) · [Original source](https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/)
+[Source record](sources.md#s06) · [Original source](https://www.uber.com/us/en/blog/uber-swe-benchmark/)

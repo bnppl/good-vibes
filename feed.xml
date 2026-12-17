@@ -11,7 +11,15 @@ sitemap: false
     <description>Significant research findings, corrections and practical additions to the Good Vibes AI engineering knowledge base.</description>
     <language>en-GB</language>
     <atom:link href="https://bnppl.github.io/good-vibes/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 15 Dec 2026 08:07:48 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:32:56 +0000</lastBuildDate>
+    <item>
+      <title>Validate benchmark tasks before ranking coding agents</title>
+      <link>https://bnppl.github.io/good-vibes/verification/agent-evaluation.html#december-2026-validate-the-task-oracle-and-the-score-mix</link>
+      <guid isPermaLink="false">good-vibes:2026-12-17:uber-benchmark-oracles</guid>
+      <pubDate>Thu, 17 Dec 2026 08:32:56 +0000</pubDate>
+      <description>Added Uber’s December benchmark case: validate hidden tests against the broken base and accepted fix, check solution leakage, and report gate pass rate, passing quality and cost separately. Updated the cache, comparison, cards and bootstrap adaptation with private-task and projected-score limits. Source: https://www.uber.com/us/en/blog/uber-swe-benchmark/ .</description>
+      <category>Verification</category>
+    </item>
     <item>
       <title>Coinbase Pain2PR: evidence-led fixes and lessons from closed work</title>
       <link>https://bnppl.github.io/good-vibes/companies/coinbase/research.html#december-pain2pr-is-a-separate-feedback-loop</link>

@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "title": "Agentic engineering pipeline atlas",
-  "reviewed": "2026-12-15",
-  "cacheDate": "2026-12-11",
+  "reviewed": "2026-12-17",
+  "cacheDate": "2026-12-17",
   "since": "2025-10-01",
   "stages": [
     {
@@ -367,7 +367,7 @@
       "name": "Uber",
       "kind": "company",
       "path": "companies/uber",
-      "summary": "Reported shared agent wrapper, model gateway, managed review/maintenance agents and PRD Evaluator; no complete private release setup inspected. November account adds internal aifx skill distribution and Skill Workshop evaluation; public installation not established. December Vibe is a separate internal-app platform case.",
+      "summary": "Reported shared agent wrapper, model gateway, managed review/maintenance agents and PRD Evaluator; no complete private release setup inspected. November account adds internal aifx skill distribution and Skill Workshop evaluation; public installation not established. December Vibe and UberBench are separate internal app and evaluation cases; no public benchmark installation verified.",
       "id": "companies/uber",
       "observations": 6
     },
@@ -3099,15 +3099,15 @@
       "observations": [
         {
           "entity": "companies/uber",
-          "claim": "Compare skill-assisted and no-skill runs with blind judging; retain outcome, trajectory and cost measures separately.",
+          "claim": "Replay merged-PR tasks in isolated environments; report gate pass rate, passing-patch quality and cost per task separately.",
           "kind": "Reported company use",
-          "published": "2026-11-23",
-          "practice": "Marketplace and evaluation work before publication; exact ablation trial dates not established",
-          "checked": "2026-11-24",
-          "qualification": "November 2026 internal report; no independent reproduction or fixed public model/harness/task sample. A/B canaries and per-model compilation are future work, not deployed guarantees.",
-          "source": "https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/",
+          "published": "2026-12-16",
+          "practice": "Benchmark dashboards as of 15 December 2026; exact trial dates unknown",
+          "checked": "2026-12-17",
+          "qualification": "December internal benchmark on private tasks; Claude-judge bias, flakiness and repository-specific settings limit transfer. Some displayed scores are projections, not measurements; no universal model ranking or independent reproduction.",
+          "source": "https://www.uber.com/us/en/blog/uber-swe-benchmark/",
           "detail": "/companies/uber/research.html#c12",
-          "register": "/companies/uber/sources.html#s04",
+          "register": "/companies/uber/sources.html#s06",
           "format": "Authored engineering article"
         },
         {

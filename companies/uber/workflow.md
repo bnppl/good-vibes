@@ -2,9 +2,9 @@
 title: Uber — workflow and optional practice
 parent: Uber
 nav_order: 3
-last_updated: 2026-12-11
-research_checked: '2026-12-11'
-research_cutoff: '2026-12-11'
+last_updated: '2026-12-17'
+research_checked: '2026-12-17'
+research_cutoff: '2026-12-17'
 evidence_since: '2025-10-01'
 last_read: null
 status: unread
@@ -63,3 +63,17 @@ The [November account](sources.md#s04) adds an evaluation loop to the observed m
 [Reported internal-app case](sources.md#s05): app spec/context → agent build → staging/browser verification → publish. Keep this distinct from the PRD evaluator and August software factory. Version recovery is available; graduated apps publish only from main-branch releases. Delete/transfer confirmation is a separate action boundary, not a universal publish approval.
 
 **Our optional extension:** on an owned disposable app, preserve a reference behaviour, migrate storage, test staging and restoration, and compare observations. Separately test a synthetic destructive request with confirmation withheld/expired and authorised work still functioning. No Uber platform is installed or reproduced by this exercise.
+
+## December: observed benchmark workflow
+
+This is separate from the Vibe release route and November skill workshop. [S06](sources.md#s06)
+
+| Phase | Reported check |
+|---|---|
+| Select and reconstruct | Start from reviewed merged PRs; rewrite solution descriptions as tasks and pin the base environment. |
+| Validate the task | Hidden tests fail before the fix; the gold patch builds, tests and lints clean. Reject ineffective oracles. |
+| Isolate and protect | Fresh run environment; hide tests/solution and mitigate access through history. This is not proof against every leak. |
+| Score candidates | Separate machine gates, passing-patch review quality and task cost. Keep repository/effort settings explicit. |
+| Interpret results | Report uncertainty, flakiness and projected points separately; future rubric/judge changes remain future work. |
+
+**Our adaptation:** construct a few owned disposable fixtures, prove the oracle detects the intended defect and test an answer-free agent snapshot. Protect checks from candidate writes and retain actual run evidence. No private Uber system is installed by this exercise.

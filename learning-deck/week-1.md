@@ -2,7 +2,7 @@
 title: "01 · Build confidence"
 parent: Learning Deck
 nav_order: 1
-last_updated: 2026-12-04
+last_updated: '2026-12-17'
 ---
 
 # 01 · Build confidence
@@ -35,15 +35,15 @@ Four quick ideas · around 30 seconds each · optional deeper reading.
 
 ### The speed trap
 
-> **A four-minute patch can create a thirty-minute repair job.**
+> **A fast patch can still be expensive to finish.**
 >
-> Generation time is only one part of the job. Review, rework, and integration can swallow the apparent saving. Track the whole journey, separating task types, before deciding a workflow is faster.
+> Review, rework and integration can erase the apparent saving. Compare task types and the whole journey before calling a workflow faster.
 
-**In the wild:** One patch lands quickly but needs half an hour of repairs. Another takes longer to generate and works first time.
+**In the wild:** Uber reports gate pass rate, passing quality and task cost beside its composite score. Equal totals can hide different failure mixes. Its private task set is not a universal ranking.
 
 **Takeaway:** Measure time to a reviewed result you can actually use.
 
-[Optional practice: session 2](../learning-plan.md#session-2-evaluate-the-agent) · Go deeper: [Agent evaluation](../verification/agent-evaluation.md)
+[Optional practice: session 2](../learning-plan.md#session-2-evaluate-the-agent) · Go deeper: [Agent evaluation](../verification/agent-evaluation.md#december-2026-validate-the-task-oracle-and-the-score-mix)
 
 ---
 

@@ -2,9 +2,9 @@
 title: Uber — bite-sized ideas
 parent: Uber Company Slides
 nav_order: 1
-last_updated: 2026-12-11
-research_checked: '2026-12-11'
-research_cutoff: '2026-12-11'
+last_updated: '2026-12-17'
+research_checked: '2026-12-17'
+research_cutoff: '2026-12-17'
 evidence_since: '2025-10-01'
 last_read: null
 status: unread
@@ -110,3 +110,17 @@ Recent AI-assisted software development, with dates and source scope attached. [
 **Takeaway:** Name the app's release path and observe its checks; recovery does not establish permission.
 
 [Optional practice: inspect an outcome](workflow.md#optional-practice) · [Case and limits](research.md#december-2026-vibe-is-a-separate-internal-app-case) · [Source](sources.md#s05)
+
+## Card 07
+
+### Test the finish line
+
+> **A benchmark can reward the wrong shortcut.**
+>
+> Reported company use · published 16 December 2026. Uber checks that hidden tests fail before the fix and pass with the gold patch.
+
+**In the wild:** A fixture-only rename exposed a weak oracle. An early run found the solution through reachable Git history despite starting at the base commit.
+
+**Takeaway:** Validate the task and its evidence boundary before ranking candidates. Keep gate pass rate, passing quality and cost visible.
+
+[Optional practice: inspect an outcome](workflow.md#optional-practice) · [Evaluation case](research.md#december-2026-verify-the-benchmark-before-ranking-the-agent) · [Source](sources.md#s06)

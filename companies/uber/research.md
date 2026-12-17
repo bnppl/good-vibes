@@ -2,9 +2,9 @@
 title: Uber — detailed research
 parent: Uber
 nav_order: 1
-last_updated: 2026-12-11
-research_checked: '2026-12-11'
-research_cutoff: '2026-12-11'
+last_updated: '2026-12-17'
+research_checked: '2026-12-17'
+research_cutoff: '2026-12-17'
 evidence_since: '2025-10-01'
 last_read: null
 status: unread
@@ -15,7 +15,7 @@ cache_schema: 1
 
 [Profile](index.md) · [Source register](sources.md) · [Workflow](workflow.md) · [Slides](slides.md)
 
-Baseline reviewed **26 October 2026**; November skill evidence inspected **24 November 2026**. PRD evaluation and managed engineering-agent platform accounts; not every Uber team’s private delivery process. Recent publication does not date every underlying practice.
+Baseline reviewed **26 October 2026**; skill evidence inspected **24 November**, Vibe **11 December**, and UberBench **17 December**. PRD evaluation and managed engineering-agent platform accounts; not every Uber team’s private delivery process. Recent publication does not date every underlying practice.
 
 ## A real sequence: strengthen intent, then measure execution
 
@@ -169,13 +169,14 @@ Published / revision: **2026-08-27**. Practice: February–August 2026 measureme
 
 ### C12 · D12 · Evaluation and tradeoffs
 
-**Stated · Reported company use.** Compare skill-assisted and no-skill runs with blind judging; retain outcome, trajectory and cost measures separately.
+**Stated · Reported company use.** Replay merged-PR tasks in isolated environments; report gate pass rate, passing-patch quality and cost per task separately.
 
-November 2026 internal report; no independent reproduction or fixed public model/harness/task sample. A/B canaries and per-model compilation are future work, not deployed guarantees.
+December internal benchmark on private tasks; Claude-judge bias, flakiness and repository-specific settings limit transfer. Some displayed scores are projections, not measurements; no universal model ranking or independent reproduction.
 
-Published / revision: **2026-11-23**. Practice: Marketplace and evaluation work before publication; exact ablation trial dates not established. Checked: 2026-11-24. Format: Authored engineering article.
+Published / revision: **2026-12-16**. Practice: Benchmark dashboards as of 15 December 2026; exact trial dates unknown. Checked: 2026-12-17. Format: Authored engineering article.
 
-[Source record](sources.md#s04) · [Original source](https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/)
+[Source record](sources.md#s06) · [Original source](https://www.uber.com/us/en/blog/uber-swe-benchmark/)
+
 
 ## November 2026: skills have a retirement path
 
@@ -190,3 +191,13 @@ The article separates currently described evaluation from future A/B canaries an
 Jason Varbedian's [10 December account](sources.md#s05) describes employee-built internal apps, distinct from the earlier PRD and software-factory cases. An updated spec, staging slot and browser checks precede publication. Storage migrations use staging and end-to-end verification; C05 now records that bounded case rather than the older evidence gap.
 
 Identity travels through the MCP Gateway as the current user; services apply existing access. Delete/transfer tools record a request, with execution conditional on confirmation. Ordinary app version recovery and the graduated main-branch release path are separate controls. No mandatory human gate is invented for every publish. Reported usage and owner-survey savings are not a controlled productivity result; external-user access remains proposed.
+
+## December 2026: Verify the Benchmark Before Ranking the Agent
+
+The [16 December UberBench account](sources.md#s06) replays owned merged-PR work in isolated environments. Task construction first checks whether held-out tests fail without the fix and pass with the human patch. A fixture-only rename failed that test of the oracle. An early agent also reached the solution through Git history: a base checkout alone did not hide the answer.
+
+The report keeps machine gates, passing-patch quality and task cost visible beside a composite. A different valid implementation can receive full judge credit; similarity to the gold diff is not the only accepted result. Nevertheless, judge preference, task selection and flakiness remain. The displayed projected Java/Python scores for a Go-only entrant must not become a three-repository measurement.
+
+This is a reported internal evaluation system, not a public benchmark installation or company-wide productivity trial. Generic quality rubrics and the current Claude judge are distinct from planned per-task rubrics and a judge panel. [S06](sources.md#s06)
+
+**Claim history:** C12 retains the evaluation dimension. Its November position—skill/no-skill comparisons with blind judging and separate outcome, trajectory and cost measures—remains in [S04](sources.md#s04), the November chapter and Card 05. The December evidence extends that history; it does not erase the earlier skill study or change its inspection date.
