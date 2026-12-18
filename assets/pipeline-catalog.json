@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "title": "Agentic engineering pipeline atlas",
-  "reviewed": "2026-12-17",
-  "cacheDate": "2026-12-17",
+  "reviewed": "2026-12-18",
+  "cacheDate": "2026-12-18",
   "since": "2025-10-01",
   "stages": [
     {
@@ -311,9 +311,9 @@
       "name": "Microsoft",
       "kind": "company",
       "path": "companies/microsoft",
-      "summary": "January–April Copilot CLI/Claude Code cohorts; October VS Code instructions. No universal current Microsoft tool stack established.",
+      "summary": "January–April Copilot CLI/Claude Code cohorts; October VS Code instructions. No universal current Microsoft tool stack established. December First Party Enablement Agent is internal Microsoft Digital tooling, not a public product.",
       "id": "companies/microsoft",
-      "observations": 4
+      "observations": 5
     },
     {
       "name": "Monzo",
@@ -6347,6 +6347,28 @@
           "detail": "/companies/uber/research.html#c05",
           "register": "/companies/uber/sources.html#s05",
           "format": "Authored engineering article"
+        }
+      ]
+    },
+    {
+      "id": "ship-microsoft-tenant",
+      "stage": "ship",
+      "type": "process",
+      "name": "Tenant feature eligibility & readiness",
+      "usage": "Separate an internal feature assessment from policy decisions and operational readiness; retain explicit stop authority.",
+      "observations": [
+        {
+          "entity": "companies/microsoft",
+          "claim": "Corporate-tenant feature activation requires eligibility, no policy stop and operational readiness; an approval recommendation does not activate a feature.",
+          "kind": "Reported team use",
+          "published": "2026-12-17",
+          "practice": "July–September 2026 guided trials; required entry point from 1 October 2026",
+          "checked": "2026-12-18",
+          "qualification": "Microsoft Digital’s reported enablement process, not a code-merge pipeline or a universal Microsoft release policy. The 24-hour review window is not a deployment SLA.",
+          "source": "https://www.microsoft.com/insidetrack/blog/deployment-by-default-governance-by-design-using-ai-to-speed-up-feature-releases-at-microsoft/",
+          "detail": "/companies/microsoft/research.html#c10",
+          "register": "/companies/microsoft/sources.html#s04",
+          "format": "Authored internal IT process account"
         }
       ]
     }

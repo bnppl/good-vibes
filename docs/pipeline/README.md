@@ -28,3 +28,5 @@ The 27 October skill expansion appends 51 pinned instruction artifacts from `doc
 15 December: refreshed the Coinbase entity summary after inspecting Pain2PR. Existing pipeline attributions retain their original claims/sources; no new tool use is inferred from this separate case. All 190 item IDs and 259 associations remain intact.
 
 17 December: refreshed Uber’s existing D12 outcome-measurement attribution from the December UberBench account. It retains private-task, model-judge and projected-score limits. All 190 item IDs, 259 associations and 52 skill pins remain intact.
+
+18 December: append `ship-microsoft-tenant` from the separately scoped Microsoft Digital C10 case. The atlas now has 191 items/260 associations. Preserve all 190 earlier IDs and observations; tenant activation is not a PR-merge attribution.

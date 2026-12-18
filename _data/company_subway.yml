@@ -1,4 +1,4 @@
-checked: '2026-12-15'
+checked: '2026-12-18'
 window: Publications from 1 October 2025; cases retain their own dates.
 cases:
 - id: stripe
@@ -617,10 +617,45 @@ cases:
     separate from publish. No mandatory human publish checkpoint is inferred; graduated main-branch releases differ from ordinary
     recovery.
   loop: Failed checks return for correction; version restoration is available.
-excluded:
 - id: microsoft
   name: Microsoft
-  reason: Adoption reports and repository instructions do not establish one ordered internal workflow in the inspected material.
+  case: Corporate-tenant enablement · policy and readiness
+  published: '2026-12-17'
+  source: https://www.microsoft.com/insidetrack/blog/deployment-by-default-governance-by-design-using-ai-to-speed-up-feature-releases-at-microsoft/
+  sourceSection: Streamlining deployment; Deploying by default; Change management
+  kind: Reported team use
+  group: assurance
+  steps:
+  - station: context
+    label: Requirements and submission
+    actor: Product team
+    detail: Owner-defined criteria and submitted descriptions/documents; product teams retain controls and attestations.
+  - station: ai-review
+    label: Assessment and routing
+    actor: Internal agent
+    detail: Check the requirements and recommend approval or route exceptions to the relevant owners. A recommendation
+      is not activation.
+  - station: findings
+    label: Eligibility and policy stops
+    actor: Policy owners + process
+    detail: 'Conditional paths: eligible requests may proceed without formal sign-off after the review window; owners
+      can stop, condition or narrow scope. Silence is not approval.'
+  - station: ship
+    label: Readiness before activation
+    actor: Product team + administrators
+    detail: Proceed only without an active stop and with readiness met. Administrators confirm, apply and verify
+      required tenant configuration before activation.
+  tools:
+  - name: First Party Enablement Agent
+    relationship: Internal Microsoft Digital agent built using Foundry; not a public product
+  - name: Tenant Onboarding Platform
+    relationship: Reported system of record using Dynamics 365
+  boundary: Partial enablement-governance route, not coding or merge. The 24-hour policy window is not a deployment
+    SLA. Paths are conditional; no universal human approval or automatic deployment is inferred. Reported operation
+    and audit correction, not independently tested enforcement.
+  loop: An unclear-description audit prompted clarification checks. Policy owners retain stop, scope-change and
+    required rollback authority after the window.
+excluded:
 - id: gitlab
   name: GitLab
   reason: The cache has a declared AI-development playbook, not a reported execution case. Policy is not drawn as observed

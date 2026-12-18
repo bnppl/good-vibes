@@ -2,9 +2,9 @@
 title: Microsoft — workflow and optional practice
 parent: Microsoft
 nav_order: 2
-last_updated: '2026-10-26'
-research_checked: '2026-10-26'
-research_cutoff: '2026-10-26'
+last_updated: '2026-12-18'
+research_checked: '2026-12-18'
+research_cutoff: '2026-12-18'
 evidence_since: '2025-10-01'
 last_read: null
 status: unread
@@ -36,3 +36,17 @@ Choose a small local change with a public behaviour you can independently observ
 6. Record correctness, elapsed human effort and verification effort separately. Do not use generated line counts as the result.
 
 **Success observations:** validation covers the stated risk, old results are invalidated when relevant inputs change, and an independent observation rejects the seeded defect. This tests your harness, not Microsoft's reported effect size.
+
+## December: reported corporate-tenant enablement
+
+A separate internal IT process, not later stages appended to the CLI study or repository instructions. [S04](sources.md#s04)
+
+| Phase | Reported boundary |
+|---|---|
+| Prepare a submission | Product teams supply descriptions/documents and remain accountable for controls and attestations. |
+| Assess and route | The internal agent checks owner-defined requirements, recommends approval or routes exceptions to relevant owners. |
+| Apply policy decisions | The review window permits stops, conditions and narrower scope; eligible requests may proceed without formal sign-off. Silence is not approval. |
+| Establish readiness | Required tenant settings are confirmed, applied and verified by administrators before activation. A policy window does not promise activation time. |
+| Audit and correct | An unclear-description recommendation prompted clarification checks; owners retain post-window stop/rollback authority. |
+
+No private tenant action was reproduced. The broader integration of policy checks into development remains future work.

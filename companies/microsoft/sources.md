@@ -2,9 +2,9 @@
 title: Microsoft — sources
 parent: Microsoft
 nav_order: 3
-last_updated: '2026-10-26'
-research_checked: '2026-10-26'
-research_cutoff: '2026-10-26'
+last_updated: '2026-12-18'
+research_checked: '2026-12-18'
+research_cutoff: '2026-12-18'
 evidence_since: '2025-10-01'
 last_read: null
 status: unread
@@ -14,7 +14,7 @@ status: unread
 
 [Profile](index.md) · [Research](research.md)
 
-All records checked **26 October 2026**. Original publications and explicitly described artifact scopes were inspected; no private environment or runtime was executed. Dates of publication, reported practice and inspection remain distinct.
+S01–S03 were checked **26 October 2026**; S04 was checked **18 December**. Original publications and explicitly described artifact scopes were inspected; no private environment or runtime was executed. Dates of publication, reported practice and inspection remain distinct.
 
 <a id="s01"></a>
 
@@ -63,3 +63,13 @@ All records checked **26 October 2026**. Original publications and explicitly de
 **Finding:** Identifies an additional operational case to investigate.
 
 **Limits:** The body returned no usable text. No comparison claim relies on guessed details.
+
+<a id="s04"></a>
+
+## S04 · Deployment by default, governance by design
+
+- **Author / original:** Julia Guthrie, [Microsoft Inside Track](https://www.microsoft.com/insidetrack/blog/deployment-by-default-governance-by-design-using-ai-to-speed-up-feature-releases-at-microsoft/), **17 December 2026**. **Inspected:** 18 December, full original body retrieved directly after web retrieval failed. Read the former process, agent, policy window, administration, audit correction, trial metrics and future work. No private configuration, agent or tenant action was executed.
+- **Practice:** July–September guided trials; product teams directed to this entry point from **1 October 2026**. **Kind:** Stated · Reported team use, scoped to Microsoft Digital first-party feature enablement in its own corporate tenant. Supports C10/C11 and the partial assurance route; it does not describe a code-authoring or merge pipeline.
+- **Findings:** The internal First Party Enablement Agent checks submitted material against owner-defined requirements and recommends approval or routes exceptions. Policy owners can stop, condition or require rollback. Eligible requests can proceed without formal sign-off after the bounded review window, but only without an active stop and with operational readiness. Administrators confirm, apply and verify required tenant settings before activation.
+- **Failure:** An early audit found an approval recommendation with an unclear product description; the team added clarification checks. The account does not establish their measured effectiveness or universal compliance.
+- **Limits:** Recommendation is not activation; silence is not approval; the 24-hour window is not a deployment SLA. Trial recommendation rates came from guided white-glove submissions, not a steady-state or causal speed study. A higher automation target and policy checks embedded directly in development are future work. The internal agent is not an installable Microsoft product; exact model/runtime/permission configuration and independent enforcement tests are unknown.

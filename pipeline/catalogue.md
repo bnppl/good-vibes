@@ -1,14 +1,14 @@
 ---
 title: Pipeline evidence catalogue
 nav_exclude: true
-last_updated: 2026-12-17
+last_updated: 2026-12-18
 ---
 
 # Pipeline evidence catalogue
 
 [Open the interactive atlas](index.html)
 
-Reviewed all 20 engineer and 20 company caches. This is a stage index, not a claim that any person or team follows the combined pipeline. Source inspection dates vary by attribution, including targeted additions on 18–19, 24 and 30 November, and 5–6 and 10–11, 15 and 17 December 2026; this catalogue does not revalidate current installations. Prioritises publications from 1 October 2025. Undated public artifacts remain explicitly labelled. AI-product evaluation and our hypothetical practice exercises are excluded. A retrospective publication may describe older work.
+Reviewed all 20 engineer and 20 company caches. This is a stage index, not a claim that any person or team follows the combined pipeline. Source inspection dates vary by attribution, including targeted additions on 18–19, 24 and 30 November, and 5–6 and 10–11, 15, 17 and 18 December 2026; this catalogue does not revalidate current installations. Prioritises publications from 1 October 2025. Undated public artifacts remain explicitly labelled. AI-product evaluation and our hypothetical practice exercises are excluded. A retrospective publication may describe older work.
 
 Tool names are attributed only within the named case. “Published artifact” means published by or associated with the subject, not proof of use. Declared policy and advice are not treated as observed practice. Internal harnesses are not necessarily available to install.
 
@@ -1069,6 +1069,12 @@ Skill. Prepare launch evidence, monitoring and rollback arrangements before a ro
 
 - **Addy Osmani · Published artifact** — The published skill describes this capability: Prepare launch evidence, monitoring and rollback arrangements before a rollout. [Primary evidence](https://github.com/addyosmani/agent-skills/blob/aeac41d4d005999432bb7312f7ff06383a91d59d/skills/shipping-and-launch/SKILL.md) · [Cached claim](../engineers/addy-osmani/skill-inventory.md#skill-addy-shipping-and-launch). Publication/revision: Repository revision 2026-10-13; individual publication date not established. Practice: Instruction artifact, not an observed personal session. Limit: Inspected, not installed or executed. Publication does not establish daily use or runtime compatibility. The README notes that per-skill installs omit repository-level shared references. Preserve required checklists and repair local pointers without installing unrelated skills.
 
+### Tenant feature eligibility & readiness
+
+Process. Separate an internal feature assessment from policy decisions and operational readiness; retain explicit stop authority.
+
+- **Microsoft · Reported team use** — Corporate-tenant feature activation requires eligibility, no policy stop and operational readiness; an approval recommendation does not activate a feature. [Primary evidence](https://www.microsoft.com/insidetrack/blog/deployment-by-default-governance-by-design-using-ai-to-speed-up-feature-releases-at-microsoft/) · [Cached claim](../companies/microsoft/research.md#c10). Publication/revision: 2026-12-17. Practice: July–September 2026 guided trials; required entry point from 1 October 2026. Limit: Microsoft Digital’s reported enablement process, not a code-merge pipeline or a universal Microsoft release policy. The 24-hour review window is not a deployment SLA.
+
 ## Observe & improve
 
 Use production feedback, failures, cost and quality to improve the loop.
@@ -1292,7 +1298,7 @@ All 40 profiles were reviewed. Missing observations indicate a gap in this curat
 - [GitLab](../companies/gitlab/index.md): 3 indexed evidence associations. Pinned DevEx guidance names Duo, Claude and MCP; R&D playbook describes a tool-flexible harness. Private configurations unverified.
 - [Grafana Labs](../companies/grafana-labs/index.md): 5 indexed evidence associations. Tern is the reported migration tool. gcx has a pinned public README; the migration does not establish every team’s installed tools.
 - [JPMorgan Chase](../companies/jpmorgan-chase/index.md): 2 indexed evidence associations. An internal testing framework is reported; exact products, setup and access controls remain unknown.
-- [Microsoft](../companies/microsoft/index.md): 4 indexed evidence associations. January–April Copilot CLI/Claude Code cohorts; October VS Code instructions. No universal current Microsoft tool stack established.
+- [Microsoft](../companies/microsoft/index.md): 5 indexed evidence associations. January–April Copilot CLI/Claude Code cohorts; October VS Code instructions. No universal current Microsoft tool stack established. December First Party Enablement Agent is internal Microsoft Digital tooling, not a public product.
 - [Monzo](../companies/monzo/index.md): 7 indexed evidence associations. Reported Cursor use in March designer examples; August Agent Chip integrates Slack, Linear, GitHub, internal knowledge and sandboxed agent bundles. Models and private configuration remain incomplete.
 - [Mozilla](../companies/mozilla/index.md): 2 indexed evidence associations. Firefox fuzzing infrastructure plus a security harness and ephemeral VMs; Claude for one Android prototype; Claude Code in a localization internship account. These are not a complete company-wide stack.
 - [PostHog](../companies/posthog/index.md): 9 indexed evidence associations. Published accounts include cloud dev environments, hogli, CI, ReviewHog/Codex in a named review case, and versioned skills.

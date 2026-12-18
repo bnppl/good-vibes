@@ -6,11 +6,11 @@ company_profile: true
 company_id: microsoft
 industry: Enterprise software / cloud
 organisation_context: Large public enterprise
-research_checked: '2026-10-26'
+research_checked: '2026-12-18'
 evidence_since: '2025-10-01'
-published: '2026-07-01'
-evidence_kind: Research paper on internal rollout
-last_updated: '2026-10-26'
+published: '2026-12-17'
+evidence_kind: Mixed scoped studies, artifacts and team accounts
+last_updated: '2026-12-18'
 last_read: null
 status: unread
 canonical_name: Microsoft
@@ -18,16 +18,16 @@ has_children: true
 cache_schema: 1
 aliases: []
 practice_focus: coding-workflows
-focus_note: Microsoft’s early-2026 CLI cohorts, research authors’ analysis code and VS Code’s pinned guidance.
-research_cutoff: '2026-10-26'
-tagline: A rollout study and an inspectable project artifact
-summary: Adoption evidence and repository instructions answer different engineering questions.
+focus_note: Microsoft’s early-2026 CLI cohorts, analysis code, VS Code guidance and Microsoft Digital’s corporate-tenant enablement case.
+research_cutoff: '2026-12-18'
+tagline: Distinguish adoption, validation and release authority
+summary: Adoption evidence and repository instructions answer different engineering questions. Microsoft Digital’s December case adds scoped tenant-enablement governance.
 strengths:
 - Rollout measurement
 - Scoped validation
 - Repository context
 tools_summary: January–April Copilot CLI/Claude Code cohorts; October VS Code instructions. No universal current
-  Microsoft tool stack established.
+  Microsoft tool stack established. December First Party Enablement Agent is internal Microsoft Digital tooling, not a public product.
 slides_url: /companies/microsoft/learn/
 dimensions:
 - id: D01
@@ -171,34 +171,36 @@ dimensions:
   title: Integration and release
   claim: C10
   detail: research.md#c10
-  checked: '2026-10-26'
-  position: Recent internal AI-development practice is not established for this dimension.
-  evidence: Not established
-  source: ''
-  qualification: This is a bounded public-evidence gap. Product capabilities, general advice and old principles
-    cannot supply a missing internal practice.
-  evidence_kind: Not established
-  published: Not established
-  practice_date: Not established
-  source_id: ''
-  ai_specific: false
-  source_format: Not established
+  checked: '2026-12-18'
+  position: Corporate-tenant feature activation requires eligibility, no policy stop and operational readiness;
+    an approval recommendation does not activate a feature.
+  evidence: Stated
+  source: https://www.microsoft.com/insidetrack/blog/deployment-by-default-governance-by-design-using-ai-to-speed-up-feature-releases-at-microsoft/
+  qualification: Microsoft Digital’s reported enablement process, not a code-merge pipeline or a universal Microsoft
+    release policy. The 24-hour review window is not a deployment SLA.
+  evidence_kind: Reported team use
+  published: '2026-12-17'
+  practice_date: July–September 2026 guided trials; required entry point from 1 October 2026
+  source_id: S04
+  ai_specific: true
+  source_format: Authored internal IT process account
 - id: D11
   title: Boundaries and safeguards
   claim: C11
   detail: research.md#c11
-  checked: '2026-10-26'
-  position: Recent internal AI-development practice is not established for this dimension.
-  evidence: Not established
-  source: ''
-  qualification: This is a bounded public-evidence gap. Product capabilities, general advice and old principles
-    cannot supply a missing internal practice.
-  evidence_kind: Not established
-  published: Not established
-  practice_date: Not established
-  source_id: ''
-  ai_specific: false
-  source_format: Not established
+  checked: '2026-12-18'
+  position: Product teams own controls; policy owners can stop, constrain or require rollback, while administrators
+    verify required tenant configuration.
+  evidence: Stated
+  source: https://www.microsoft.com/insidetrack/blog/deployment-by-default-governance-by-design-using-ai-to-speed-up-feature-releases-at-microsoft/
+  qualification: Reported governance authority, not independently audited enforcement. An early audit found an approval
+    recommendation despite an unclear description; clarification checks were then added.
+  evidence_kind: Reported team use
+  published: '2026-12-17'
+  practice_date: July–September 2026 guided trials; required entry point from 1 October 2026
+  source_id: S04
+  ai_specific: true
+  source_format: Authored internal IT process account
 - id: D12
   title: Evaluation and tradeoffs
   claim: C12
@@ -225,9 +227,11 @@ comparison_group: developer-tools
 
 Adoption evidence and repository instructions answer different engineering questions.
 
-**Scope:** Microsoft’s early-2026 CLI cohorts, research authors’ analysis code and VS Code’s pinned guidance.
+**Scope:** Microsoft’s early-2026 CLI cohorts, analysis code, VS Code guidance and Microsoft Digital’s corporate-tenant enablement case.
 
-Publication window: **1 October 2025–26 October 2026**. A revision dates an artifact, not every original passage or every session. A team, personal account, policy, research study and observed runtime result remain different evidence.
+Publication window: **1 October 2025–18 December 2026**. A revision dates an artifact, not every original passage or every session. A team, personal account, policy, research study and observed runtime result remain different evidence.
+
+The separate [December tenant-enablement case](research.md#december-tenant-enablement-has-its-own-boundaries) supplies reported governance and readiness boundaries for C10/C11. It does not establish a code-merge pipeline or independently tested enforcement.
 
 ## Comparison claims
 
@@ -339,21 +343,25 @@ Publication / revision: **2026-07-01**. Practice: January 5–April 29 2026; not
 
 ### C10 · D10 · Integration and release
 
-**Not established · Not established.** Recent internal AI-development practice is not established for this dimension.
+**Stated · Reported team use.** Corporate-tenant feature activation requires eligibility, no policy stop and operational readiness; an approval recommendation does not activate a feature.
 
-This is a bounded public-evidence gap. Product capabilities, general advice and old principles cannot supply a missing internal practice.
+Microsoft Digital’s reported enablement process, not a code-merge pipeline or a universal Microsoft release policy. The 24-hour review window is not a deployment SLA.
 
-Publication / revision: **Not established**. Practice: Not established. Checked: 2026-10-26. Format: Not established.
+Published / revision: **2026-12-17**. Practice: July–September 2026 guided trials; required entry point from 1 October 2026. Checked: 2026-12-18. Format: Authored internal IT process account.
+
+[Original source](https://www.microsoft.com/insidetrack/blog/deployment-by-default-governance-by-design-using-ai-to-speed-up-feature-releases-at-microsoft/) · [Source record](sources.md#s04)
 
 <a id="c11"></a>
 
 ### C11 · D11 · Boundaries and safeguards
 
-**Not established · Not established.** Recent internal AI-development practice is not established for this dimension.
+**Stated · Reported team use.** Product teams own controls; policy owners can stop, constrain or require rollback, while administrators verify required tenant configuration.
 
-This is a bounded public-evidence gap. Product capabilities, general advice and old principles cannot supply a missing internal practice.
+Reported governance authority, not independently audited enforcement. An early audit found an approval recommendation despite an unclear description; clarification checks were then added.
 
-Publication / revision: **Not established**. Practice: Not established. Checked: 2026-10-26. Format: Not established.
+Published / revision: **2026-12-17**. Practice: July–September 2026 guided trials; required entry point from 1 October 2026. Checked: 2026-12-18. Format: Authored internal IT process account.
+
+[Original source](https://www.microsoft.com/insidetrack/blog/deployment-by-default-governance-by-design-using-ai-to-speed-up-feature-releases-at-microsoft/) · [Source record](sources.md#s04)
 
 <a id="c12"></a>
 

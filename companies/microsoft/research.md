@@ -2,9 +2,9 @@
 title: Microsoft — detailed AI-development research
 parent: Microsoft
 nav_order: 1
-last_updated: '2026-10-26'
-research_checked: '2026-10-26'
-research_cutoff: '2026-10-26'
+last_updated: '2026-12-18'
+research_checked: '2026-12-18'
+research_cutoff: '2026-12-18'
 evidence_since: '2025-10-01'
 last_read: null
 status: unread
@@ -14,7 +14,7 @@ status: unread
 
 [Profile](index.md) · [Workflow](workflow.md) · [Sources](sources.md) · [Slides](slides.md)
 
-**Scope:** Microsoft’s early-2026 CLI cohorts, research authors’ analysis code and VS Code’s pinned guidance.
+**Scope:** Microsoft’s early-2026 CLI cohorts, analysis code, VS Code guidance and Microsoft Digital’s corporate-tenant enablement case.
 
 ## Three evidence objects, kept separate
 
@@ -148,21 +148,25 @@ Publication / revision: **2026-07-01**. Practice: January 5–April 29 2026; not
 
 ### C10 · D10 · Integration and release
 
-**Not established · Not established.** Recent internal AI-development practice is not established for this dimension.
+**Stated · Reported team use.** Corporate-tenant feature activation requires eligibility, no policy stop and operational readiness; an approval recommendation does not activate a feature.
 
-This is a bounded public-evidence gap. Product capabilities, general advice and old principles cannot supply a missing internal practice.
+Microsoft Digital’s reported enablement process, not a code-merge pipeline or a universal Microsoft release policy. The 24-hour review window is not a deployment SLA.
 
-Publication / revision: **Not established**. Practice: Not established. Checked: 2026-10-26. Format: Not established.
+Published / revision: **2026-12-17**. Practice: July–September 2026 guided trials; required entry point from 1 October 2026. Checked: 2026-12-18. Format: Authored internal IT process account.
+
+[Original source](https://www.microsoft.com/insidetrack/blog/deployment-by-default-governance-by-design-using-ai-to-speed-up-feature-releases-at-microsoft/) · [Source record](sources.md#s04)
 
 <a id="c11"></a>
 
 ### C11 · D11 · Boundaries and safeguards
 
-**Not established · Not established.** Recent internal AI-development practice is not established for this dimension.
+**Stated · Reported team use.** Product teams own controls; policy owners can stop, constrain or require rollback, while administrators verify required tenant configuration.
 
-This is a bounded public-evidence gap. Product capabilities, general advice and old principles cannot supply a missing internal practice.
+Reported governance authority, not independently audited enforcement. An early audit found an approval recommendation despite an unclear description; clarification checks were then added.
 
-Publication / revision: **Not established**. Practice: Not established. Checked: 2026-10-26. Format: Not established.
+Published / revision: **2026-12-17**. Practice: July–September 2026 guided trials; required entry point from 1 October 2026. Checked: 2026-12-18. Format: Authored internal IT process account.
+
+[Original source](https://www.microsoft.com/insidetrack/blog/deployment-by-default-governance-by-design-using-ai-to-speed-up-feature-releases-at-microsoft/) · [Source record](sources.md#s04)
 
 <a id="c12"></a>
 
@@ -175,3 +179,13 @@ Observational designs and selection limits remain; quality and value were unreso
 Publication / revision: **2026-07-01**. Practice: January 5–April 29 2026; not the October tool estate. Checked: 2026-10-26. Format: Research paper; full HTML methods and disclosure.
 
 [Primary evidence](https://arxiv.org/html/2607.01418v1) · [Source record](sources.md#s01)
+
+## December: Tenant Enablement Has Its Own Boundaries
+
+Microsoft Digital's [17 December account](sources.md#s04) reports replacing a weekly coordination-heavy process with an internal assessment agent and a bounded policy-owner review window. It supplies a release-governance case beyond the older adoption study and VS Code instructions. It concerns activating first-party features inside the corporate tenant, not AI writing, merging or universally releasing product code.
+
+The agent recommends; owners define the requirements and risk decisions. Some eligible requests proceed without a formal sign-off after the window, while policy stops, conditions and operational readiness remain consequential. Tenant configuration, where needed, is confirmed, applied and verified by administrators before activation. No inference of an unconditional human gate or blanket autonomous deploy is justified.
+
+The early unclear-description audit failure matters more than an automation headline: a polished recommendation can lack an adequate product description. The team reports adding clarification checks, without an independently verified success rate. Guided trial recommendation rates measure neither steady-state performance nor deployment time. Developer-workflow integration is a future direction.
+
+**Claim history:** C10/C11 previously recorded bounded evidence gaps. S04 now supplies a reported internal enablement process for those same dimensions. The other ten fields retain their original evidence and dates. This is not a fresh audit of Microsoft's complete tool estate.

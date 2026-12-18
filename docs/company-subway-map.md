@@ -58,3 +58,7 @@ The dated internal-app case now provides spec/context → build → staging/brow
 ## 15 December scope clarification
 
 Coinbase’s June route retains its original sequence and source. Its inspector now notes the separate December Pain2PR cache without splicing in later PR-learning stages. All station/route identities and renderer code remain unchanged. This is a targeted boundary clarification, not fresh review of the other cases.
+
+## 18 December addition — Microsoft Digital
+
+The authored deployment account reports an operational internal-tenant process, an October entry-point requirement and an audit correction. It supplies a partial assurance route: submitted requirements → agent assessment/routing → eligibility/policy decisions → readiness/activation. Branches and owner authority remain in the inspector; no code, merge, universal human sign-off or unconditional deploy is invented. Current data has 18 routes and two exclusions. All earlier routes/stations and renderer code remain intact. Structural/built-data checks cover the addition; no repeat viewport audit is claimed.

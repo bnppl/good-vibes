@@ -11,7 +11,15 @@ sitemap: false
     <description>Significant research findings, corrections and practical additions to the Good Vibes AI engineering knowledge base.</description>
     <language>en-GB</language>
     <atom:link href="https://bnppl.github.io/good-vibes/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 17 Dec 2026 08:32:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:49:26 +0000</lastBuildDate>
+    <item>
+      <title>Separate deployment recommendations from feature activation</title>
+      <link>https://bnppl.github.io/good-vibes/companies/microsoft/research.html#december-tenant-enablement-has-its-own-boundaries</link>
+      <guid isPermaLink="false">good-vibes:2026-12-18:microsoft-tenant-readiness</guid>
+      <pubDate>Fri, 18 Dec 2026 08:49:26 +0000</pubDate>
+      <description>Added Microsoft Digital’s internal feature-enablement case, including policy stops, administrator readiness and an unclear-description audit correction. Updated profile gaps, comparison, cards, a partial assurance route and a scoped bootstrap pattern. A 24-hour review window does not guarantee activation. Source: https://www.microsoft.com/insidetrack/blog/deployment-by-default-governance-by-design-using-ai-to-speed-up-feature-releases-at-microsoft/ .</description>
+      <category>Company practice</category>
+    </item>
     <item>
       <title>Validate benchmark tasks before ranking coding agents</title>
       <link>https://bnppl.github.io/good-vibes/verification/agent-evaluation.html#december-2026-validate-the-task-oracle-and-the-score-mix</link>

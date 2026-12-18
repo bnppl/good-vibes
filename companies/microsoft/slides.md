@@ -3,10 +3,10 @@ title: Microsoft — bite-sized ideas
 parent: Microsoft Company Slides
 nav_order: 1
 nav_exclude: true
-last_updated: '2026-10-26'
+last_updated: '2026-12-18'
 cache_schema: 1
 derived_from: companies/microsoft/research.md
-research_checked: '2026-10-26'
+research_checked: '2026-12-18'
 evidence_since: '2025-10-01'
 ---
 
@@ -77,3 +77,17 @@ Recent AI-assisted development evidence, scoped to the inspected cases. Publicat
 [Optional practice: inspect the boundary](workflow.md#optional-practice) · [Detailed research](research.md) · [Source record](sources.md#s01)
 
 ---
+
+## Card 05
+
+### The clock is not the release
+
+> **A review deadline does not activate a feature.**
+>
+> Reported team use · published 17 December 2026. Microsoft Digital separates the policy-review window from eligibility, policy stops and operational readiness.
+
+**In the wild:** An early audit found a recommendation based on an unclear product description. The team added clarification checks; their effectiveness was not independently tested here.
+
+**Takeaway:** Record the recommendation, policy decision and actual activation separately. This is corporate-tenant enablement, not a code-merge rule.
+
+[Optional practice: inspect the boundary](workflow.md#optional-practice) · [Case and limits](research.md#december-tenant-enablement-has-its-own-boundaries) · [Source](sources.md#s04)

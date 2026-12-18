@@ -2,7 +2,7 @@
 title: "Production Patterns"
 parent: "Agent Architecture Patterns"
 nav_order: 4
-last_updated: 2026-12-11
+last_updated: '2026-12-18'
 last_read: null
 status: unread
 ---
@@ -185,3 +185,9 @@ LangChain's [8 December persistent-agent account](https://www.langchain.com/blog
 Uber's [Vibe account](../companies/uber/sources.md#s05) separates staging/browser checks, ordinary version recovery, graduated main-branch releases and confirmed delete/transfer requests. It reports an internal employee-app platform, not a universal delivery policy or independently tested security result.
 
 **Our adaptation:** record the release path for this app, not an assumed company-wide gate. Test a staging failure, restoration and a withheld/expired synthetic destructive request independently. Observe both the forbidden effect and continued authorised work. A recovery mechanism does not grant permission to perform an action.
+
+## December 2026: A Review Window Is Not Activation
+
+Microsoft Digital's [corporate-tenant case](../companies/microsoft/sources.md#s04) separates an agent's recommendation, policy-owner decisions and operational readiness. Eligible requests can move ahead without formal sign-off after a bounded review window, but active stops and required configuration checks still matter. Its unclear-description audit led to clarification checks. This is a reported internal process, not audited enforcement or a universal release policy.
+
+**Our adaptation:** record which releases qualify, who can stop or constrain them, what evidence starts the review clock and what proves activation. Keep recommendation rates and review timing separate from deployed outcomes. Simulate an ineligible request, a policy stop and incomplete readiness in a disposable fixture before using automation. Never copy a 24-hour deadline as permission to release.

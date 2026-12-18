@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T08:32:56Z",
+  "updated_at": "2026-12-18T08:49:26Z",
   "entries": [
     {
       "id": "6_BcCthVvb8",
@@ -1069,6 +1069,52 @@
       "source_url": "https://www.youtube.com/watch?v=HC8T1OlgYi0",
       "checked_on": "2026-12-17",
       "added_at": "2026-12-17T08:32:56Z",
+      "duration": null
+    },
+    {
+      "id": "Xm3mEzqINiw",
+      "title": "Gene Kim: Vibe Coding Solved What I Couldn't in 13 YEARS",
+      "channel": "Tech Lead Journal",
+      "published_on": "2026-01-19",
+      "kind": "Practitioner interview",
+      "summary": "Kim discusses personal coding experiences, FAAFO, delegation, architecture, feedback loops and failure risks.",
+      "qualification": "Older coverage addition. Indexed original publisher title, date, description and timestamps checked; direct retrieval failed. No transcript review or independent execution. Anecdotes, benefit frameworks and forecasts are not controlled productivity results, a complete personal setup or permission to use unsafe defaults.",
+      "topics": [
+        {
+          "path": "engineers/gene-kim/index.md",
+          "note": "First-person discussion fills the video gap; keeps anecdotes and FAAFO viewpoints separate from measured effectiveness."
+        },
+        {
+          "path": "agent-patterns/autonomy.md",
+          "note": "Background on delegation, feedback and autonomy risks; not a validation of this guide’s autonomy levels."
+        }
+      ],
+      "source_url": "https://www.youtube.com/watch?v=Xm3mEzqINiw",
+      "checked_on": "2026-12-18",
+      "added_at": "2026-12-18T08:49:26Z",
+      "duration": null
+    },
+    {
+      "id": "JiWgKRgdgpI",
+      "title": "DHH's new way of writing code",
+      "channel": "The Pragmatic Engineer",
+      "published_on": "2026-04-08",
+      "kind": "Practitioner interview",
+      "summary": "Hansson discusses his shift toward agent-first work, retaining craft and quality standards, and design and developer experience.",
+      "qualification": "Older coverage addition. Indexed original publisher title, date, description and chapters checked; direct retrieval failed. No transcript review or independent execution. A dated first-person account and forecasts, not a current complete stack, company-wide adoption claim or controlled productivity comparison.",
+      "topics": [
+        {
+          "path": "engineers/david-heinemeier-hansson/index.md",
+          "note": "An older first-person account of changing AI practice fills the profile video gap; it does not update every personal-tool observation date."
+        },
+        {
+          "path": "context-engineering/agentic-dev.md",
+          "note": "Background on agent-first development and continuing human craft; exact workflow details remain description-level evidence."
+        }
+      ],
+      "source_url": "https://www.youtube.com/watch?v=JiWgKRgdgpI",
+      "checked_on": "2026-12-18",
+      "added_at": "2026-12-18T08:49:26Z",
       "duration": null
     }
   ]

@@ -137,3 +137,7 @@ The existing `context-8` recipe adds relevance and authority checks for lessons 
 ## 17 December: validate owned benchmark fixtures
 
 The existing `learn-3` recipe adds task-oracle validation, an answer-free candidate snapshot and separate gate/quality/cost results. This adapts [UberBench](../../companies/uber/sources.md#s06); it does not install a private dataset/runtime or add a new practice attribution to other profiles. All IDs, skill pins and other recipes remain intact.
+
+## 18 December: tenant-readiness pattern
+
+`ship-microsoft-tenant` adds a scoped local adaptation of [Microsoft Digital’s case](../../companies/microsoft/sources.md#s04), with optional relevance checks and disposable negative cases. It does not install an internal agent or authorise a deployment. All prior 190 recipes, catalogue IDs and 52 skill pins remain intact.

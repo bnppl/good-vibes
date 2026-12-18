@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed": "2026-12-17",
+  "reviewed": "2026-12-18",
   "items": {
     "define-1": {
       "mode": "process",
@@ -1493,6 +1493,12 @@
       "mode": "internal",
       "instructions": [
         "Vibe is Uber internal infrastructure, not a public package. For an owned disposable app, record its release path, source revision and independently agreed behaviour. Adapt staging checks, storage migration and restoration with explicit before/after observations. Separate ordinary recovery from a graduated main-branch release requirement; do not impose a fictional human gate on every source case. Test a synthetic delete/transfer request with confirmation withheld or expired, and check both prohibited effects and continued authorised work. This local adaptation neither installs Vibe nor grants deployment or data-access authority."
+      ]
+    },
+    "ship-microsoft-tenant": {
+      "mode": "internal",
+      "instructions": [
+        "The First Party Enablement Agent is Microsoft internal tooling, not an installable product. If this project has a feature-enablement surface, document eligibility, requirement owners, stop/condition/rollback authority and separately observable readiness before activation. Use a disposable fixture to check an ineligible request, an active policy stop, an unclear description and incomplete readiness. Treat recommendations as recommendations; define evidence before any review clock starts. Do not copy the source’s 24-hour window as release permission or provision Foundry/Teams/tenant access as setup. If there is no relevant surface, defer this pattern with a reason. This is our adaptation of Microsoft Digital’s 17 December account, not independently verified enforcement."
       ]
     }
   }

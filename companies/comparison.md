@@ -2,7 +2,7 @@
 title: Comparing company approaches
 parent: Companies
 nav_order: 30
-last_updated: '2026-12-17'
+last_updated: '2026-12-18'
 last_read: null
 status: unread
 ---
@@ -105,3 +105,7 @@ The [additional Datadog hunt case](datadog/research.md#security-hunts-2026) is s
 ## December: a score needs its task boundary
 
 [UberBench](uber/research.md#december-2026-verify-the-benchmark-before-ranking-the-agent) adds reported private-task evaluation to Uber's D12 field. Keep broken-base/gold-patch oracle checks, answer leakage, gate pass rate, passing quality and cost visible. This complements the earlier skill/no-skill study; it is not comparable outcome evidence against the other companies' differently scoped cases.
+
+## December: review timing and activation authority
+
+[Microsoft Digital](microsoft/research.md#december-tenant-enablement-has-its-own-boundaries) adds a corporate-tenant governance case to C10/C11. Recommendation, owner decisions and readiness are separate. This differs in scope from code-review/merge cases; neither a mandatory human sign-off for every eligible request nor an unconditional agent deployment follows. Trial recommendation rates are not comparative release-speed evidence.

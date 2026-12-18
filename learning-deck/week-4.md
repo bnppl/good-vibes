@@ -2,7 +2,7 @@
 title: "04 · Choose your workflow"
 parent: Learning Deck
 nav_order: 4
-last_updated: 2026-12-11
+last_updated: '2026-12-18'
 ---
 
 # 04 · Choose your workflow
@@ -71,11 +71,11 @@ Four quick ideas · around 30 seconds each · optional deeper reading.
 >
 > Faster generation can shift waiting time into review, CI, and integration. Count useful delivery and rework, rather than treating more code or more PRs as the result.
 
-**In the wild:** CircleCI’s factory team found coding agents still left engineers coordinating feedback and retries. Its conductor handles those handoffs; a human still decides to merge.
+**In the wild:** Microsoft Digital’s December account separates policy eligibility from operational readiness. Its 24-hour review window does not guarantee feature activation. This is a reported corporate-tenant process, not a general deadline.
 
 **Takeaway:** Find the slowest part of the whole system.
 
-[Optional practice: session 16](../learning-plan.md#session-16-evidence-and-team-recommendation) · Go deeper: [Agent evaluation](../verification/agent-evaluation.md) · [Verification sources](../verification/sources.md) · [CircleCI’s reported case](../companies/circleci/research.md)
+[Optional practice: session 16](../learning-plan.md#session-16-evidence-and-team-recommendation) · Go deeper: [Agent evaluation](../verification/agent-evaluation.md) · [Verification sources](../verification/sources.md) · [CircleCI’s reported case](../companies/circleci/research.md) · [Microsoft’s release boundary](../agent-patterns/production.md#december-2026-a-review-window-is-not-activation)
 
 ---
 
